@@ -1,0 +1,425 @@
+{
+  "lastChecked": "2026-11-28",
+  "source": "Barangay fiesta list compiled by BetterGloria volunteers",
+  "events": [
+    {
+      "id": "town-fiesta",
+      "title": "Gloria Town Fiesta",
+      "category": "town",
+      "barangay": null,
+      "patron": "Sacred Heart",
+      "date": {
+        "rule": "fixed",
+        "month": 2,
+        "day": 14
+      }
+    },
+    {
+      "id": "foundation-day",
+      "title": "Gloria Foundation Day",
+      "category": "town",
+      "barangay": null,
+      "patron": null,
+      "date": {
+        "rule": "fixed",
+        "month": 10,
+        "day": 1
+      }
+    },
+    {
+      "id": "fiesta-agos",
+      "title": "Agos Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Agos",
+      "patron": "San Jose",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 29
+      }
+    },
+    {
+      "id": "fiesta-agsalin",
+      "title": "Agsalin Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Agsalin",
+      "patron": "Nuestra Señora de Candelaria",
+      "date": {
+        "rule": "fixed",
+        "month": 2,
+        "day": 2
+      }
+    },
+    {
+      "id": "fiesta-alma-villa",
+      "title": "Alma Villa Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Alma Villa",
+      "patron": "Immaculate Conception",
+      "date": {
+        "rule": "fixed",
+        "month": 12,
+        "day": 8
+      }
+    },
+    {
+      "id": "fiesta-andres-bonifacio",
+      "title": "Andres Bonifacio Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Andres Bonifacio",
+      "patron": "San Isidro",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 25
+      }
+    },
+    {
+      "id": "fiesta-balete-hi-way",
+      "title": "Balete (Hi-Way) Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Balete (Hi-Way)",
+      "patron": "San Isidro",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 31
+      }
+    },
+    {
+      "id": "fiesta-balete-beach",
+      "title": "Balete Beach Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Balete Beach",
+      "patron": "San Lorenzo",
+      "date": {
+        "rule": "fixed",
+        "month": 9,
+        "day": 28
+      }
+    },
+    {
+      "id": "fiesta-banus",
+      "title": "Banus Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Banus",
+      "patron": "Santo Rosario",
+      "date": {
+        "rule": "fixed",
+        "month": 10,
+        "day": 26
+      }
+    },
+    {
+      "id": "fiesta-banutan",
+      "title": "Banutan Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Banutan",
+      "patron": "Santo Niño",
+      "date": {
+        "rule": "fixed",
+        "month": 1,
+        "day": 15
+      }
+    },
+    {
+      "id": "fiesta-bulaklakan",
+      "title": "Bulaklakan Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Bulaklakan",
+      "patron": "Our Lady of Fatima",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 28
+      }
+    },
+    {
+      "id": "fiesta-buong-lupa",
+      "title": "Buong Lupa Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Buong Lupa",
+      "patron": "Ina ng Laging Saklolo",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 27
+      }
+    },
+    {
+      "id": "fiesta-g-antonino",
+      "title": "G. Antonino Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "G. Antonino",
+      "patron": "Biglang Awa",
+      "date": {
+        "rule": "fixed",
+        "month": 11,
+        "day": 12
+      }
+    },
+    {
+      "id": "fiesta-guimbonan",
+      "title": "Guimbonan Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Guimbonan",
+      "patron": "San Antonio",
+      "date": {
+        "rule": "fixed",
+        "month": 6,
+        "day": 13
+      }
+    },
+    {
+      "id": "fiesta-kawit",
+      "title": "Kawit Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Kawit",
+      "patron": "San Rafael",
+      "date": {
+        "rule": "fixed",
+        "month": 10,
+        "day": 24
+      }
+    },
+    {
+      "id": "fiesta-kawit-zona",
+      "title": "Kawit Zona Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Kawit Zona",
+      "patron": "Our Lady of Fatima",
+      "date": {
+        "rule": "fixed",
+        "month": 6,
+        "day": 2
+      }
+    },
+    {
+      "id": "fiesta-dupong-kawit",
+      "title": "Dupong Kawit Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Dupong Kawit",
+      "patron": "Our Lady of Fatima",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 30
+      }
+    },
+    {
+      "id": "fiesta-lucio-laurel",
+      "title": "Lucio Laurel Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Lucio Laurel",
+      "patron": "Our Lady of Fatima",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 13
+      }
+    },
+    {
+      "id": "fiesta-m-adriatico",
+      "title": "M. Adriatico Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "M. Adriatico",
+      "patron": "Santo Rosario",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 5
+      }
+    },
+    {
+      "id": "fiesta-malamig",
+      "title": "Malamig Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Malamig",
+      "patron": "Ina ng Laging Saklolo",
+      "date": {
+        "rule": "fixed",
+        "month": 10,
+        "day": 20
+      }
+    },
+    {
+      "id": "fiesta-layang-layang",
+      "title": "Layang Layang Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Layang Layang",
+      "patron": "Our Lady of Fatima",
+      "date": {
+        "rule": "fixed",
+        "month": 6,
+        "day": 1
+      }
+    },
+    {
+      "id": "fiesta-malayong",
+      "title": "Malayong Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Malayong",
+      "patron": "San Jose",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 10
+      }
+    },
+    {
+      "id": "fiesta-poblacion",
+      "title": "Poblacion Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Poblacion",
+      "patron": "Sacred Heart",
+      "date": {
+        "rule": "fixed",
+        "month": 2,
+        "day": 15
+      }
+    },
+    {
+      "id": "fiesta-maligaya",
+      "title": "Maligaya Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Maligaya",
+      "patron": "Ina ng Laging Saklolo",
+      "date": {
+        "rule": "fixed",
+        "month": 6,
+        "day": 27
+      }
+    },
+    {
+      "id": "fiesta-balagbag",
+      "title": "Balagbag Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Balagbag",
+      "patron": "Sacred Heart",
+      "date": {
+        "rule": "friday-after-corpus-christi"
+      },
+      "note": "Date moves every year: the Friday after the Feast of Corpus Christi."
+    },
+    {
+      "id": "fiesta-malubay",
+      "title": "Malubay Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Malubay",
+      "patron": "San Isidro",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 15
+      }
+    },
+    {
+      "id": "fiesta-manguyang",
+      "title": "Manguyang Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Manguyang",
+      "patron": "San Miguel",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 8
+      }
+    },
+    {
+      "id": "fiesta-maragooc",
+      "title": "Maragooc Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Maragooc",
+      "patron": "Our Lady of Lourdes",
+      "date": {
+        "rule": "fixed",
+        "month": 2,
+        "day": 11
+      }
+    },
+    {
+      "id": "fiesta-mirayan",
+      "title": "Mirayan Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Mirayan",
+      "patron": "Santo Rosario",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 14
+      }
+    },
+    {
+      "id": "fiesta-narra",
+      "title": "Narra Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Narra",
+      "patron": "San Isidro",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 16
+      }
+    },
+    {
+      "id": "fiesta-papandungin",
+      "title": "Papandungin Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Papandungin",
+      "patron": "San Jose",
+      "date": {
+        "rule": "fixed",
+        "month": 5,
+        "day": 29
+      }
+    },
+    {
+      "id": "fiesta-san-antonio",
+      "title": "San Antonio Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "San Antonio",
+      "patron": "San Antonio",
+      "date": {
+        "rule": "fixed",
+        "month": 6,
+        "day": 13
+      }
+    },
+    {
+      "id": "fiesta-santa-maria",
+      "title": "Santa Maria Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Santa Maria",
+      "patron": "Jesus Nazareno",
+      "date": {
+        "rule": "fixed",
+        "month": 1,
+        "day": 9
+      }
+    },
+    {
+      "id": "fiesta-santa-theresa",
+      "title": "Santa Theresa Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Santa Theresa",
+      "patron": "Santa Theresa",
+      "date": {
+        "rule": "fixed",
+        "month": 10,
+        "day": 15
+      }
+    },
+    {
+      "id": "fiesta-tambong",
+      "title": "Tambong Fiesta",
+      "category": "barangay-fiesta",
+      "barangay": "Tambong",
+      "patron": "San Nicolas",
+      "date": {
+        "rule": "fixed",
+        "month": 9,
+        "day": 10
+      }
+    }
+  ]
+}

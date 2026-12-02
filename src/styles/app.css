@@ -1,0 +1,259 @@
+/* Base and layout styles. Everything here uses the tokens from
+   tokens.css through var(--...). No Tailwind, no utility classes
+   except the type-* ones. Plain CSS with design tokens. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+/* Shared max-width wrapper. The inline padding is fluid, so gutters
+   grow with the viewport instead of jumping at a breakpoint. */
+.container {
+  width: 100%;
+  max-width: 60rem;
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+/* --- Accessibility basics --- */
+
+/* Visible focus ring on every interactive element. Never remove this. */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* Skip link: off-screen until focused, then it appears top-left. */
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -3rem;
+  background: var(--primary);
+  color: var(--on-primary);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  z-index: 10;
+  transition: top 0.15s ease;
+}
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+/* <main> only takes programmatic focus from the skip link; it is not
+   a control, so it gets no visible ring of its own. */
+main:focus {
+  outline: none;
+}
+
+a {
+  color: var(--primary-text);
+}
+
+/* --- Header --- */
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding-block: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  letter-spacing: -0.015em;
+  text-decoration: none;
+  margin-right: auto;
+}
+.wordmark__better {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.wordmark__gloria {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.site-nav ul {
+  display: flex;
+  gap: var(--space-5);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site-nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  padding-block: var(--space-2);
+}
+/* react-router adds .active to the current page's link. */
+.site-nav a.active {
+  color: var(--primary-text);
+  box-shadow: inset 0 -2px 0 var(--primary);
+}
+
+.theme-toggle {
+  font: inherit;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface-sunken);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-4);
+  min-height: 44px;
+  cursor: pointer;
+}
+
+/* --- Page content --- */
+
+.page {
+  min-height: 60vh;
+}
+.section {
+  padding-block: var(--space-12);
+}
+
+.hero {
+  padding-block: var(--space-16) var(--space-10);
+}
+.hero__tagline {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--primary-text);
+  margin: 0 0 var(--space-2);
+}
+.hero h1 {
+  margin: 0 0 var(--space-4);
+  color: var(--text-strong);
+}
+.hero__sub {
+  color: var(--text-muted);
+  margin: 0;
+  max-width: 40ch;
+}
+
+/* Card grid, tokens only. */
+.card-grid {
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+.card {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+.card h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--text-strong);
+}
+.card p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+/* --- Footer --- */
+
+.site-footer {
+  margin-top: var(--space-16);
+  border-top: 1px solid var(--border);
+  background: var(--surface-sunken);
+  padding-block: var(--space-10);
+}
+.site-footer__disclaimer {
+  max-width: 70ch;
+  margin: 0 0 var(--space-4);
+  color: var(--text-muted);
+  font-size: var(--text-body-s);
+}
+.site-footer__meta {
+  margin: 0 0 var(--space-2);
+  color: var(--text-muted);
+  font-size: var(--text-caption);
+}
+
+/* Respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+/* ---------- Upcoming events (home) ---------- */
+.event-list {
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+.event {
+  display: flex;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-raised);
+}
+.event__date {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 3.75rem;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--primary-subtle);
+}
+.event__month {
+  font-size: var(--text-caption);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary-text);
+}
+.event__day {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text-strong);
+}
+.event__category {
+  color: var(--secondary-text);
+  margin: 0 0 var(--space-1);
+}
+.event__text h3 { margin: 0; }
+.event__meta {
+  margin: var(--space-1) 0 0;
+  color: var(--text-muted);
+  font-size: var(--text-body-s);
+}

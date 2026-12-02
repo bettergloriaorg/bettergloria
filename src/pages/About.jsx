@@ -1,0 +1,21 @@
+// A second page. Its only job in this starter is to prove the point: it has the
+// exact same header and footer as the home page, and you did not copy them here.
+// They come from Layout. Edit the header once, both pages update.
+
+export default function About() {
+  return (
+    <section className="container section">
+      <h1 className="type-h1">About BetterGloria</h1>
+      <p className="type-body-l">
+        BetterGloria is a free, volunteer-built website for the people of Gloria.
+        It collects the town's public information in one place. It is not an
+        official municipal website, and it does not take sides.
+      </p>
+      <p>
+        This page shares the same header and footer as the home page. They are
+        written once in <code>Layout.jsx</code>, not copied into each page. That
+        is the difference from the static version of the site.
+      </p>
+    </section>
+  );
+}
