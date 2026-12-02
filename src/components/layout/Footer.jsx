@@ -1,32 +1,119 @@
-// The site footer: the standing disclaimer in both languages, the family line,
-// and a sign-off. The disclaimer text is fixed and appears on every page.
-// Note the lang attribute on the Filipino paragraph so screen readers switch
-// pronunciation.
+// The site footer: wordmark and disclaimer, link groups, family line and
+// sign-off. Same layout as the design: a dark band in both themes.
+//
+// All text comes from src/data/<lang>/shared.json. The disclaimer is the fixed
+// standing text and shows on every page, in the page's language.
+//
+// LINKS: a link is shown only when its page exists (ready: true). To add a
+// page's link to the footer, build the page and flip its flag to true. A group
+// with no ready links is left out. Internal links use `to`, external use `href`.
+
+import { Link } from "react-router-dom";
+import { T, useT } from "../../lib/I18n.jsx";
+
+const groups = [
+  {
+    id: "find",
+    links: [
+      { key: "services", to: "/services", ready: false },
+      { key: "government", to: "/government", ready: false },
+      { key: "hotlines", to: "/hotlines", ready: false },
+      { key: "barangays", to: "/barangays", ready: false },
+      { key: "transparency", to: "/transparency", ready: false },
+    ],
+  },
+  {
+    id: "about",
+    links: [
+      { key: "about", to: "/about", ready: true },
+      { key: "neutral", to: "/about#neutral", ready: false },
+      { key: "contribute", to: "/contribute", ready: false },
+      { key: "contact", to: "/contact", ready: false },
+    ],
+  },
+  {
+    id: "legal",
+    links: [
+      { key: "accessibility", to: "/accessibility", ready: false },
+      { key: "privacy", to: "/privacy", ready: false },
+      { key: "terms", to: "/terms", ready: false },
+    ],
+  },
+  {
+    id: "network",
+    links: [
+      {
+        key: "orientalMindoro",
+        href: "https://betterorientalmindoro.org",
+        ready: true,
+      },
+      { key: "betterGov", href: "https://bettergov.ph", ready: true },
+      { key: "allLgu", href: "https://lgu.bettergov.ph", ready: true },
+    ],
+  },
+];
 
 export default function Footer() {
+  const t = useT();
+
   return (
     <footer className="site-footer">
       <div className="container">
-        <p lang="fil" className="site-footer__disclaimer">
-          Hindi ito opisyal na website ng Munisipyo ng Gloria. Volunteer-run at
-          hindi konektado sa LGU. Galing sa pampublikong source ang impormasyon,
-          naka-link sa bawat pahina. Para sa opisyal na transaksyon, bisitahin
-          ang Munisipyo o ang gloria.gov.ph.
-        </p>
-        <p className="site-footer__disclaimer">
-          This is not an official website of the Municipality of Gloria. It is
-          volunteer-run and not affiliated with the LGU. Information comes from
-          public sources, linked on each page. For official transactions, visit
-          the Municipal Hall or gloria.gov.ph.
-        </p>
-        <p className="site-footer__meta">
-          Bahagi ng BetterGov.ph LGU network. &middot; Part of the BetterGov.ph
-          LGU network.
-        </p>
-        <p className="site-footer__meta">
-          Gawa ng mga volunteer para sa Gloria. &middot; Built by volunteers for
-          Gloria.
-        </p>
+        <div className="site-footer__top">
+          <div className="site-footer__brand">
+            {/* The same wordmark file the mobile header uses. The on-dark
+                version is used in both themes because the footer is always
+                dark. The brand name is not translated. */}
+            <img
+              className="site-footer__wordmark"
+              src="/logo/bettergloria-wordmark-on-dark.svg"
+              alt="BetterGloria"
+              width="180"
+              height="40"
+            />
+            <p className="site-footer__disclaimer">
+              <T id="shared.footer.disclaimer" />
+            </p>
+          </div>
+
+          <nav className="site-footer__nav" aria-label={t("shared.footer.navLabel")}>
+            {groups.map((group) => {
+              const links = group.links.filter((l) => l.ready);
+              if (links.length === 0) return null;
+              return (
+                <div className="site-footer__group" key={group.id}>
+                  <h2 className="site-footer__heading">
+                    <T id={`shared.footer.group.${group.id}`} />
+                  </h2>
+                  <ul>
+                    {links.map((l) => (
+                      <li key={l.key}>
+                        {l.to ? (
+                          <Link to={l.to}>
+                            <T id={`shared.footer.link.${l.key}`} />
+                          </Link>
+                        ) : (
+                          <a href={l.href}>
+                            <T id={`shared.footer.link.${l.key}`} />
+                          </a>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </nav>
+        </div>
+
+        <div className="site-footer__bottom">
+          <p>
+            <T id="shared.footer.family" />
+          </p>
+          <p>
+            <T id="shared.footer.signoff" />
+          </p>
+        </div>
       </div>
     </footer>
   );

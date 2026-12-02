@@ -404,20 +404,93 @@ a {
 
 .site-footer {
   margin-top: var(--space-16);
-  border-top: 1px solid var(--border);
-  background: var(--surface-sunken);
-  padding-block: var(--space-10);
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  padding-block: var(--space-10) var(--space-8);
+}
+.site-footer p {
+  margin: 0;
+}
+
+/* Narrow screens: brand block, then link groups. Wide screens: brand block on
+   the left, link groups beside it. */
+.site-footer__top {
+  display: grid;
+  gap: var(--space-8);
+}
+@media (min-width: 48em) {
+  .site-footer__top {
+    grid-template-columns: minmax(0, 20rem) 1fr;
+    gap: var(--space-12);
+  }
+}
+
+.site-footer__wordmark {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: var(--space-4);
 }
 .site-footer__disclaimer {
   max-width: 70ch;
-  margin: 0 0 var(--space-4);
-  color: var(--text-muted);
   font-size: var(--text-body-s);
 }
-.site-footer__meta {
-  margin: 0 0 var(--space-2);
-  color: var(--text-muted);
+
+/* Link groups: as many columns as fit, two at the narrowest. */
+.site-footer__nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: var(--space-8) var(--space-6);
+  align-content: start;
+}
+.site-footer__heading {
+  margin: 0 0 var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--footer-rule);
+  font-family: var(--font-sans);
   font-size: var(--text-caption);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--footer-heading);
+}
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-1);
+}
+.site-footer a {
+  display: inline-block;
+  padding-block: var(--space-2); /* a taller tap target */
+  color: var(--footer-link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.site-footer a:hover {
+  color: var(--footer-strong);
+}
+/* The default focus ring is dark green; use a light one on the dark band. */
+.site-footer :where(a):focus-visible {
+  outline-color: var(--footer-heading);
+}
+
+.site-footer__bottom {
+  display: grid;
+  gap: var(--space-1);
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--footer-rule);
+  font-size: var(--text-body-s);
+  color: var(--footer-text);
+}
+@media (min-width: 48em) {
+  .site-footer__bottom {
+    grid-template-columns: 1fr auto;
+    gap: var(--space-6);
+  }
 }
 
 /* Respect reduced-motion preferences. */

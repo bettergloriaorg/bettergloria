@@ -86,6 +86,20 @@
   --radius-pill: 999px;
 }
 
+/* The footer is a dark band in BOTH themes (it matches the design), so these
+   tokens have one value and no dark override. Contrast on --footer-bg:
+   --footer-link 14:1, --footer-text 11:1, --footer-muted 6.4:1,
+   --footer-heading 11:1. */
+:root {
+  --footer-bg: #10201a;
+  --footer-strong: #ffffff;
+  --footer-link: #e3e8e5;
+  --footer-text: #c6d0cb;
+  --footer-muted: #9aa8a1;
+  --footer-heading: #e0c27e;
+  --footer-rule: #4a6154;
+}
+
 [data-theme="dark"] {
   --primary: #36b383;
   --primary-hover: #6fcea4;

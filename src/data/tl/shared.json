@@ -42,5 +42,97 @@
   "theme.appearance": {
     "text": "Appearance",
     "source": ""
+  },
+  "footer.navLabel": {
+    "text": "Footer",
+    "source": ""
+  },
+  "footer.disclaimer": {
+    "text": "Hindi ito opisyal na website ng Munisipyo ng Gloria. Volunteer-run at hindi konektado sa LGU. Galing sa pampublikong source ang impormasyon, naka-link sa bawat pahina. Para sa opisyal na transaksyon, bisitahin ang Munisipyo o ang gloria.gov.ph.",
+    "source": "37855f12"
+  },
+  "footer.family": {
+    "text": "Bahagi ng BetterGov.ph LGU network.",
+    "source": "1bd61bf6"
+  },
+  "footer.signoff": {
+    "text": "Gawa ng mga volunteer para sa Gloria.",
+    "source": "4c2c1de6"
+  },
+  "footer.group.find": {
+    "text": "Find",
+    "source": ""
+  },
+  "footer.group.about": {
+    "text": "About",
+    "source": ""
+  },
+  "footer.group.legal": {
+    "text": "Legal",
+    "source": ""
+  },
+  "footer.group.network": {
+    "text": "Network",
+    "source": ""
+  },
+  "footer.link.services": {
+    "text": "Services",
+    "source": ""
+  },
+  "footer.link.government": {
+    "text": "Government",
+    "source": ""
+  },
+  "footer.link.hotlines": {
+    "text": "Hotlines",
+    "source": ""
+  },
+  "footer.link.barangays": {
+    "text": "Barangays",
+    "source": ""
+  },
+  "footer.link.transparency": {
+    "text": "Transparency",
+    "source": ""
+  },
+  "footer.link.about": {
+    "text": "About BetterGloria",
+    "source": ""
+  },
+  "footer.link.neutral": {
+    "text": "How we stay neutral",
+    "source": ""
+  },
+  "footer.link.contribute": {
+    "text": "Contribute",
+    "source": ""
+  },
+  "footer.link.contact": {
+    "text": "Contact",
+    "source": ""
+  },
+  "footer.link.accessibility": {
+    "text": "Accessibility statement",
+    "source": ""
+  },
+  "footer.link.privacy": {
+    "text": "Privacy",
+    "source": ""
+  },
+  "footer.link.terms": {
+    "text": "Terms",
+    "source": ""
+  },
+  "footer.link.orientalMindoro": {
+    "text": "Better Oriental Mindoro",
+    "source": ""
+  },
+  "footer.link.betterGov": {
+    "text": "BetterGov.ph",
+    "source": ""
+  },
+  "footer.link.allLgu": {
+    "text": "All BetterLGU sites",
+    "source": ""
   }
 }
