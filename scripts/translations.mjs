@@ -1,0 +1,129 @@
+// Translation helper. Run with:
+//   npm run translations:sync    create/update the Filipino files
+//   npm run translations:check   report what still needs translating
+//
+// English lives in src/data/en/<file>.json as { "key": "English text" }.
+// Filipino lives in src/data/tl/<file>.json as
+//   { "key": { "text": "Filipino text", "source": "<fingerprint of the English>" } }
+// An empty "text" means "not translated yet".
+//
+// This script only reads and writes JSON inside src/data/en and src/data/tl.
+
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { fingerprint } from "../src/lib/hash.js";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const EN_DIR = path.join(root, "src/data/en");
+const TL_DIR = path.join(root, "src/data/tl");
+const FILE_NAME = /^[a-z0-9-]+\.json$/;
+
+// Emergency content must be translated before launch (see the handover).
+const isEmergency = (file, key) =>
+  file === "emergency.json" || key.startsWith("emergency.");
+
+const readJson = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
+const writeJson = (p, data) =>
+  fs.writeFileSync(p, JSON.stringify(data, null, 2) + "\n");
+
+const enFiles = fs.readdirSync(EN_DIR).filter((f) => FILE_NAME.test(f));
+const mode = process.argv[2];
+
+function loadEnglish(file) {
+  const en = readJson(path.join(EN_DIR, file));
+  for (const [k, v] of Object.entries(en)) {
+    if (typeof v !== "string") {
+      console.error(`${file}: "${k}" must be a plain string.`);
+      process.exit(1);
+    }
+  }
+  return en;
+}
+
+function sync() {
+  fs.mkdirSync(TL_DIR, { recursive: true });
+  for (const file of enFiles) {
+    const en = loadEnglish(file);
+    const tlPath = path.join(TL_DIR, file);
+    const old = fs.existsSync(tlPath) ? readJson(tlPath) : {};
+    const next = {};
+    const added = [];
+    const stamped = [];
+
+    for (const key of Object.keys(en)) {
+      const entry = old[key] ?? { text: "", source: "" };
+      if (!old[key]) added.push(key);
+      // A translator filled the text in: record which English it matches.
+      if (entry.text && !entry.source) {
+        entry.source = fingerprint(en[key]);
+        stamped.push(key);
+      }
+      next[key] = { text: entry.text, source: entry.source };
+    }
+    // Keep keys that no longer exist in English (never delete a translation).
+    for (const key of Object.keys(old)) {
+      if (!(key in en)) next[key] = old[key];
+    }
+
+    writeJson(tlPath, next);
+    console.log(
+      `${file}: ${added.length} added, ${stamped.length} stamped` +
+        (added.length || stamped.length ? "" : " (up to date)")
+    );
+  }
+}
+
+function check() {
+  let errors = 0;
+  let pending = 0;
+  let stale = 0;
+
+  for (const file of enFiles) {
+    const en = loadEnglish(file);
+    const tlPath = path.join(TL_DIR, file);
+    if (!fs.existsSync(tlPath)) {
+      console.error(`ERROR ${file}: no Filipino file. Run translations:sync.`);
+      errors++;
+      continue;
+    }
+    const tl = readJson(tlPath);
+
+    for (const key of Object.keys(en)) {
+      const entry = tl[key];
+      const emergency = isEmergency(file, key);
+      if (!entry) {
+        console.error(`ERROR ${file}: "${key}" missing. Run translations:sync.`);
+        errors++;
+      } else if (!entry.text) {
+        pending++;
+        if (emergency) {
+          console.error(`ERROR ${file}: emergency "${key}" is not translated.`);
+          errors++;
+        } else console.log(`pending  ${file}: ${key}`);
+      } else if (entry.source !== fingerprint(en[key])) {
+        stale++;
+        const why = entry.source ? "English changed" : "run translations:sync";
+        if (emergency) {
+          console.error(`ERROR ${file}: emergency "${key}" is stale (${why}).`);
+          errors++;
+        } else console.log(`stale    ${file}: ${key} (${why})`);
+      }
+    }
+    for (const key of Object.keys(tl)) {
+      if (!(key in en)) console.log(`orphan   ${file}: ${key} (not in English)`);
+    }
+  }
+
+  console.log(`\n${pending} pending, ${stale} stale, ${errors} error(s).`);
+  if (errors || (process.argv.includes("--strict") && (pending || stale))) {
+    process.exit(1);
+  }
+}
+
+if (mode === "sync") sync();
+else if (mode === "check") check();
+else {
+  console.error("Usage: node scripts/translations.mjs <sync|check> [--strict]");
+  process.exit(1);
+}
