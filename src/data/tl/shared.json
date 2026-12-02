@@ -1,46 +1,46 @@
 {
   "skip": {
-    "text": "",
+    "text": "Skip to main content",
     "source": ""
   },
   "logo.homeLabel": {
-    "text": "",
+    "text": "BetterGloria, home",
     "source": ""
   },
   "nav.label": {
-    "text": "",
+    "text": "Main",
     "source": ""
   },
   "nav.home": {
-    "text": "",
+    "text": "Home",
     "source": ""
   },
   "nav.about": {
-    "text": "",
+    "text": "About",
     "source": ""
   },
   "theme.switchToDark": {
-    "text": "",
+    "text": "Switch to dark mode",
     "source": ""
   },
   "theme.switchToLight": {
-    "text": "",
+    "text": "Switch to light mode",
     "source": ""
   },
   "menu.label": {
-    "text": "",
+    "text": "Menu",
     "source": ""
   },
   "theme.light": {
-    "text": "",
+    "text": "Light",
     "source": ""
   },
   "theme.dark": {
-    "text": "",
+    "text": "Dark",
     "source": ""
   },
   "theme.appearance": {
-    "text": "",
+    "text": "Appearance",
     "source": ""
   }
 }

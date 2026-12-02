@@ -5,7 +5,10 @@
 // English lives in src/data/en/<file>.json as { "key": "English text" }.
 // Filipino lives in src/data/tl/<file>.json as
 //   { "key": { "text": "Filipino text", "source": "<fingerprint of the English>" } }
-// An empty "text" means "not translated yet".
+// A new or empty key starts with "text" set to the English (an editable copy),
+// and "source" empty. The check treats a value that still equals the English,
+// or has no matching "source", as not translated yet. The site shows English
+// for those, so an untouched copy never reaches the Filipino page.
 //
 // This script only reads and writes JSON inside src/data/en and src/data/tl.
 
@@ -54,8 +57,10 @@ function sync() {
     for (const key of Object.keys(en)) {
       const entry = old[key] ?? { text: "", source: "" };
       if (!old[key]) added.push(key);
-      // A translator filled the text in: record which English it matches.
-      if (entry.text && !entry.source) {
+      // Empty text starts as a copy of the English, ready to edit in place.
+      if (!entry.text) entry.text = en[key];
+      // A translator changed the text: record which English it matches.
+      if (entry.text !== en[key] && !entry.source) {
         entry.source = fingerprint(en[key]);
         stamped.push(key);
       }
@@ -95,7 +100,8 @@ function check() {
       if (!entry) {
         console.error(`ERROR ${file}: "${key}" missing. Run translations:sync.`);
         errors++;
-      } else if (!entry.text) {
+      } else if (!entry.text || entry.text === en[key]) {
+        // Empty, or still an untouched copy of the English.
         pending++;
         if (emergency) {
           console.error(`ERROR ${file}: emergency "${key}" is not translated.`);
