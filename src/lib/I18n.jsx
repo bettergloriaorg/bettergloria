@@ -2,7 +2,7 @@
 //
 //   <I18nProvider lang="en">   tells the whole app which language to show
 //   <T id="shared.nav.home" /> renders the text; if it falls back to English
-//                              on a Filipino page, it wraps it in lang="en"
+//                              on a Tagalog page, it wraps it in lang="en"
 //   useT()                     returns t(id) -> plain string, for attributes
 //                              such as aria-label
 

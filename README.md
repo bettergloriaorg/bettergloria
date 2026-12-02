@@ -23,7 +23,7 @@ not the finished site.
 - **Light and dark themes** from the same tokens. The toggle in the header flips
   `data-theme` on `<html>`; the tokens do the rest.
 - **Accessibility**: skip link, semantic landmarks, one `h1` per page, visible
-  focus rings, 44px tap targets, `lang` on Filipino text, reduced-motion support.
+  focus rings, 44px tap targets, `lang` on Tagalog text, reduced-motion support.
 
 ## Run it
 

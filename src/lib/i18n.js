@@ -1,6 +1,6 @@
 // Looks up a piece of text for a language, with the fallback rules from the
 // handover:
-//   - a Filipino value is used only if it is filled in AND its fingerprint
+//   - a Tagalog value is used only if it is filled in AND its fingerprint
 //     matches the current English (otherwise it is "stale");
 //   - in every other case the English text is returned with fallback: true,
 //     so the page can mark it lang="en" and show the English-only label.

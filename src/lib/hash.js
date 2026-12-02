@@ -1,6 +1,6 @@
 // A short fingerprint of a piece of English text.
 //
-// Each Filipino translation stores the fingerprint of the English it was
+// Each Tagalog translation stores the fingerprint of the English it was
 // translated from. If the English changes later, the fingerprints no longer
 // match and the translation is "stale". The site and the check script both
 // import this one function, so they always agree.

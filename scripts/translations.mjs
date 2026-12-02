@@ -1,14 +1,14 @@
 // Translation helper. Run with:
-//   npm run translations:sync    create/update the Filipino files
+//   npm run translations:sync    create/update the Tagalog files
 //   npm run translations:check   report what still needs translating
 //
 // English lives in src/data/en/<file>.json as { "key": "English text" }.
-// Filipino lives in src/data/tl/<file>.json as
-//   { "key": { "text": "Filipino text", "source": "<fingerprint of the English>" } }
+// Tagalog lives in src/data/tl/<file>.json as
+//   { "key": { "text": "Tagalog text", "source": "<fingerprint of the English>" } }
 // A new or empty key starts with "text" set to the English (an editable copy),
 // and "source" empty. The check treats a value that still equals the English,
 // or has no matching "source", as not translated yet. The site shows English
-// for those, so an untouched copy never reaches the Filipino page.
+// for those, so an untouched copy never reaches the Tagalog page.
 //
 // This script only reads and writes JSON inside src/data/en and src/data/tl.
 
@@ -88,7 +88,7 @@ function check() {
     const en = loadEnglish(file);
     const tlPath = path.join(TL_DIR, file);
     if (!fs.existsSync(tlPath)) {
-      console.error(`ERROR ${file}: no Filipino file. Run translations:sync.`);
+      console.error(`ERROR ${file}: no Tagalog file. Run translations:sync.`);
       errors++;
       continue;
     }
