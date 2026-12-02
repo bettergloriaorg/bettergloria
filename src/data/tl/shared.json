@@ -19,7 +19,27 @@
     "text": "",
     "source": ""
   },
-  "theme.label": {
+  "theme.switchToDark": {
+    "text": "",
+    "source": ""
+  },
+  "theme.switchToLight": {
+    "text": "",
+    "source": ""
+  },
+  "menu.label": {
+    "text": "",
+    "source": ""
+  },
+  "theme.light": {
+    "text": "",
+    "source": ""
+  },
+  "theme.dark": {
+    "text": "",
+    "source": ""
+  },
+  "theme.appearance": {
     "text": "",
     "source": ""
   }

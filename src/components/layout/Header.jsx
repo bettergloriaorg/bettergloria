@@ -3,9 +3,10 @@
 // dark backgrounds). CSS picks the right one by screen width and theme, so this
 // component only has to render the links, not switch images in JavaScript.
 
-import { NavLink } from "react-router-dom";
-import { useEffect, useState } from "react";
+import { NavLink, useLocation } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
 import { T, useT } from "../../lib/I18n.jsx";
+import Icon from "../ui/Icon.jsx";
 
 export default function Header() {
   const t = useT();
@@ -20,8 +21,66 @@ export default function Header() {
     localStorage.setItem("bg-theme", theme);
   }, [theme]);
 
+  // Mobile menu. On narrow screens the nav and theme button live in a panel
+  // that this state opens and closes. On wide screens CSS shows them inline
+  // and the menu button is hidden, so this state does nothing there.
+  const [menuOpen, setMenuOpen] = useState(false);
+  const headerRef = useRef(null);
+  const menuButtonRef = useRef(null);
+  const location = useLocation();
+
+  // After the user picks a link, close the menu and move focus to the page
+  // content (the clicked link has just disappeared).
+  useEffect(() => {
+    setMenuOpen((wasOpen) => {
+      if (wasOpen) document.getElementById("main")?.focus();
+      return false;
+    });
+  }, [location.pathname]);
+
+  // Close the menu if the window grows to the wide layout.
+  useEffect(() => {
+    const wide = window.matchMedia("(min-width: 48em)");
+    const onChange = (e) => e.matches && setMenuOpen(false);
+    wide.addEventListener("change", onChange);
+    return () => wide.removeEventListener("change", onChange);
+  }, []);
+
+  // While the menu is open: Escape closes it and returns focus to the menu
+  // button, and Tab cycles inside the header instead of reaching the page
+  // behind it.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") {
+        setMenuOpen(false);
+        menuButtonRef.current?.focus();
+        return;
+      }
+      if (e.key !== "Tab") return;
+      const items = [
+        ...headerRef.current.querySelectorAll("a[href], button"),
+      ].filter((el) => el.offsetParent !== null);
+      const first = items[0];
+      const last = items[items.length - 1];
+      const active = document.activeElement;
+      if (!headerRef.current.contains(active)) {
+        e.preventDefault();
+        first.focus();
+      } else if (e.shiftKey && active === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [menuOpen]);
+
   return (
-    <header className="site-header">
+    <header className="site-header" ref={headerRef}>
       <div className="container site-header__inner">
         {/* The logo is one link. The images inside are decorative (alt="")
             because the link's aria-label already says "BetterGloria, home". */}
@@ -58,31 +117,92 @@ export default function Header() {
           />
         </NavLink>
 
-        {/* Main navigation. NavLink adds an "active" class on the current page,
-            which we use to mark it for sighted and screen-reader users alike. */}
-        <nav className="site-nav" aria-label={t("shared.nav.label")}>
-          <ul>
-            <li>
-              <NavLink to="/" end>
-                <T id="shared.nav.home" />
-              </NavLink>
-            </li>
-            <li>
-              <NavLink to="/about">
-                <T id="shared.nav.about" />
-              </NavLink>
-            </li>
-          </ul>
-        </nav>
-
+        {/* Menu button: narrow screens only. The label stays "Menu"; the
+            open or closed state is announced through aria-expanded, and only
+            the icon changes. */}
         <button
           type="button"
-          className="theme-toggle"
-          onClick={() => setTheme(theme === "light" ? "dark" : "light")}
-          aria-pressed={theme === "dark"}
+          ref={menuButtonRef}
+          className="menu-button"
+          aria-expanded={menuOpen}
+          aria-controls="site-menu"
+          aria-label={t("shared.menu.label")}
+          onClick={() => setMenuOpen(!menuOpen)}
         >
-          <T id="shared.theme.label" />
+          <Icon name={menuOpen ? "x" : "menu"} size={22} />
         </button>
+
+        {/* The panel: inline on wide screens, a dropdown on narrow ones. */}
+        <div
+          id="site-menu"
+          className={"site-header__panel" + (menuOpen ? " is-open" : "")}
+        >
+          {/* Main navigation. NavLink adds an "active" class on the current page,
+              which we use to mark it for sighted and screen-reader users alike. */}
+          <nav className="site-nav" aria-label={t("shared.nav.label")}>
+            <ul>
+              <li>
+                <NavLink to="/" end>
+                  <T id="shared.nav.home" />
+                  <Icon name="chevron-right" size={20} />
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/about">
+                  <T id="shared.nav.about" />
+                  <Icon name="chevron-right" size={20} />
+                </NavLink>
+              </li>
+            </ul>
+          </nav>
+
+          {/* Wide screens: one round button. Its label says what a click
+              does and changes with the theme, so it has no aria-pressed.
+              The icon shows the mode a click switches to. The label appears
+              as a tooltip on hover and keyboard focus, and is always the
+              button's accessible name. */}
+          <button
+            type="button"
+            className="theme-toggle"
+            onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+          >
+            <Icon name={theme === "dark" ? "sun" : "moon"} size={18} />
+            <span className="theme-toggle__tip">
+              <T
+                id={
+                  theme === "dark"
+                    ? "shared.theme.switchToLight"
+                    : "shared.theme.switchToDark"
+                }
+              />
+            </span>
+          </button>
+
+          {/* Narrow screens (inside the menu): a Light / Dark switch. */}
+          <div className="theme-switch" role="group" aria-labelledby="theme-switch-label">
+            <span id="theme-switch-label" className="theme-switch__label">
+              <T id="shared.theme.appearance" />
+            </span>
+            <div className="theme-switch__options" data-selected={theme}>
+              <button
+                type="button"
+                aria-pressed={theme === "light"}
+                onClick={() => setTheme("light")}
+              >
+                <Icon name="sun" size={16} />
+                <T id="shared.theme.light" />
+              </button>
+              <button
+                type="button"
+                aria-pressed={theme === "dark"}
+                onClick={() => setTheme("dark")}
+              >
+                <Icon name="moon" size={16} />
+                <T id="shared.theme.dark" />
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
   );

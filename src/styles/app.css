@@ -69,6 +69,7 @@ a {
 /* --- Header --- */
 
 .site-header {
+  position: relative; /* the mobile menu panel is positioned against this */
   border-bottom: 1px solid var(--border);
   background: var(--surface);
 }
@@ -77,7 +78,6 @@ a {
   align-items: center;
   gap: var(--space-6);
   padding-block: var(--space-4);
-  flex-wrap: wrap;
 }
 
 /* Logo. Two images are rendered for each version (light and dark) and CSS
@@ -106,21 +106,29 @@ a {
   width: 240px;
 }
 
-/* Narrow screens (below 40em): wordmark. Light theme uses the light image,
+/* Narrow screens (below 48em): wordmark. Light theme uses the light image,
    dark theme uses the on-dark image. */
-@media (max-width: 39.99em) {
+@media (max-width: 47.99em) {
   :root:not([data-theme="dark"]) .logo--wordmark.logo--light,
   [data-theme="dark"] .logo--wordmark.logo--dark {
     display: block;
   }
 }
 
-/* Wide screens (40em and up): full logo, same theme rule. */
-@media (min-width: 40em) {
+/* Wide screens (48em and up): full logo, same theme rule. */
+@media (min-width: 48em) {
   :root:not([data-theme="dark"]) .logo--full.logo--light,
   [data-theme="dark"] .logo--full.logo--dark {
     display: block;
   }
+}
+
+/* The panel holds the nav and the theme button. Wide screens: one row.
+   Narrow screens (below 48em): hidden until the menu button opens it. */
+.site-header__panel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
 }
 
 .site-nav ul {
@@ -131,6 +139,8 @@ a {
   padding: 0;
 }
 .site-nav a {
+  display: flex;
+  align-items: center;
   color: var(--text);
   text-decoration: none;
   font-weight: 600;
@@ -141,17 +151,201 @@ a {
   color: var(--primary-text);
   box-shadow: inset 0 -2px 0 var(--primary);
 }
+/* The chevrons are for the mobile menu rows only. */
+.site-nav .icon {
+  display: none;
+}
 
+/* Theme button: a round icon button on wide screens. Its label is a tooltip
+   (see .theme-toggle__tip) and is also its accessible name. */
 .theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
   font: inherit;
   font-weight: 600;
   color: var(--text);
-  background: var(--surface-sunken);
+  background: transparent;
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-md);
-  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  min-width: 44px;
   min-height: 44px;
   cursor: pointer;
+}
+.theme-toggle {
+  position: relative; /* anchors the tooltip */
+}
+/* Tooltip. Hidden with opacity (not display or visibility) so the text stays
+   in the accessibility tree as the button's name. */
+.theme-toggle__tip {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  z-index: 5;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-body-s);
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--surface);
+  background: var(--text-strong);
+  border-radius: var(--radius-sm);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+.theme-toggle:hover .theme-toggle__tip,
+.theme-toggle:focus-visible .theme-toggle__tip {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle__tip {
+    transition: none;
+  }
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Light / Dark switch: used inside the mobile menu only. */
+.theme-switch {
+  display: none;
+}
+.theme-switch__label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-size: var(--text-body-s);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.theme-switch__options {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+}
+/* The raised "selected" box. It is one element that slides between the two
+   options, instead of each button painting its own background. */
+.theme-switch__options::before {
+  content: "";
+  position: absolute;
+  top: var(--space-1);
+  bottom: var(--space-1);
+  left: var(--space-1);
+  width: calc((100% - 3 * var(--space-1)) / 2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: transform 0.2s ease;
+}
+.theme-switch__options[data-selected="dark"]::before {
+  transform: translateX(calc(100% + var(--space-1)));
+}
+.theme-switch__options button {
+  position: relative; /* sits above the sliding box */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  font: inherit;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.theme-switch__options button[aria-pressed="true"] {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-switch__options::before,
+  .theme-switch__options button {
+    transition: none;
+  }
+}
+
+/* Menu button: hidden on wide screens. */
+.menu-button {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--text-strong);
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+.menu-button[aria-expanded="true"] {
+  background: var(--primary-subtle);
+  border-color: var(--primary);
+  color: var(--primary-text);
+}
+
+@media (max-width: 47.99em) {
+  .menu-button {
+    display: inline-flex;
+  }
+  .site-header__panel {
+    display: none;
+  }
+  .site-header__panel.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-5);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    padding: var(--space-4) var(--space-6) var(--space-6);
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+  .site-nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+  .site-nav li + li {
+    border-top: 1px solid var(--border);
+  }
+  .site-nav a {
+    justify-content: space-between;
+    font-size: var(--text-h3);
+    font-weight: 700;
+    padding-block: var(--space-4);
+  }
+  .site-nav a.active {
+    background: var(--primary-subtle);
+    box-shadow: inset 4px 0 0 var(--primary);
+    padding-inline: var(--space-4);
+  }
+  .site-nav .icon {
+    display: block;
+    color: var(--text-muted);
+  }
+  /* In the menu, the round button gives way to the Light / Dark switch. */
+  .theme-toggle {
+    display: none;
+  }
+  .theme-switch {
+    display: block;
+  }
+}
 }
 
 /* --- Page content --- */
