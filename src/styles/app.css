@@ -80,20 +80,47 @@ a {
   flex-wrap: wrap;
 }
 
-.wordmark {
-  font-family: var(--font-display);
-  font-size: var(--text-h2);
-  letter-spacing: -0.015em;
-  text-decoration: none;
+/* Logo. Two images are rendered for each version (light and dark) and CSS
+   shows the right pair. Only one image is visible at a time, so screen readers
+   never see duplicates (the images have alt="" and the link has the name). */
+.logo-link {
+  display: inline-flex;
   margin-right: auto;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
 }
-.wordmark__better {
-  font-weight: 500;
-  color: var(--text-muted);
+.logo {
+  display: block;
+  height: auto;
+  max-width: 100%;
 }
-.wordmark__gloria {
-  font-weight: 700;
-  color: var(--text-strong);
+
+/* Hide every logo image by default. The rules below show exactly one. */
+.logo {
+  display: none;
+}
+.logo--wordmark {
+  width: 180px;
+}
+.logo--full {
+  width: 240px;
+}
+
+/* Narrow screens (below 40em): wordmark. Light theme uses the light image,
+   dark theme uses the on-dark image. */
+@media (max-width: 39.99em) {
+  :root:not([data-theme="dark"]) .logo--wordmark.logo--light,
+  [data-theme="dark"] .logo--wordmark.logo--dark {
+    display: block;
+  }
+}
+
+/* Wide screens (40em and up): full logo, same theme rule. */
+@media (min-width: 40em) {
+  :root:not([data-theme="dark"]) .logo--full.logo--light,
+  [data-theme="dark"] .logo--full.logo--dark {
+    display: block;
+  }
 }
 
 .site-nav ul {

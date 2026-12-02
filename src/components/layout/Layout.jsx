@@ -5,6 +5,7 @@
 
 import Header from "./Header.jsx";
 import Footer from "./Footer.jsx";
+import { T } from "../../lib/I18n.jsx";
 
 export default function Layout({ children }) {
   return (
@@ -12,7 +13,7 @@ export default function Layout({ children }) {
       {/* Skip link: the first thing a keyboard user reaches. It jumps past the
           nav straight to the content. It is visually hidden until focused. */}
       <a className="skip-link" href="#main">
-        Skip to main content
+        <T id="shared.skip" />
       </a>
 
       <Header />
