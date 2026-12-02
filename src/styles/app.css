@@ -100,7 +100,7 @@ a {
   display: none;
 }
 .logo--wordmark {
-  width: 180px;
+  width: 169px;
 }
 .logo--full {
   width: 240px;
@@ -427,7 +427,7 @@ a {
 
 .site-footer__wordmark {
   display: block;
-  width: 180px;
+  width: 169px;
   max-width: 100%;
   height: auto;
   margin-bottom: var(--space-4);

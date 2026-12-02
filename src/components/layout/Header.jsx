@@ -105,14 +105,14 @@ export default function Header() {
             className="logo logo--wordmark logo--light"
             src="/logo/bettergloria-wordmark.svg"
             alt=""
-            width="180"
+            width="169"
             height="40"
           />
           <img
             className="logo logo--wordmark logo--dark"
             src="/logo/bettergloria-wordmark-on-dark.svg"
             alt=""
-            width="180"
+            width="169"
             height="40"
           />
         </NavLink>

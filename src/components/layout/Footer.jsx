@@ -68,7 +68,7 @@ export default function Footer() {
               className="site-footer__wordmark"
               src="/logo/bettergloria-wordmark-on-dark.svg"
               alt="BetterGloria"
-              width="180"
+              width="169"
               height="40"
             />
             <p className="site-footer__disclaimer">
