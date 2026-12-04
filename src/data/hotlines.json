@@ -1,0 +1,37 @@
+{
+  "lastChecked": "2026-12-04",
+  "hotlines": [
+    {
+      "id": "national",
+      "service": "emergency",
+      "numbers": ["911"],
+      "source": "https://gloria.gov.ph/contact.php",
+      "lastChecked": "2026-12-04",
+      "verified": true
+    },
+    {
+      "id": "police",
+      "service": "police",
+      "numbers": ["09453760667", "09985985819"],
+      "source": "https://gloria.gov.ph/contact.php",
+      "lastChecked": "2026-12-04",
+      "verified": true
+    },
+    {
+      "id": "bfp",
+      "service": "fire",
+      "numbers": ["09156031520", "0433981106"],
+      "source": "https://gloria.gov.ph/contact.php",
+      "lastChecked": "2026-12-04",
+      "verified": true
+    },
+    {
+      "id": "mdrrmo",
+      "service": "rescue",
+      "numbers": ["09088165311"],
+      "source": "https://gloria.gov.ph/contact.php",
+      "lastChecked": "2026-12-04",
+      "verified": true
+    }
+  ]
+}

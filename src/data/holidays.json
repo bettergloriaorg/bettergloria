@@ -1,0 +1,33 @@
+{
+  "lastChecked": "2026-12-04",
+  "source": "2027 national days: Proclamation No. 1427 (signed Sept. 8, 2026), checked against the Presidential Communications Office release of Sept. 11, 2026, https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-special-holidays/. 2026 national days: usual calendar, not checked against the 2026 proclamation. Local days provided by Gerson Lacdao. Eid'l Fitr and Eid'l Adha are proclaimed separately once their dates are set: add them here then. Province and town holidays are declared days or weeks ahead: add them when announced. Types: regular, special (special non-working day), local.",
+  "holidays": [
+    { "date": "2026-12-08", "name": "Feast of the Immaculate Conception of Mary", "type": "special" },
+    { "date": "2026-12-24", "name": "Christmas Eve", "type": "special" },
+    { "date": "2026-12-25", "name": "Christmas Day", "type": "regular" },
+    { "date": "2026-12-30", "name": "Rizal Day", "type": "regular" },
+    { "date": "2026-12-31", "name": "Last Day of the Year", "type": "special" },
+    { "date": "2027-01-01", "name": "New Year's Day", "type": "regular" },
+    { "date": "2027-02-06", "name": "Chinese New Year", "type": "special" },
+    { "date": "2027-02-14", "name": "Town Fiesta", "type": "local" },
+    { "date": "2027-02-15", "name": "Town Fiesta", "type": "local" },
+    { "date": "2027-03-25", "name": "Maundy Thursday", "type": "regular" },
+    { "date": "2027-03-26", "name": "Good Friday", "type": "regular" },
+    { "date": "2027-03-27", "name": "Black Saturday", "type": "special" },
+    { "date": "2027-04-09", "name": "Araw ng Kagitingan", "type": "regular" },
+    { "date": "2027-05-01", "name": "Labor Day", "type": "regular" },
+    { "date": "2027-06-12", "name": "Independence Day", "type": "regular" },
+    { "date": "2027-08-21", "name": "Ninoy Aquino Day", "type": "special" },
+    { "date": "2027-08-30", "name": "National Heroes Day", "type": "regular" },
+    { "date": "2027-10-01", "name": "Gloria Founding Anniversary and Kawayanan Festival", "type": "local" },
+    { "date": "2027-11-01", "name": "All Saints' Day", "type": "special" },
+    { "date": "2027-11-02", "name": "All Souls' Day", "type": "special" },
+    { "date": "2027-11-15", "name": "Oriental Mindoro Day", "type": "local" },
+    { "date": "2027-11-30", "name": "Bonifacio Day", "type": "regular" },
+    { "date": "2027-12-08", "name": "Feast of the Immaculate Conception of Mary", "type": "special" },
+    { "date": "2027-12-24", "name": "Christmas Eve", "type": "special" },
+    { "date": "2027-12-25", "name": "Christmas Day", "type": "regular" },
+    { "date": "2027-12-30", "name": "Rizal Day", "type": "regular" },
+    { "date": "2027-12-31", "name": "Last Day of the Year", "type": "special" }
+  ]
+}

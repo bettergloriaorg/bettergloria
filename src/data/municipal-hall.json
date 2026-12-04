@@ -1,0 +1,14 @@
+{
+  "lastChecked": "2026-12-04",
+  "source": "Provided by Gerson Lacdao. Regular hours; update here when they change.",
+  "timezone": "Asia/Manila",
+  "hours": {
+    "mon": ["08:00", "17:00"],
+    "tue": ["08:00", "17:00"],
+    "wed": ["08:00", "17:00"],
+    "thu": ["08:00", "17:00"],
+    "fri": ["08:00", "17:00"],
+    "sat": null,
+    "sun": null
+  }
+}

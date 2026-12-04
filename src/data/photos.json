@@ -1,0 +1,45 @@
+{
+  "lastChecked": "2026-12-04",
+  "photos": [
+    {
+      "id": "balete-river",
+      "file": "balete-river-gsl.webp",
+      "place": "Balete River",
+      "alt": "A calm part of the Balete River lined with trees under a cloudy sky.",
+      "credit": "Gerson Lacdao",
+      "permission": true
+    },
+    {
+      "id": "bamboo-plantation-malubay",
+      "file": "bamboo-plantation-malubay-gsl.webp",
+      "place": "Bamboo Plantation, Malubay",
+      "alt": "Clumps of bamboo trees in a grassy field of the municipal bamboo plantation.",
+      "credit": "Gerson Lacdao",
+      "permission": true
+    },
+    {
+      "id": "buong-lupa",
+      "file": "buong-lupa-gsl.webp",
+      "place": "Buong Lupa",
+      "alt": "Overlooking the winding river at Buong Lupa against the mountains.",
+      "credit": "Gerson Lacdao",
+      "permission": true
+    },
+    {
+      "id": "malubay",
+      "file": "malubay-gsl.webp",
+      "place": "Malubay",
+      "alt": "Rolling green hills of Malubay under a bright blue morning sky.",
+      "credit": "Gerson Lacdao",
+      "permission": true
+    },
+    {
+      "id": "manguyang",
+      "file": "manguyang-gsl.webp",
+      "place": "Manguyang",
+      "alt": "A group of mountain bikers rides through a grassy field toward distant mountains.",
+      "credit": "Gerson Lacdao",
+      "permission": true
+    }
+  ]
+}
