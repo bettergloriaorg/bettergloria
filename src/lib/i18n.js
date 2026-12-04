@@ -1,5 +1,4 @@
-// Looks up a piece of text for a language, with the fallback rules from the
-// handover:
+// Looks up a piece of text for a language, with these fallback rules:
 //   - a Tagalog value is used only if it is filled in AND its fingerprint
 //     matches the current English (otherwise it is "stale");
 //   - in every other case the English text is returned with fallback: true,

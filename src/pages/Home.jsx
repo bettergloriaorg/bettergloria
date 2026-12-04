@@ -1,3 +1,4 @@
+import Hero from "../components/home/Hero.jsx";
 import UpcomingEvents from "../components/home/UpcomingEvents.jsx";
 
 // The home page content. Everything here drops into Layout's {children} slot,
@@ -7,17 +8,8 @@ import UpcomingEvents from "../components/home/UpcomingEvents.jsx";
 export default function Home() {
   return (
     <>
-      {/* Hero. The tagline is small and decorative; the H1 is the real heading
-          that says what the site is, for both search engines and screen readers. */}
-      <section className="hero container">
-        <p className="hero__tagline">Gloria, made clear.</p>
-        <h1 className="type-display-l">
-          Find what you need from the Municipality of Gloria
-        </h1>
-        <p className="type-body-l hero__sub">
-          Services, hotlines, offices and public records, in one place.
-        </p>
-      </section>
+      <Hero />
+
 
       {/* A demo "card row" styled entirely with tokens, no Tailwind. */}
       <section className="container section">

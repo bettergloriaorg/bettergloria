@@ -367,22 +367,116 @@ a {
 }
 
 .hero {
-  padding-block: var(--space-16) var(--space-10);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate; /* keeps the photo and overlay behind the text */
+  color: var(--hero-text);
+  background: var(--footer-bg); /* shown while the photo loads */
+}
+.hero__photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  /* Darkest on the left, where the text is, easing to the lighter overlay on
+     the right. Holds the dark value to 35% so the headline and search box sit
+     on a solid dark area. */
+  background: linear-gradient(
+    to right,
+    var(--hero-scrim-strong) 0%,
+    var(--hero-scrim-strong) 35%,
+    var(--hero-scrim) 100%
+  );
+}
+.hero__content {
+  padding-block: var(--space-16) var(--space-16);
 }
 .hero__tagline {
   font-family: var(--font-display);
   font-weight: 600;
-  color: var(--primary-text);
+  color: var(--footer-heading);
   margin: 0 0 var(--space-2);
 }
 .hero h1 {
   margin: 0 0 var(--space-4);
-  color: var(--text-strong);
+  color: var(--hero-text);
+  max-width: 22ch;
 }
 .hero__sub {
-  color: var(--text-muted);
+  color: var(--hero-text-muted);
   margin: 0;
   max-width: 40ch;
+}
+
+/* Search (placeholder: does nothing yet) */
+.hero__search {
+  margin-top: var(--space-8);
+  max-width: 36rem;
+}
+.hero__search-label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-weight: 600;
+}
+.hero__search-row {
+  display: flex;
+  gap: var(--space-2);
+}
+.hero__search-row input {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding-inline: var(--space-4);
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+}
+.hero__search-row input::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+.hero__search-row button {
+  min-height: 48px;
+  padding-inline: var(--space-5);
+  font: inherit;
+  font-weight: 700;
+  color: var(--on-primary);
+  background: var(--primary);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+.hero__search-row button:hover {
+  background: var(--primary-hover);
+}
+.hero__search-helper {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-body-s);
+  color: var(--hero-text-muted);
+}
+/* The default focus ring is dark green; use a light one on the photo. */
+.hero :where(input, button):focus-visible {
+  outline-color: var(--footer-heading);
+}
+
+.hero__credit {
+  position: absolute;
+  right: var(--space-4);
+  bottom: var(--space-3);
+  margin: 0;
+  max-width: calc(100% - 2 * var(--space-4));
+  font-size: var(--text-caption);
+  text-align: right;
+  color: var(--hero-text-muted);
 }
 
 /* Card grid, tokens only. */

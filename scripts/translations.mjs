@@ -22,7 +22,8 @@ const EN_DIR = path.join(root, "src/data/en");
 const TL_DIR = path.join(root, "src/data/tl");
 const FILE_NAME = /^[a-z0-9-]+\.json$/;
 
-// Emergency content must be translated before launch (see the handover).
+// Emergency content must be translated before launch, so the check fails if it
+// is untranslated or stale.
 const isEmergency = (file, key) =>
   file === "emergency.json" || key.startsWith("emergency.");
 

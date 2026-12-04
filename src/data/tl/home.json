@@ -1,0 +1,34 @@
+{
+  "hero.tagline": {
+    "text": "Gloria, made clear.",
+    "source": ""
+  },
+  "hero.title": {
+    "text": "Hanapin ang kailangan mo sa Munisipyo ng Gloria",
+    "source": "398bcc4f"
+  },
+  "hero.sub": {
+    "text": "Serbisyo, hotline, opisina, at pampublikong datos, sa isang lugar.",
+    "source": "c8eb087e"
+  },
+  "hero.search.label": {
+    "text": "Ano ang kailangan mo?",
+    "source": "5e1ed7b6"
+  },
+  "hero.search.placeholder": {
+    "text": "Subukan ang \"business permit\" o \"iskedyul ng basura\"",
+    "source": "bdb1025e"
+  },
+  "hero.search.button": {
+    "text": "Hanapin",
+    "source": "c646a2c9"
+  },
+  "hero.search.helper": {
+    "text": "O mag-browse ayon sa seksyon sa ibaba.",
+    "source": "e46095e9"
+  },
+  "hero.photoBy": {
+    "text": "Kuha ni",
+    "source": "1faa2e88"
+  }
+}

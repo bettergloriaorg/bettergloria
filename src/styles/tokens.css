@@ -86,6 +86,16 @@
   --radius-pill: 999px;
 }
 
+/* Hero photo overlay: deep brand green over the photo so white text keeps AA
+   contrast (about 5:1 or better) even on a very bright photo. Same in both
+   themes. */
+:root {
+  --hero-scrim: rgb(7 52 37 / 0.72);        /* right side: the photo shows through */
+  --hero-scrim-strong: rgb(7 52 37 / 0.92); /* left side, behind the text */
+  --hero-text: #ffffff;
+  --hero-text-muted: #e3e8e5;
+}
+
 /* The footer is a dark band in BOTH themes (it matches the design), so these
    tokens have one value and no dark override. Contrast on --footer-bg:
    --footer-link 14:1, --footer-text 11:1, --footer-muted 6.4:1,
