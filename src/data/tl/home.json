@@ -30,5 +30,41 @@
   "hero.photoBy": {
     "text": "Kuha ni",
     "source": "1faa2e88"
+  },
+  "hotlines.heading": {
+    "text": "May emergency?",
+    "source": "530a13e2"
+  },
+  "hotlines.call": {
+    "text": "Tawagan ang",
+    "source": "341dd0c9"
+  },
+  "hotlines.service.emergency": {
+    "text": "Pambansang emergency hotline",
+    "source": "b1b8221b"
+  },
+  "hotlines.service.police": {
+    "text": "Pulisya",
+    "source": "d01c571b"
+  },
+  "hotlines.service.fire": {
+    "text": "Bumbero",
+    "source": "0ed762f9"
+  },
+  "hotlines.service.rescue": {
+    "text": "MDRRMO (sakuna, rescue)",
+    "source": "daffd935"
+  },
+  "hotlines.source": {
+    "text": "Pinagkunan",
+    "source": "61e2a3f8"
+  },
+  "hotlines.lastChecked": {
+    "text": "Huling tingin",
+    "source": "46c91274"
+  },
+  "hotlines.all": {
+    "text": "Lahat ng hotline at opisina",
+    "source": "9e8159ae"
   }
 }

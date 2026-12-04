@@ -9,6 +9,7 @@
 import { useState } from "react";
 import { T, useT } from "../../lib/I18n.jsx";
 import { pickHeroPhoto } from "../../lib/heroPhoto.js";
+import Icon from "../ui/Icon.jsx";
 
 export default function Hero() {
   const t = useT();
@@ -34,12 +35,13 @@ export default function Hero() {
         {/* The tagline is small and decorative. The H1 is the page's one
             real heading and comes first in the document. */}
         <p className="hero__tagline">
+          <span className="hero__rule" aria-hidden="true" />
           <T id="home.hero.tagline" />
         </p>
-        <h1 className="type-display-l">
+        <h1>
           <T id="home.hero.title" />
         </h1>
-        <p className="type-body-l hero__sub">
+        <p className="hero__sub">
           <T id="home.hero.sub" />
         </p>
 
@@ -53,6 +55,7 @@ export default function Hero() {
             <T id="home.hero.search.label" />
           </label>
           <div className="hero__search-row">
+            <Icon name="search" size={22} />
             <input
               id="hero-search"
               type="search"
@@ -65,6 +68,7 @@ export default function Hero() {
             </button>
           </div>
           <p className="hero__search-helper">
+            <Icon name="arrow-down" size={16} />
             <T id="home.hero.search.helper" />
           </p>
         </form>
@@ -72,6 +76,7 @@ export default function Hero() {
 
       {photo && (
         <p className="hero__credit">
+          <Icon name="camera" size={16} />
           {photo.place} · <T id="home.hero.photoBy" /> {photo.credit}
         </p>
       )}

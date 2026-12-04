@@ -90,8 +90,10 @@
    contrast (about 5:1 or better) even on a very bright photo. Same in both
    themes. */
 :root {
-  --hero-scrim: rgb(7 52 37 / 0.72);        /* right side: the photo shows through */
-  --hero-scrim-strong: rgb(7 52 37 / 0.92); /* left side, behind the text */
+  --hero-scrim: rgb(7 52 37 / 0.78);        /* phones: uniform, text spans the width */
+  --hero-scrim-strong: rgb(7 52 37 / 0.95); /* left side, behind the text */
+  --hero-scrim-mid: rgb(7 52 37 / 0.78);    /* middle of the gradient */
+  --hero-scrim-clear: rgb(7 52 37 / 0.4);   /* right side on wide screens: photo shows */
   --hero-text: #ffffff;
   --hero-text-muted: #e3e8e5;
 }

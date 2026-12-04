@@ -1,4 +1,6 @@
 import Hero from "../components/home/Hero.jsx";
+import Hotlines from "../components/home/Hotlines.jsx";
+import NodeBand from "../components/home/NodeBand.jsx";
 import UpcomingEvents from "../components/home/UpcomingEvents.jsx";
 
 // The home page content. Everything here drops into Layout's {children} slot,
@@ -9,6 +11,8 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <NodeBand />
+      <Hotlines />
 
 
       {/* A demo "card row" styled entirely with tokens, no Tailwind. */}

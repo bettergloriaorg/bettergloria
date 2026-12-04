@@ -6,5 +6,14 @@
   "hero.search.placeholder": "Try \"business permit\" or \"garbage schedule\"",
   "hero.search.button": "Search",
   "hero.search.helper": "Or browse by section below.",
-  "hero.photoBy": "Photo by"
+  "hero.photoBy": "Photo by",
+  "hotlines.heading": "Emergency",
+  "hotlines.call": "Call",
+  "hotlines.service.emergency": "National emergency hotline",
+  "hotlines.service.police": "Police",
+  "hotlines.service.fire": "Fire",
+  "hotlines.service.rescue": "MDRRMO (disaster, rescue)",
+  "hotlines.source": "Source",
+  "hotlines.lastChecked": "Last checked",
+  "hotlines.all": "All hotlines and offices"
 }
