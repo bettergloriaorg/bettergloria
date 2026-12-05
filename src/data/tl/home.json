@@ -66,5 +66,389 @@
   "hotlines.all": {
     "text": "Lahat ng hotline at opisina",
     "source": "9e8159ae"
+  },
+  "today.heading": {
+    "text": "Ngayon sa Gloria",
+    "source": "37c5382b"
+  },
+  "today.weather.title": {
+    "text": "Panahon sa Gloria",
+    "source": "282fb092"
+  },
+  "today.weather.live": {
+    "text": "Live",
+    "source": ""
+  },
+  "today.weather.nowLine": {
+    "text": "{condition} · Pakiramdam ay {temp}°",
+    "source": "4aa8ad07"
+  },
+  "today.weather.rain": {
+    "text": "Ulan",
+    "source": "09d001f3"
+  },
+  "today.weather.humidity": {
+    "text": "Humidity",
+    "source": ""
+  },
+  "today.weather.wind": {
+    "text": "Hangin",
+    "source": "94413d27"
+  },
+  "today.weather.next": {
+    "text": "Susunod na 5 araw",
+    "source": "b42308fa"
+  },
+  "today.weather.forecastSource": {
+    "text": "Forecast · Source: Open-Meteo",
+    "source": ""
+  },
+  "today.weather.source": {
+    "text": "Na-update {time} · Pinagkunan: Open-Meteo",
+    "source": "c4ac87de"
+  },
+  "today.weather.dayLine": {
+    "text": "{rain}% rain · {condition}",
+    "source": ""
+  },
+  "today.weather.unavailable": {
+    "text": "Hindi makuha ang panahon sa ngayon.",
+    "source": "05e8843d"
+  },
+  "today.weather.code.clear": {
+    "text": "Sunny",
+    "source": ""
+  },
+  "today.weather.code.partly": {
+    "text": "Partly cloudy",
+    "source": ""
+  },
+  "today.weather.code.cloudy": {
+    "text": "Cloudy",
+    "source": ""
+  },
+  "today.weather.code.fog": {
+    "text": "Foggy",
+    "source": ""
+  },
+  "today.weather.code.drizzle": {
+    "text": "Light rain",
+    "source": ""
+  },
+  "today.weather.code.rain": {
+    "text": "Rain",
+    "source": ""
+  },
+  "today.weather.code.showers": {
+    "text": "Rain showers",
+    "source": ""
+  },
+  "today.weather.code.storm": {
+    "text": "Thunderstorms",
+    "source": ""
+  },
+  "today.sea.title": {
+    "text": "Lagay ng dagat",
+    "source": "bf4f2b36"
+  },
+  "today.sea.waveLine": {
+    "text": "{level} ang alon sa baybayin ng Gloria",
+    "source": "ca25e737"
+  },
+  "today.sea.level.calm": {
+    "text": "Calm",
+    "source": ""
+  },
+  "today.sea.level.slight": {
+    "text": "Slight",
+    "source": ""
+  },
+  "today.sea.level.moderate": {
+    "text": "Katamtaman",
+    "source": "0a93e020"
+  },
+  "today.sea.level.rough": {
+    "text": "Rough",
+    "source": ""
+  },
+  "today.sea.wind": {
+    "text": "Hangin sa dagat",
+    "source": "b6d8f347"
+  },
+  "today.sea.period": {
+    "text": "Time between waves",
+    "source": ""
+  },
+  "today.sea.seconds": {
+    "text": "{n} sec",
+    "source": ""
+  },
+  "today.sea.galeNone": {
+    "text": "Walang gale warning sa baybaying ito",
+    "source": "8d9692e8"
+  },
+  "today.sea.galeActive": {
+    "text": "May gale warning: huwag pumalaot ang maliliit na bangka",
+    "source": "98730c86"
+  },
+  "today.sea.galeUnknown": {
+    "text": "We couldn't confirm the gale warning. Check PAGASA before going out to sea.",
+    "source": "3a0f5b21"
+  },
+  "today.sea.galeLink": {
+    "text": "PAGASA gale warnings",
+    "source": ""
+  },
+  "today.sea.source": {
+    "text": "Alon: Open-Meteo Marine · Gale warning: PAGASA",
+    "source": "0df75376"
+  },
+  "today.sea.unavailable": {
+    "text": "Sea conditions are unavailable right now.",
+    "source": ""
+  },
+  "today.hall.title": {
+    "text": "Munisipyo",
+    "source": "2a5237fe"
+  },
+  "today.hall.open": {
+    "text": "Bukas ngayon",
+    "source": "c48a3425"
+  },
+  "today.hall.closed": {
+    "text": "Sarado ngayon",
+    "source": "16ee46e9"
+  },
+  "today.hall.opensDay": {
+    "text": "Bukas sa {day}, {time}",
+    "source": "aa05aec5"
+  },
+  "today.hall.opensToday": {
+    "text": "Opens today, {time}",
+    "source": ""
+  },
+  "today.hall.closesAt": {
+    "text": "Open until {time}",
+    "source": ""
+  },
+  "today.hall.holiday": {
+    "text": "Sarado sa {date} dahil sa {holiday}.",
+    "source": "2c228da8"
+  },
+  "today.hall.weekdays": {
+    "text": "Monday to Friday",
+    "source": ""
+  },
+  "today.hall.weekends": {
+    "text": "Weekends and holidays",
+    "source": ""
+  },
+  "today.hall.closedWord": {
+    "text": "Closed",
+    "source": ""
+  },
+  "today.hall.link": {
+    "text": "Oras at kontak ng mga opisina",
+    "source": "1da46ed0"
+  },
+  "today.loading": {
+    "text": "Loading…",
+    "source": ""
+  },
+  "tasks.heading": {
+    "text": "What do you need to get done?",
+    "source": ""
+  },
+  "tasks.clearance.label": {
+    "text": "Barangay clearance",
+    "source": ""
+  },
+  "tasks.clearance.line": {
+    "text": "Ano ang dalhin at saan pumunta",
+    "source": "4d80a6cf"
+  },
+  "tasks.permit.label": {
+    "text": "Business permit",
+    "source": ""
+  },
+  "tasks.permit.line": {
+    "text": "Bago, renewal, requirements at bayad",
+    "source": "a4f6ca27"
+  },
+  "tasks.records.label": {
+    "text": "Birth, kasal, death records",
+    "source": "8868debe"
+  },
+  "tasks.records.line": {
+    "text": "Humiling ng sertipiko o kopya",
+    "source": "26b62044"
+  },
+  "tasks.garbage.label": {
+    "text": "Iskedyul ng basura",
+    "source": "53c5c6e9"
+  },
+  "tasks.garbage.line": {
+    "text": "Araw ng koleksyon bawat barangay",
+    "source": "b0037e3a"
+  },
+  "tasks.ids.label": {
+    "text": "Senior, PWD, solo parent IDs",
+    "source": ""
+  },
+  "tasks.ids.line": {
+    "text": "Paano mag-apply at ano ang makukuha",
+    "source": "3a9357ac"
+  },
+  "tasks.hotlines.label": {
+    "text": "Emergency hotlines",
+    "source": ""
+  },
+  "tasks.hotlines.line": {
+    "text": "Lahat ng numero para sa Gloria",
+    "source": "dea4217a"
+  },
+  "know.heading": {
+    "text": "Kilalanin ang Gloria",
+    "source": "643ee30d"
+  },
+  "know.intro": {
+    "text": "Ang aming mga lugar, mga tao at araw-araw na buhay sa 27 barangay, sa mata ng mga lokal na photographer.",
+    "source": "9adb7a8f"
+  },
+  "know.explore": {
+    "text": "Tuklasin ang Gloria",
+    "source": "5b101c34"
+  },
+  "know.invite": {
+    "text": "Kumukuha ka ba ng litrato ng Gloria? Ibahagi sa amin at bibigyan ka namin ng credit saan man ito lumabas.",
+    "source": "0b4f35f2"
+  },
+  "know.inviteButton": {
+    "text": "Ibahagi ang iyong litrato",
+    "source": "d1bd1e6c"
+  },
+  "events.heading": {
+    "text": "Mga paparating na pista at event",
+    "source": "c6afefe2"
+  },
+  "events.categoryBarangay": {
+    "text": "Pista ng barangay",
+    "source": "e2fe344a"
+  },
+  "events.categoryTown": {
+    "text": "Event ng bayan",
+    "source": "68809cfd"
+  },
+  "events.feast": {
+    "text": "Kapistahan ng {patron}",
+    "source": "4632b5ef"
+  },
+  "events.calendar": {
+    "text": "Buong kalendaryo",
+    "source": "dc60364a"
+  },
+  "browse.heading": {
+    "text": "Tingnan lahat",
+    "source": "ea1993c0"
+  },
+  "browse.intro": {
+    "text": "Didn't find it above? Every part of the site starts here.",
+    "source": ""
+  },
+  "browse.services.label": {
+    "text": "Serbisyo",
+    "source": "63b30055"
+  },
+  "browse.services.line": {
+    "text": "Requirements, bayad, at hakbang sa bawat transaksyon",
+    "source": "c5f4dd96"
+  },
+  "browse.government.label": {
+    "text": "Pamahalaan",
+    "source": "7f5ea176"
+  },
+  "browse.government.line": {
+    "text": "Mga opisyal, departamento, at paano sila kontakin",
+    "source": "d2135d3f"
+  },
+  "browse.hotlines.label": {
+    "text": "Hotline at opisina",
+    "source": "d124ec4b"
+  },
+  "browse.hotlines.line": {
+    "text": "Lahat ng pampublikong numero ng Gloria",
+    "source": "e18d5a27"
+  },
+  "browse.barangays.label": {
+    "text": "Barangay",
+    "source": "e2af38cd"
+  },
+  "browse.barangays.line": {
+    "text": "Kontak at detalye ng lahat ng 27 barangay",
+    "source": "d6e9b1fc"
+  },
+  "browse.transparency.label": {
+    "text": "Transparency",
+    "source": ""
+  },
+  "browse.transparency.line": {
+    "text": "Badyet, proyekto, at pampublikong datos",
+    "source": "e7891866"
+  },
+  "browse.about.label": {
+    "text": "Tungkol sa Gloria",
+    "source": "d19fb586"
+  },
+  "browse.about.line": {
+    "text": "Ang bayan, kasaysayan, at mga tao nito",
+    "source": "16d0fdd8"
+  },
+  "note.title": {
+    "text": "Ang BetterGloria ay volunteer-run na community site, hindi ang opisyal na website ng munisipyo.",
+    "source": "a6dc711c"
+  },
+  "note.body": {
+    "text": "Tinitipon namin ang pampublikong impormasyon ng Gloria sa isang lugar, at naka-link ang bawat source.",
+    "source": "3397e6b8"
+  },
+  "note.link": {
+    "text": "Narito ang ibig sabihin nito.",
+    "source": "ceaaf18a"
+  },
+  "hero.chip.weather": {
+    "text": "{temp}°C, {condition}",
+    "source": ""
+  },
+  "hero.chip.hallOpen": {
+    "text": "Municipal Hall open · Closes {time}",
+    "source": ""
+  },
+  "hero.chip.hallOpensToday": {
+    "text": "Municipal Hall closed · Opens today {time}",
+    "source": ""
+  },
+  "hero.chip.hallClosed": {
+    "text": "Municipal Hall closed · Opens {day} {time}",
+    "source": ""
+  },
+  "today.weather.hours": {
+    "text": "Next hours",
+    "source": ""
+  },
+  "today.weather.sunrise": {
+    "text": "Sunrise",
+    "source": ""
+  },
+  "today.weather.sunset": {
+    "text": "Sunset",
+    "source": ""
+  },
+  "today.hall.closures": {
+    "text": "Upcoming closures",
+    "source": ""
+  },
+  "today.hall.map": {
+    "text": "Open in Google Maps",
+    "source": ""
   }
 }

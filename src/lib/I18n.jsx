@@ -8,6 +8,7 @@
 
 import { createContext, useContext } from "react";
 import { lookup } from "./i18n.js";
+import { withDots } from "../components/ui/Dot.jsx";
 
 const LangContext = createContext("en");
 
@@ -27,5 +28,5 @@ export function useT() {
 export function T({ id }) {
   const lang = useLang();
   const { text, fallback } = lookup(lang, id);
-  return fallback ? <span lang="en">{text}</span> : text;
+  return fallback ? <span lang="en">{withDots(text)}</span> : withDots(text);
 }

@@ -666,10 +666,363 @@ a {
 .source-note {
   margin: var(--space-4) 0 0;
   font-size: var(--text-caption);
+  font-weight: 300; /* lighter than body text (400) */
   color: var(--text-muted);
 }
 .source-note a {
   color: var(--link);
+}
+
+
+/* ---------- Today in Gloria (home) ---------- */
+.today__heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.4rem + 1.8vw, 2.25rem); /* 28 → 36 */
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-strong);
+}
+.today__date {
+  margin: var(--space-2) 0 var(--space-8);
+  font-size: var(--text-body-l);
+  color: var(--text-muted);
+}
+.today__cards {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 64em) {
+  .today__cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.today-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-6) var(--space-5);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+@media (min-width: 48em) {
+  .today-card {
+    padding: 28px;
+  }
+}
+.today-card__head,
+.today-card__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.today-card__top {
+  justify-content: space-between;
+}
+.today-card__tile {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  color: var(--primary-text);
+  background: var(--primary-subtle);
+}
+.today-card__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.9375rem; /* 15px */
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.today-card__message {
+  margin: 0;
+  color: var(--text-muted);
+}
+.today-card__sub {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-body-s);
+  color: var(--text);
+}
+.today-card__source {
+  margin: auto 0 0;
+}
+.today-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--primary-text);
+}
+.today-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary-text);
+  background: var(--primary-subtle);
+  border-radius: var(--radius-pill);
+}
+.today-live__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.today-weather__now {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  color: var(--secondary);
+}
+.today-weather__now svg {
+  flex: none;
+}
+.today-weather__temp {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 2rem + 1.2vw, 2.75rem); /* 36 → 44 */
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text-strong);
+}
+.today-weather__cond {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-body-s);
+  color: var(--text);
+}
+.today-big {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.7rem + 1.4vw, 2.5rem); /* 32 → 40 */
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text-strong);
+}
+.today-big--hall {
+  font-size: clamp(1.5rem, 1.3rem + 1vw, 1.75rem); /* 24 → 28 */
+  font-weight: 700;
+}
+
+.today-stats {
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+}
+.today-stats > div {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+}
+.today-stats dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+@media (max-width: 39.99em) {
+  .today-stats > div {
+    padding-inline: var(--space-2);
+  }
+  .today-stats dd {
+    font-size: var(--text-body-s);
+    white-space: nowrap;
+  }
+}
+.today-stats dd {
+  margin: var(--space-1) 0 0;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.gale {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 12px 14px;
+  font-size: var(--text-body-s);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+}
+.gale > svg {
+  flex: none;
+  margin-top: 2px;
+}
+.gale--none {
+  color: var(--primary-text);
+  background: var(--primary-subtle);
+}
+.gale--active {
+  color: var(--danger-text);
+  background: var(--danger-subtle);
+}
+.gale--unknown {
+  color: var(--warning-text);
+  background: var(--warning-subtle);
+}
+.gale a {
+  color: inherit;
+}
+
+.hall-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  align-self: flex-start;
+  margin: 0;
+  padding: 4px 12px;
+  font-size: var(--text-body-s);
+  font-weight: 700;
+  color: var(--text-strong);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+}
+.hall-pill__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-muted);
+}
+.hall-pill--open .hall-pill__dot {
+  background: var(--primary);
+}
+.hall-hours {
+  display: none;
+  margin: 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+@media (min-width: 48em) {
+  .hall-hours {
+    display: block;
+  }
+}
+.hall-hours > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-1);
+  font-size: var(--text-body-s);
+}
+.hall-hours dt {
+  color: var(--text-muted);
+}
+.hall-hours dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+/* Forecast: five days. Phones get the compact row inside the weather card;
+   wider screens get the strip under the cards. */
+.forecast {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: var(--space-3);
+}
+.forecast p {
+  margin: 0;
+}
+.forecast--in-card {
+  gap: var(--space-1);
+  justify-content: space-between;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+  color: var(--primary-text);
+}
+.forecast--in-card li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.forecast--in-card .forecast__day {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.forecast--in-card .forecast__temps {
+  font-size: 0.75rem;
+  color: var(--text);
+  white-space: nowrap;
+}
+.forecast-strip {
+  display: none;
+  margin-top: var(--space-8);
+}
+@media (min-width: 48em) {
+  .forecast-strip {
+    display: block;
+  }
+  /* Wider screens show the next hours in the card instead of days, because
+     the five-day strip below already covers the days. */
+  .forecast--in-card {
+    display: none;
+  }
+}
+.forecast-strip__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+.forecast-strip__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.forecast-strip__source {
+  margin: 0;
+}
+.forecast--strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--space-4);
+}
+.forecast--strip li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  color: var(--primary-text);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.forecast--strip li > svg {
+  grid-row: 1 / span 3;
+}
+.forecast--strip .forecast__day {
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+.forecast--strip .forecast__temps {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.forecast--strip .forecast__detail {
+  font-size: var(--text-caption);
+  color: var(--text);
 }
 
 /* Card grid, tokens only. */
@@ -699,10 +1052,9 @@ a {
 /* --- Footer --- */
 
 .site-footer {
-  margin-top: var(--space-16);
   background: var(--footer-bg);
   color: var(--footer-text);
-  padding-block: var(--space-10) var(--space-8);
+  padding-block: var(--space-16) var(--space-8);
 }
 .site-footer p {
   margin: 0;
@@ -846,4 +1198,429 @@ a {
   margin: var(--space-1) 0 0;
   color: var(--text-muted);
   font-size: var(--text-body-s);
+}
+
+/* ---------- Home: shared section pieces ---------- */
+.section-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.4rem + 1.8vw, 2.25rem); /* 28 → 36 */
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-strong);
+}
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-8);
+  margin-bottom: var(--space-8);
+}
+.section-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--primary-text);
+}
+/* The events section places its list right under the heading row. */
+.section-head + .event-list {
+  margin-top: 0;
+}
+
+/* ---------- Home: common tasks ---------- */
+.tasks {
+  list-style: none;
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0 var(--space-8);
+}
+@media (min-width: 40em) {
+  .tasks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 64em) {
+  .tasks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.task {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--border);
+  color: inherit;
+  text-decoration: none;
+}
+a.task:hover .task__label {
+  text-decoration: underline;
+}
+.task__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  color: var(--primary-text);
+  background: var(--primary-subtle);
+}
+.task__text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+.task__label {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-strong);
+}
+.task__line {
+  color: var(--text-muted);
+}
+.task__arrow {
+  flex: none;
+  color: var(--primary-text);
+}
+
+/* ---------- Home: get to know Gloria ---------- */
+.know {
+  background: var(--surface-sunken);
+}
+.know__intro {
+  max-width: 40rem;
+}
+.know__intro p {
+  margin: var(--space-3) 0 0;
+}
+.mosaic {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: minmax(0, 1fr);
+}
+.mosaic figure {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  min-height: 15rem;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--footer-bg);
+}
+.mosaic img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mosaic figcaption {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-4);
+  max-width: calc(100% - 2 * var(--space-4));
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: var(--text-body-s);
+  font-weight: 300;
+  color: #ffffff;
+  background: var(--hero-scrim-strong);
+  border-radius: var(--radius-pill);
+}
+.mosaic figcaption svg {
+  flex: none;
+}
+@media (min-width: 48em) {
+  .mosaic {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 26.25rem);
+    grid-template-rows: repeat(2, 15rem);
+  }
+  /* The grid sets the heights here; the phone minimum would push the two
+     right-hand photos past their rows and eat into the gap. */
+  .mosaic figure {
+    min-height: 0;
+  }
+  .mosaic__item--0 {
+    grid-row: 1 / span 2;
+  }
+}
+.invite {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+  padding: var(--space-5) var(--space-6);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.invite__icon {
+  color: var(--secondary-text);
+}
+.invite p {
+  flex: 1 1 18rem;
+  margin: 0;
+}
+.invite__button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 18px;
+  font-weight: 600;
+  color: var(--primary-text);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+}
+
+/* ---------- Home: browse everything ---------- */
+.browse {
+  padding-block: var(--space-16);
+  background: var(--deep-bg);
+}
+.browse .section-title {
+  color: var(--deep-strong);
+}
+.browse__intro {
+  margin: 0;
+  font-size: var(--text-body-l);
+  color: var(--deep-muted);
+}
+.browse__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 40em) {
+  .browse__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 64em) {
+  .browse__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.browse__card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--deep-text);
+  text-decoration: none;
+}
+.browse__bar {
+  width: 56px;
+  height: 6px;
+  border-radius: 3px;
+}
+.browse__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  color: var(--deep-strong);
+}
+.browse__label {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 700;
+}
+a.browse__card:hover .browse__label {
+  text-decoration: underline;
+}
+.browse :focus-visible {
+  outline-color: var(--footer-heading);
+}
+
+/* ---------- Home: unofficial note ---------- */
+.note {
+  padding-block: var(--space-10);
+  background: var(--secondary-subtle);
+}
+.note__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+.note__badge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--secondary-text);
+  background: var(--surface-raised);
+}
+.note__title {
+  margin: 0 0 var(--space-1);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-l);
+  font-weight: 600;
+  color: var(--text-strong);
+}
+.note__body {
+  margin: 0;
+}
+.note__body a {
+  font-weight: 600;
+  color: var(--secondary-text);
+}
+
+/* ---------- Hero status chips ---------- */
+.hero__chips {
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 8px 14px;
+  font-size: var(--text-body-s);
+  font-weight: 500;
+  color: var(--hero-text);
+  background: rgb(255 255 255 / 0.12);
+  border: 1px solid rgb(255 255 255 / 0.3);
+  border-radius: var(--radius-pill);
+}
+.chip svg {
+  flex: none;
+}
+
+/* Weather card: the next hours and sunrise/sunset (wider screens only) */
+.hours {
+  display: none;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+@media (min-width: 48em) {
+  .hours {
+    display: block;
+  }
+}
+.hours__title {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-body-s);
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.hours__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  color: var(--primary-text);
+}
+.hours__list li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.hours__list p {
+  margin: 0;
+}
+.hours__time {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.hours__temp {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.hours__rain {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.hours__sun {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: var(--space-4) 0 0;
+  font-size: var(--text-body-s);
+  color: var(--text);
+}
+.hours__sun span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Municipal Hall card: upcoming closures and address */
+.hall-closures {
+  display: none;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+@media (min-width: 48em) {
+  .hall-closures {
+    display: block;
+  }
+}
+.hall-closures__title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-body-s);
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.hall-closures ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hall-closures li {
+  display: flex;
+  gap: var(--space-3);
+  padding-block: var(--space-1);
+  font-size: var(--text-body-s);
+}
+.hall-closures time {
+  flex: none;
+  min-width: 6rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.hall-address {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-top: auto;
+  font-style: normal;
+  font-size: var(--text-body-s);
+  color: var(--text);
+}
+.hall-address svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--primary-text);
+}
+.hall-address a {
+  color: var(--link);
 }

@@ -39,3 +39,12 @@ export function lookup(lang, id) {
   }
   return { text: en, lang: "en", fallback: true };
 }
+
+// Puts values into a text that has {name} placeholders, for example
+// fill("Opens {day}, {time}", { day: "Tuesday", time: "8:00 AM" }). Placeholders
+// let each language order the words its own way.
+export function fill(text, values) {
+  return text.replace(/\{(\w+)\}/g, (match, name) =>
+    name in values ? values[name] : match
+  );
+}

@@ -1,0 +1,29 @@
+// A short, friendly statement of what this site is. Styled quietly, not as a
+// warning: the full disclaimer is in the footer.
+
+import { Link } from "react-router-dom";
+import { T } from "../../lib/I18n.jsx";
+import Icon from "../ui/Icon.jsx";
+
+export default function UnofficialNote() {
+  return (
+    <section className="note" aria-labelledby="note-heading">
+      <div className="container note__inner">
+        <span className="note__badge" aria-hidden="true">
+          <Icon name="info" size={22} />
+        </span>
+        <div>
+          <h2 id="note-heading" className="note__title">
+            <T id="home.note.title" />
+          </h2>
+          <p className="note__body">
+            <T id="home.note.body" />{" "}
+            <Link to="/about">
+              <T id="home.note.link" />
+            </Link>
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}

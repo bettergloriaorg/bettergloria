@@ -224,3 +224,12 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+
+/* The dark green "Browse everything" band is dark in BOTH themes, so these
+   have one value. Contrast on --deep-bg: --deep-text 10:1, --deep-muted 9:1. */
+:root {
+  --deep-bg: #073425;
+  --deep-text: #c9dcd3;
+  --deep-muted: #a6e2c5;
+  --deep-strong: #ffffff;
+}

@@ -10,6 +10,8 @@ import { useState } from "react";
 import { T, useT } from "../../lib/I18n.jsx";
 import { pickHeroPhoto } from "../../lib/heroPhoto.js";
 import Icon from "../ui/Icon.jsx";
+import Dot from "../ui/Dot.jsx";
+import HeroChips from "./HeroChips.jsx";
 
 export default function Hero() {
   const t = useT();
@@ -72,12 +74,16 @@ export default function Hero() {
             <T id="home.hero.search.helper" />
           </p>
         </form>
+
+        <HeroChips />
       </div>
 
       {photo && (
         <p className="hero__credit">
           <Icon name="camera" size={16} />
-          {photo.place} · <T id="home.hero.photoBy" /> {photo.credit}
+          <span>
+            {photo.place} <Dot /> <T id="home.hero.photoBy" /> {photo.credit}
+          </span>
         </p>
       )}
     </section>
