@@ -5,7 +5,7 @@
 // a list of numbers. An entry that is not marked verified is never shown, so
 // an unconfirmed number cannot reach the page.
 
-import { Link } from "react-router-dom";
+import { LocalLink as Link } from "../ui/LocalLink.jsx";
 import data from "../../data/hotlines.json";
 import { T, useT, useLang } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";

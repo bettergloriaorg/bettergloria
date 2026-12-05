@@ -267,18 +267,6 @@
       }
     },
     {
-      "id": "fiesta-poblacion",
-      "title": "Poblacion Fiesta",
-      "category": "barangay-fiesta",
-      "barangay": "Poblacion",
-      "patron": "Sacred Heart",
-      "date": {
-        "rule": "fixed",
-        "month": 2,
-        "day": 15
-      }
-    },
-    {
       "id": "fiesta-maligaya",
       "title": "Maligaya Fiesta",
       "category": "barangay-fiesta",

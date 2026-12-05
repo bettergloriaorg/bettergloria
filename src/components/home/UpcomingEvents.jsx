@@ -2,11 +2,10 @@
 // It reads src/data/events.json and shows the next three events from today,
 // so it never needs editing when the year rolls over.
 
-import { Link } from "react-router-dom";
+import { LocalLink as Link } from "../ui/LocalLink.jsx";
 import data from "../../data/events.json";
 import { getUpcomingEvents, isoDate } from "../../lib/events.js";
-import { T, useT, useLang } from "../../lib/I18n.jsx";
-import { fill } from "../../lib/i18n.js";
+import { T, useLang, useRich } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";
 import Dot from "../ui/Dot.jsx";
 
@@ -14,10 +13,13 @@ import Dot from "../ui/Dot.jsx";
 const CALENDAR_PAGE_READY = false;
 
 export default function UpcomingEvents() {
-  const t = useT();
+  const { rich } = useRich();
   const lang = useLang();
   const locale = lang === "tl" ? "fil-PH" : "en-PH";
-  const monthFormat = new Intl.DateTimeFormat(locale, { month: "short" });
+  // The small date badge always shows the English month ("Dec"), even on
+  // Tagalog pages, because a full Tagalog month does not fit in it. The full
+  // date next to it stays in the page language.
+  const monthFormat = new Intl.DateTimeFormat("en-PH", { month: "short" });
   const fullFormat = new Intl.DateTimeFormat(locale, {
     weekday: "long",
     month: "long",
@@ -67,7 +69,7 @@ export default function UpcomingEvents() {
                     <>
                       {" "}
                       <Dot />{" "}
-                      {fill(t("home.events.feast"), { patron: event.patron })}
+                      {rich("home.events.feast", { patron: event.patron })}
                     </>
                   )}
                 </p>

@@ -3,13 +3,11 @@
 // Gloria cards. The weather pill appears only once the live data has loaded,
 // so it never shows a blank or stale value.
 
-import { useT, useLang } from "../../lib/I18n.jsx";
-import { fill } from "../../lib/i18n.js";
+import { useLang, useRich } from "../../lib/I18n.jsx";
 import { useLive } from "../../lib/useLive.js";
 import { loadWeather, describeCode } from "../../lib/weather.js";
 import { getHallStatus } from "../../lib/hallStatus.js";
 import Icon from "../ui/Icon.jsx";
-import { withDots } from "../ui/Dot.jsx";
 
 // "08:00" -> "8 AM", "08:30" -> "8:30 AM"
 function shortTime(hhmm, locale) {
@@ -22,7 +20,7 @@ function shortTime(hhmm, locale) {
 }
 
 export default function HeroChips() {
-  const t = useT();
+  const { rich, tx } = useRich();
   const lang = useLang();
   const locale = lang === "tl" ? "fil-PH" : "en-PH";
   const weather = useLive(loadWeather);
@@ -30,7 +28,7 @@ export default function HeroChips() {
 
   let hallText;
   if (hall.open) {
-    hallText = fill(t("home.hero.chip.hallOpen"), {
+    hallText = rich("home.hero.chip.hallOpen", {
       time: shortTime(hall.closesAt, locale),
     });
   } else {
@@ -38,11 +36,12 @@ export default function HeroChips() {
     const time = shortTime(hall.next.opens, locale);
     hallText =
       hall.next.date === today
-        ? fill(t("home.hero.chip.hallOpensToday"), { time })
-        : fill(t("home.hero.chip.hallClosed"), {
+        ? rich("home.hero.chip.hallOpensToday", { time })
+        : rich("home.hero.chip.hallClosed", {
             day: new Date(hall.next.date + "T00:00:00Z").toLocaleDateString(locale, {
               timeZone: "UTC",
-              weekday: "short",
+              // Tagalog weekdays are written in full ("Lunes", not "Lun").
+              weekday: lang === "tl" ? "long" : "short",
             }),
             time,
           });
@@ -56,16 +55,18 @@ export default function HeroChips() {
         <li className="chip">
           <Icon name={now.icon} size={16} />
           <span>
-            {fill(t("home.hero.chip.weather"), {
+            {rich("home.hero.chip.weather", {
               temp: weather.data.temp,
-              condition: t(`home.today.weather.code.${now.id}`).toLocaleLowerCase(locale),
+              condition: tx(`home.today.weather.code.${now.id}`, (text) =>
+                text.toLocaleLowerCase(locale)
+              ),
             })}
           </span>
         </li>
       )}
       <li className="chip">
         <Icon name="landmark" size={16} />
-        <span>{withDots(hallText)}</span>
+        <span>{hallText}</span>
       </li>
     </ul>
   );

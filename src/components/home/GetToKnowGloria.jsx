@@ -2,7 +2,7 @@
 // the same photo list as the hero (only photos with permission confirmed),
 // each with its place name and photographer credit.
 
-import { Link } from "react-router-dom";
+import { LocalLink as Link } from "../ui/LocalLink.jsx";
 import photos from "../../data/photos.json";
 import { T } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";

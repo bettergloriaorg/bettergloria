@@ -23,7 +23,7 @@
   "today.weather.rain": "Rain",
   "today.weather.humidity": "Humidity",
   "today.weather.wind": "Wind",
-  "today.weather.next": "Forecast in the Next 5 days",
+  "today.weather.next": "Forecast in the Next 3 days",
   "today.weather.forecastSource": "Forecast · Source: Open-Meteo",
   "today.weather.source": "Updated {time} · Source: Open-Meteo",
   "today.weather.dayLine": "{rain}% rain · {condition}",

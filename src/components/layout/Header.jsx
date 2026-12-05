@@ -3,13 +3,24 @@
 // dark backgrounds). CSS picks the right one by screen width and theme, so this
 // component only has to render the links, not switch images in JavaScript.
 
-import { NavLink, useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import { LocalNavLink as NavLink, switchLangPath } from "../ui/LocalLink.jsx";
 import { useEffect, useRef, useState } from "react";
-import { T, useT } from "../../lib/I18n.jsx";
+import { T, useT, useLang } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";
+import { fill } from "../../lib/i18n.js";
+
+// Each language is named in itself, the usual convention for a switcher.
+const LANGUAGE_NAMES = { en: "English", tl: "Tagalog" };
 
 export default function Header() {
   const t = useT();
+  const lang = useLang();
+  const location = useLocation();
+  // The same page in the other language (separate URLs: "/" and "/tl/").
+  const otherLang = lang === "tl" ? "en" : "tl";
+  const otherPath =
+    switchLangPath(location.pathname, otherLang) + location.search + location.hash;
   // A small piece of React state for the theme. It reads any saved choice once,
   // then writes the choice onto <html data-theme="..."> so the tokens switch.
   const [theme, setTheme] = useState(
@@ -27,7 +38,6 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const headerRef = useRef(null);
   const menuButtonRef = useRef(null);
-  const location = useLocation();
 
   // After the user picks a link, close the menu and move focus to the page
   // content (the clicked link has just disappeared).
@@ -156,6 +166,22 @@ export default function Header() {
             </ul>
           </nav>
 
+          {/* Wide screens: a pill that shows the OTHER language. It is a real
+              link (each language has its own URL). The visible name is the
+              language's own name, marked with its language so it is read
+              correctly; the accessible name adds what the link does. */}
+          <Link
+            to={otherPath}
+            className="lang-toggle"
+            hrefLang={otherLang}
+            aria-label={fill(t("shared.language.switchTo"), {
+              language: LANGUAGE_NAMES[otherLang],
+            })}
+          >
+            <Icon name="globe" size={16} />
+            <span lang={otherLang}>{LANGUAGE_NAMES[otherLang]}</span>
+          </Link>
+
           {/* Wide screens: one round button. Its label says what a click
               does and changes with the theme, so it has no aria-pressed.
               The icon shows the mode a click switches to. The label appears
@@ -177,6 +203,27 @@ export default function Header() {
               />
             </span>
           </button>
+
+          {/* Narrow screens (inside the menu): both languages, the current one
+              marked. Links, not buttons, because each is its own page. */}
+          <div className="lang-switch" role="group" aria-labelledby="lang-switch-label">
+            <span id="lang-switch-label" className="theme-switch__label">
+              <T id="shared.language.label" />
+            </span>
+            <div className="lang-switch__options">
+              {["en", "tl"].map((code) => (
+                <Link
+                  key={code}
+                  to={code === lang ? location.pathname : switchLangPath(location.pathname, code) + location.search + location.hash}
+                  lang={code}
+                  hrefLang={code}
+                  aria-current={code === lang ? "true" : undefined}
+                >
+                  {LANGUAGE_NAMES[code]}
+                </Link>
+              ))}
+            </div>
+          </div>
 
           {/* Narrow screens (inside the menu): a Light / Dark switch. */}
           <div className="theme-switch" role="group" aria-labelledby="theme-switch-label">

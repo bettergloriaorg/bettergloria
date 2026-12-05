@@ -8,7 +8,7 @@
 // page's link to the footer, build the page and flip its flag to true. A group
 // with no ready links is left out. Internal links use `to`, external use `href`.
 
-import { Link } from "react-router-dom";
+import { LocalLink as Link } from "../ui/LocalLink.jsx";
 import { T, useT } from "../../lib/I18n.jsx";
 
 const groups = [

@@ -1,6 +1,6 @@
 {
   "lastChecked": "2026-12-04",
-  "source": "2027 national days: Proclamation No. 1427 (signed Sept. 8, 2026), checked against the Presidential Communications Office release of Sept. 11, 2026, https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-special-holidays/. 2026 national days: usual calendar, not checked against the 2026 proclamation. Local days provided by Gerson Lacdao. Eid'l Fitr and Eid'l Adha are proclaimed separately once their dates are set: add them here then. Province and town holidays are declared days or weeks ahead: add them when announced. Types: regular, special (special non-working day), local.",
+  "source": "2027 national days: Proclamation No. 1427 (signed Sept. 8, 2026), checked against the Presidential Communications Office release of Sept. 11, 2026, https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-special-holidays/. 2026 national days: usual calendar, not checked against the 2026 proclamation. Eid'l Fitr and Eid'l Adha are proclaimed separately once their dates are set: add them here then. Province and town holidays are declared days or weeks ahead: add them when announced. Types: regular, special (special non-working day), local.",
   "holidays": [
     { "date": "2026-12-08", "name": "Feast of the Immaculate Conception of Mary", "type": "special" },
     { "date": "2026-12-24", "name": "Christmas Eve", "type": "special" },

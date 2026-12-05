@@ -926,7 +926,7 @@ a {
   color: var(--text-strong);
 }
 
-/* Forecast: five days. Phones get the compact row inside the weather card;
+/* Forecast: three days. Phones get the compact row inside the weather card;
    wider screens get the strip under the cards. */
 .forecast {
   list-style: none;
@@ -970,7 +970,7 @@ a {
     display: block;
   }
   /* Wider screens show the next hours in the card instead of days, because
-     the five-day strip below already covers the days. */
+     the three-day strip below already covers the days. */
   .forecast--in-card {
     display: none;
   }
@@ -1658,3 +1658,58 @@ a.browse__card:hover .browse__label {
     margin-left: calc(52px + var(--space-4));
   }
 }
+
+/* Language switcher. Wide screens: an outlined pill (globe + the other
+   language's name). Narrow screens: both languages inside the menu. */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding-inline: 14px;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+}
+.lang-toggle:hover {
+  background: var(--surface-sunken);
+}
+.lang-switch {
+  display: none;
+}
+.lang-switch__options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+}
+.lang-switch__options a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+}
+.lang-switch__options a[aria-current="true"] {
+  font-weight: 700;
+  color: var(--text-strong);
+  background: var(--surface);
+  border-color: var(--border);
+}
+@media (max-width: 47.99em) {
+  .lang-toggle {
+    display: none;
+  }
+  .lang-switch {
+    display: block;
+  }
+}
+

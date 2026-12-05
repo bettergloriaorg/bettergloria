@@ -33,5 +33,7 @@
   "footer.link.orientalMindoro": "Better Oriental Mindoro",
   "footer.link.betterGov": "BetterGov.ph",
   "footer.link.allLgu": "All BetterLGU sites",
-  "status.comingSoon": "Coming soon"
+  "status.comingSoon": "Coming soon",
+  "language.label": "Language",
+  "language.switchTo": "Switch language to {language}"
 }

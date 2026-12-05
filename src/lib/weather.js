@@ -31,7 +31,7 @@ export async function fetchWeather() {
       daily:
         "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset",
       hourly: "precipitation_probability,temperature_2m,weather_code",
-      forecast_days: 6,
+      forecast_days: 4,
     })}`
   );
   const c = data.current;
@@ -62,8 +62,8 @@ export async function fetchWeather() {
               rain: data.hourly.precipitation_probability[i],
               code: data.hourly.weather_code[i],
             })),
-    // Tomorrow and the four days after; today is already shown above.
-    days: data.daily.time.slice(1, 6).map((date, i) => ({
+    // Tomorrow and the two days after; today is already shown above.
+    days: data.daily.time.slice(1, 4).map((date, i) => ({
       date,
       code: data.daily.weather_code[i + 1],
       max: Math.round(data.daily.temperature_2m_max[i + 1]),

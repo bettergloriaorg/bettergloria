@@ -1,5 +1,5 @@
 // "Today in Gloria": a weather card, a sea-conditions card and a Municipal
-// Hall card, then a five-day forecast strip.
+// Hall card, then a three-day forecast strip.
 //
 // Weather and waves are live from Open-Meteo (see src/lib/weather.js). The
 // hall status is worked out from local data (src/lib/hallStatus.js). The gale
@@ -7,16 +7,14 @@
 // no feed a browser can read. If a live request fails, the card says so
 // instead of showing an empty box or an old number.
 
-import { Link } from "react-router-dom";
-import { T, useT, useLang } from "../../lib/I18n.jsx";
-import { fill } from "../../lib/i18n.js";
+import { LocalLink as Link } from "../ui/LocalLink.jsx";
+import { T, useT, useLang, useRich } from "../../lib/I18n.jsx";
 import { loadWeather, loadSea, describeCode, waveLevel } from "../../lib/weather.js";
 import { useLive } from "../../lib/useLive.js";
 import { getHallStatus, getUpcomingClosures } from "../../lib/hallStatus.js";
 import gale from "../../data/gale-warning.json";
 import hall from "../../data/municipal-hall.json";
 import Icon from "../ui/Icon.jsx";
-import { withDots } from "../ui/Dot.jsx";
 
 // The "Office hours and contacts" link appears once that page exists.
 const OFFICES_PAGE_READY = false;
@@ -46,10 +44,19 @@ function formatHHMM(hhmm, lang) {
   return formatClock(`2000-01-01T${hhmm}`, lang);
 }
 
+// Tagalog weekdays and months are always written in full ("Lunes", "Disyembre").
 function formatDay(isoDate, lang, options) {
+  const opts =
+    lang === "tl"
+      ? {
+          ...options,
+          ...(options.weekday === "short" && { weekday: "long" }),
+          ...(options.month === "short" && { month: "long" }),
+        }
+      : options;
   return new Date(isoDate + "T00:00:00Z").toLocaleDateString(locale(lang), {
     timeZone: "UTC",
-    ...options,
+    ...opts,
   });
 }
 
@@ -66,6 +73,7 @@ function CardHead({ icon, children }) {
 
 function Weather({ state }) {
   const t = useT();
+  const { rich, tx } = useRich();
   const lang = useLang();
 
   if (state.status !== "ready") {
@@ -91,12 +99,10 @@ function Weather({ state }) {
         <div>
           <p className="today-weather__temp">{w.temp}°C</p>
           <p className="today-weather__cond">
-            {withDots(
-              fill(t("home.today.weather.nowLine"), {
-              condition: t(`home.today.weather.code.${now.id}`),
+            {rich("home.today.weather.nowLine", {
+              condition: tx(`home.today.weather.code.${now.id}`),
               temp: w.feelsLike,
-            })
-            )}
+            })}
           </p>
         </div>
       </div>
@@ -169,23 +175,21 @@ function Weather({ state }) {
       <Forecast days={w.days} lang={lang} className="forecast--in-card" compact />
 
       <p className="source-note today-card__source">
-        {withDots(
-          fill(t("home.today.weather.source"), {
+        {rich("home.today.weather.source", {
           time: formatClock(w.updated, lang),
-        })
-        )}
+        })}
       </p>
     </>
   );
 }
 
 function Forecast({ days, lang, className, compact }) {
-  const t = useT();
+  const { rich, tx } = useRich();
   return (
     <ul className={`forecast ${className}`}>
       {days.map((d) => {
         const c = describeCode(d.code);
-        const label = t(`home.today.weather.code.${c.id}`);
+        const label = tx(`home.today.weather.code.${c.id}`);
         return (
           <li key={d.date}>
             <p className="forecast__day">
@@ -203,12 +207,10 @@ function Forecast({ days, lang, className, compact }) {
             </p>
             {!compact && (
               <p className="forecast__detail">
-                {withDots(
-                  fill(t("home.today.weather.dayLine"), {
+                {rich("home.today.weather.dayLine", {
                   rain: d.rain,
                   condition: label,
-                })
-                )}
+                })}
               </p>
             )}
           </li>
@@ -228,7 +230,7 @@ function galeState(now = Date.now()) {
 }
 
 function Sea({ state }) {
-  const t = useT();
+  const { rich, tx } = useRich();
   const gstate = galeState();
 
   return (
@@ -250,8 +252,8 @@ function Sea({ state }) {
               {state.data.waveHeight.toFixed(1)} m
             </p>
             <p className="today-card__sub">
-              {fill(t("home.today.sea.waveLine"), {
-                level: t(
+              {rich("home.today.sea.waveLine", {
+                level: tx(
                   `home.today.sea.level.${waveLevel(state.data.waveHeight)}`
                 ),
               })}
@@ -272,7 +274,7 @@ function Sea({ state }) {
                   <T id="home.today.sea.period" />
                 </dt>
                 <dd>
-                  {fill(t("home.today.sea.seconds"), {
+                  {rich("home.today.sea.seconds", {
                     n: state.data.wavePeriod,
                   })}
                 </dd>
@@ -312,14 +314,14 @@ function Sea({ state }) {
 }
 
 function Hall() {
-  const t = useT();
+  const { rich } = useRich();
   const lang = useLang();
   const status = getHallStatus();
 
   let headline;
   let reason = null;
   if (status.open) {
-    headline = fill(t("home.today.hall.closesAt"), {
+    headline = rich("home.today.hall.closesAt", {
       time: formatHHMM(status.closesAt, lang),
     });
   } else {
@@ -327,19 +329,21 @@ function Hall() {
     const time = formatHHMM(status.next.opens, lang);
     headline =
       status.next.date === todayIso
-        ? fill(t("home.today.hall.opensToday"), { time })
-        : fill(t("home.today.hall.opensDay"), {
+        ? rich("home.today.hall.opensToday", { time })
+        : rich("home.today.hall.opensDay", {
             day: formatDay(status.next.date, lang, { weekday: "long" }),
             time,
           });
     if (status.skipped) {
-      reason = fill(t("home.today.hall.holiday"), {
+      reason = rich("home.today.hall.holiday", {
         date: formatDay(status.skipped.date, lang, {
           weekday: "long",
           day: "numeric",
           month: "long",
         }),
-        holiday: status.skipped.name,
+        holiday: (
+          <span lang={lang === "tl" ? "en" : undefined}>{status.skipped.name}</span>
+        ),
       });
     }
   }
@@ -382,7 +386,7 @@ function Hall() {
               <time dateTime={c.date}>
                 {formatDay(c.date, lang, { weekday: "short", month: "short", day: "numeric" })}
               </time>
-              <span>{c.name}</span>
+              <span lang={lang === "tl" ? "en" : undefined}>{c.name}</span>
             </li>
           ))}
         </ul>

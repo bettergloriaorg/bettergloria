@@ -2,7 +2,7 @@
 // not find what they needed in search or the task tiles. A card becomes a
 // link only when its page exists (ready: true).
 
-import { Link } from "react-router-dom";
+import { LocalLink as Link } from "../ui/LocalLink.jsx";
 import { T } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";
 

@@ -1,54 +1,54 @@
 {
   "skip": {
-    "text": "Skip to main content",
-    "source": ""
+    "text": "Lumaktaw sa pangunahing nilalaman",
+    "source": "6b36eef9"
   },
   "logo.homeLabel": {
-    "text": "BetterGloria, home",
-    "source": ""
+    "text": "BetterGloria.org, tahanan",
+    "source": "59618c84"
   },
   "nav.label": {
-    "text": "Main",
-    "source": ""
+    "text": "Pangunahin",
+    "source": "51707928"
   },
   "nav.home": {
-    "text": "Home",
-    "source": ""
+    "text": "Tahanan",
+    "source": "52f50eae"
   },
   "nav.about": {
-    "text": "About",
-    "source": ""
+    "text": "Tungkol",
+    "source": "58e096de"
   },
   "theme.switchToDark": {
-    "text": "Switch to dark mode",
-    "source": ""
+    "text": "Lumipat sa dark mode",
+    "source": "632a8ec9"
   },
   "theme.switchToLight": {
-    "text": "Switch to light mode",
-    "source": ""
+    "text": "Lumipat sa light mode",
+    "source": "ceec0c91"
   },
   "menu.label": {
-    "text": "Menu",
-    "source": ""
+    "text": "Mga links",
+    "source": "00c6075a"
   },
   "theme.light": {
-    "text": "Light",
-    "source": ""
+    "text": "Maliwanag",
+    "source": "8ad2f8cf"
   },
   "theme.dark": {
-    "text": "Dark",
-    "source": ""
+    "text": "Madilim",
+    "source": "45570065"
   },
   "theme.appearance": {
-    "text": "Appearance",
-    "source": ""
+    "text": "Itsura",
+    "source": "31018b9f"
   },
   "footer.navLabel": {
     "text": "Footer",
     "source": ""
   },
   "footer.disclaimer": {
-    "text": "Hindi ito opisyal na website ng Munisipyo ng Gloria. Volunteer-run at hindi konektado sa LGU. Galing sa pampublikong source ang impormasyon, naka-link sa bawat pahina. Para sa opisyal na transaksyon, bisitahin ang Munisipyo o ang gloria.gov.ph.",
+    "text": "Hindi ito opisyal na website ng Munisipyo ng Gloria. Pinapatakbo ito ng volunteers at hindi konektado sa LGU. Galing sa pampublikong source ang mga impormasyon, naka-link sa bawat pahina. Para sa opisyal na transaksyon, bisitahin ang Munisipyo o ang gloria.gov.ph.",
     "source": "37855f12"
   },
   "footer.family": {
@@ -60,68 +60,68 @@
     "source": "4c2c1de6"
   },
   "footer.group.find": {
-    "text": "Find",
-    "source": ""
+    "text": "Hanapin",
+    "source": "3e1cd17a"
   },
   "footer.group.about": {
-    "text": "About",
-    "source": ""
+    "text": "Tungkol",
+    "source": "58e096de"
   },
   "footer.group.legal": {
-    "text": "Legal",
-    "source": ""
+    "text": "Ligal",
+    "source": "de7530aa"
   },
   "footer.group.network": {
     "text": "Network",
     "source": ""
   },
   "footer.link.services": {
-    "text": "Services",
-    "source": ""
+    "text": "Mga Serbisyo",
+    "source": "63b30055"
   },
   "footer.link.government": {
-    "text": "Government",
-    "source": ""
+    "text": "Pamahalaan",
+    "source": "7f5ea176"
   },
   "footer.link.hotlines": {
-    "text": "Hotlines",
-    "source": ""
+    "text": "Mga Hotline",
+    "source": "e3c64a0f"
   },
   "footer.link.barangays": {
-    "text": "Barangays",
-    "source": ""
+    "text": "Mga Barangay",
+    "source": "e2af38cd"
   },
   "footer.link.transparency": {
     "text": "Transparency",
     "source": ""
   },
   "footer.link.about": {
-    "text": "About BetterGloria",
-    "source": ""
+    "text": "Tungkol sa BetterGloria.org",
+    "source": "4045e5bc"
   },
   "footer.link.neutral": {
-    "text": "How we stay neutral",
-    "source": ""
+    "text": "Paano kami nananatiling walang pinapanigan",
+    "source": "0da19027"
   },
   "footer.link.contribute": {
-    "text": "Contribute",
-    "source": ""
+    "text": "Mag-contribute",
+    "source": "3664efba"
   },
   "footer.link.contact": {
-    "text": "Contact",
-    "source": ""
+    "text": "Kontak",
+    "source": "73ac94c3"
   },
   "footer.link.accessibility": {
-    "text": "Accessibility statement",
-    "source": ""
+    "text": "Accessibility",
+    "source": "05c7b2ae"
   },
   "footer.link.privacy": {
     "text": "Privacy",
     "source": ""
   },
   "footer.link.terms": {
-    "text": "Terms",
-    "source": ""
+    "text": "Tuntunin",
+    "source": "9435adcc"
   },
   "footer.link.orientalMindoro": {
     "text": "Better Oriental Mindoro",
@@ -132,11 +132,19 @@
     "source": ""
   },
   "footer.link.allLgu": {
-    "text": "All BetterLGU sites",
-    "source": ""
+    "text": "Lahat ng website ng BetterLGU",
+    "source": "55ade472"
   },
   "status.comingSoon": {
-    "text": "Malapit na",
+    "text": "Hindi pa available",
     "source": "91ee7fb9"
+  },
+  "language.label": {
+    "text": "Wika",
+    "source": "9a73db9b"
+  },
+  "language.switchTo": {
+    "text": "Palitan ang wika sa {language}",
+    "source": "e47c8bb4"
   }
 }

@@ -1,7 +1,7 @@
 // A short, friendly statement of what this site is. Styled quietly, not as a
 // warning: the full disclaimer is in the footer.
 
-import { Link } from "react-router-dom";
+import { LocalLink as Link } from "../ui/LocalLink.jsx";
 import { T } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";
 
