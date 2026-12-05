@@ -29,9 +29,13 @@ function Tile({ task }) {
           <T id={`home.tasks.${task.key}.line`} />
         </span>
       </span>
-      {task.ready && (
+      {task.ready ? (
         <span className="task__arrow" aria-hidden="true">
           <Icon name="arrow-up-right" size={20} />
+        </span>
+      ) : (
+        <span className="pill">
+          <T id="shared.status.comingSoon" />
         </span>
       )}
     </>

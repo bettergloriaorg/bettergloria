@@ -19,7 +19,7 @@ export default function UnofficialNote() {
           <p className="note__body">
             <T id="home.note.body" />{" "}
             <Link to="/about">
-              <T id="home.note.link" />
+              <T id="shared.footer.link.about" />
             </Link>
           </p>
         </div>

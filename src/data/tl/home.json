@@ -96,7 +96,7 @@
     "source": "94413d27"
   },
   "today.weather.next": {
-    "text": "Susunod na 5 araw",
+    "text": "Taya ng panahon sa susunod na 5 araw",
     "source": "b42308fa"
   },
   "today.weather.forecastSource": {
@@ -410,10 +410,6 @@
   "note.body": {
     "text": "Tinitipon namin ang pampublikong impormasyon ng Gloria sa isang lugar, at naka-link ang bawat source.",
     "source": "3397e6b8"
-  },
-  "note.link": {
-    "text": "Narito ang ibig sabihin nito.",
-    "source": "ceaaf18a"
   },
   "hero.chip.weather": {
     "text": "{temp}°C, {condition}",

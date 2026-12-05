@@ -212,7 +212,7 @@ a {
     transition: none;
   }
 }
-.visually-hidden {
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -1623,4 +1623,38 @@ a.browse__card:hover .browse__label {
 }
 .hall-address a {
   color: var(--link);
+}
+
+/* "Coming soon" label on items whose page is not built yet */
+.pill {
+  flex: none;
+  align-self: flex-start;
+  padding: 2px 10px;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  color: var(--secondary-text);
+  background: var(--secondary-subtle);
+  border-radius: var(--radius-pill);
+}
+.pill--on-dark {
+  align-self: center;
+  color: var(--deep-strong);
+  background: rgb(255 255 255 / 0.14);
+}
+
+/* Phones: the "Coming soon" label sits under the task text instead of
+   squeezing it into a narrow column. */
+@media (max-width: 39.99em) {
+  .task {
+    flex-wrap: wrap;
+  }
+  .task__text {
+    flex: 1 1 10rem;
+  }
+  .task > .pill {
+    margin-left: calc(52px + var(--space-4));
+  }
 }

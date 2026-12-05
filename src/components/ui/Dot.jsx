@@ -9,7 +9,7 @@ export default function Dot() {
   return (
     <>
       <span aria-hidden="true">·</span>
-      <span className="visually-hidden">, </span>
+      <span className="sr-only">, </span>
     </>
   );
 }

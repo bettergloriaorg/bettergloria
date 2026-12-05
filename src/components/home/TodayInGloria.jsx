@@ -154,6 +154,7 @@ function Weather({ state }) {
             <span>
               <Icon name="sunrise" size={16} />
               <T id="home.today.weather.sunrise" /> {formatHHMM(w.sunrise, lang)}
+              <span className="sr-only">.</span>
             </span>
             <span>
               <Icon name="sunset" size={16} />

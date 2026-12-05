@@ -134,5 +134,9 @@
   "footer.link.allLgu": {
     "text": "All BetterLGU sites",
     "source": ""
+  },
+  "status.comingSoon": {
+    "text": "Malapit na",
+    "source": "91ee7fb9"
   }
 }

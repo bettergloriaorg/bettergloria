@@ -12,7 +12,7 @@ const cards = [
   { key: "hotlines", to: "/hotlines", bar: "#6fcea4", ready: false },
   { key: "barangays", to: "/barangays", bar: "#b4873a", ready: false },
   { key: "transparency", to: "/transparency", bar: "#6fcea4", ready: false },
-  { key: "about", to: "/about", bar: "#36b383", ready: true },
+  { key: "about", to: "/about-gloria", bar: "#36b383", ready: false },
 ];
 
 function Card({ card }) {
@@ -23,7 +23,13 @@ function Card({ card }) {
         <span className="browse__label">
           <T id={`home.browse.${card.key}.label`} />
         </span>
-        {card.ready && <Icon name="arrow-right" size={20} />}
+        {card.ready ? (
+          <Icon name="arrow-right" size={20} />
+        ) : (
+          <span className="pill pill--on-dark">
+            <T id="shared.status.comingSoon" />
+          </span>
+        )}
       </span>
       <span className="browse__line">
         <T id={`home.browse.${card.key}.line`} />
