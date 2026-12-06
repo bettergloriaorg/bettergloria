@@ -21,16 +21,32 @@ export default function Header() {
   const otherLang = lang === "tl" ? "en" : "tl";
   const otherPath =
     switchLangPath(location.pathname, otherLang) + location.search + location.hash;
-  // A small piece of React state for the theme. It reads any saved choice once,
-  // then writes the choice onto <html data-theme="..."> so the tokens switch.
+  // The theme. index.html sets <html data-theme> before the page paints (the
+  // saved choice, otherwise the device's light/dark setting), so this state
+  // starts from that. A choice is saved only when the visitor makes one; until
+  // then the page keeps following the device setting.
   const [theme, setTheme] = useState(
-    () => localStorage.getItem("bg-theme") || "light"
+    () => document.documentElement.getAttribute("data-theme") || "light"
   );
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
-    localStorage.setItem("bg-theme", theme);
   }, [theme]);
+
+  function chooseTheme(next) {
+    localStorage.setItem("bg-theme", next);
+    setTheme(next);
+  }
+
+  useEffect(() => {
+    if (localStorage.getItem("bg-theme")) return;
+    const query = window.matchMedia("(prefers-color-scheme: dark)");
+    const follow = (e) => {
+      if (!localStorage.getItem("bg-theme")) setTheme(e.matches ? "dark" : "light");
+    };
+    query.addEventListener("change", follow);
+    return () => query.removeEventListener("change", follow);
+  }, []);
 
   // Mobile menu. On narrow screens the nav and theme button live in a panel
   // that this state opens and closes. On wide screens CSS shows them inline
@@ -190,7 +206,7 @@ export default function Header() {
           <button
             type="button"
             className="theme-toggle"
-            onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+            onClick={() => chooseTheme(theme === "light" ? "dark" : "light")}
           >
             <Icon name={theme === "dark" ? "sun" : "moon"} size={18} />
             <span className="theme-toggle__tip">
@@ -234,7 +250,7 @@ export default function Header() {
               <button
                 type="button"
                 aria-pressed={theme === "light"}
-                onClick={() => setTheme("light")}
+                onClick={() => chooseTheme("light")}
               >
                 <Icon name="sun" size={16} />
                 <T id="shared.theme.light" />
@@ -242,7 +258,7 @@ export default function Header() {
               <button
                 type="button"
                 aria-pressed={theme === "dark"}
-                onClick={() => setTheme("dark")}
+                onClick={() => chooseTheme("dark")}
               >
                 <Icon name="moon" size={16} />
                 <T id="shared.theme.dark" />

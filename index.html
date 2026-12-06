@@ -6,8 +6,25 @@
     <title>BetterGloria: Services, Hotlines and Records for Gloria</title>
     <meta
       name="description"
-      content="Find services, hotlines, offices and public records for Gloria, Oriental Mindoro, in one place. A volunteer-run community site, not the official municipal website."
+      content="Find services, hotlines, offices and public records for Gloria, Oriental Mindoro, in one place. A volunteer-run site, not the official municipal website."
     />
+    <script>
+      // Pick the theme before the first paint so there is no flash of the
+      // wrong one: the visitor's saved choice, else the device setting.
+      try {
+        var saved = localStorage.getItem("bg-theme");
+        var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved === "light" || saved === "dark" ? saved : dark ? "dark" : "light"
+        );
+      } catch (e) {}
+    </script>
+    <!-- Each page updates the title, description, canonical and hreflang tags
+         when it loads (see Seo.jsx). These are the English defaults. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BetterGloria" />
+    <meta name="twitter:card" content="summary" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
