@@ -5,6 +5,9 @@
 //   <Seo page="home" />                     translated page: lists both languages
 //   <Seo page="about" translated={false} /> English-only page: the Tagalog URL
 //                                           points to the English one as canonical
+//   <Seo page="notFound" noindex />         error page: title and description only,
+//                                           no canonical or alternates, and a
+//                                           robots "noindex" tag
 //
 // Text comes from src/data/<lang>/seo.json ("<page>.title", "<page>.description",
 // "<page>.ogTitle" and "<page>.ogDescription" (used when the link is shared).
@@ -30,7 +33,7 @@ function setTag(tag, selector, attrs) {
   for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
 }
 
-export default function Seo({ page, translated = true }) {
+export default function Seo({ page, translated = true, noindex = false }) {
   const lang = useLang();
   const { pathname } = useLocation();
 
@@ -50,6 +53,18 @@ export default function Seo({ page, translated = true }) {
 
     document.title = title;
     setTag("meta", 'meta[name="description"]', { name: "description", content: description });
+
+    if (noindex) {
+      // An error page must never be indexed or treated as a real address.
+      setTag("meta", 'meta[name="robots"]', { name: "robots", content: "noindex" });
+      document.head
+        .querySelectorAll(
+          'link[rel="canonical"], link[rel="alternate"][data-seo], meta[property="og:url"]'
+        )
+        .forEach((n) => n.remove());
+      return () => document.head.querySelector('meta[name="robots"][data-seo]')?.remove();
+    }
+
     setTag("link", 'link[rel="canonical"]', { rel: "canonical", href: canonical });
     setTag("meta", 'meta[property="og:title"]', {
       property: "og:title",
@@ -83,7 +98,7 @@ export default function Seo({ page, translated = true }) {
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lang, page, translated, pathname]);
+  }, [lang, page, translated, noindex, pathname]);
 
   return null;
 }

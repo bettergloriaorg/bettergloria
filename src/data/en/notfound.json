@@ -1,0 +1,11 @@
+{
+  "heading": "We can't find that page",
+  "body": "The address may have a typo, or the page may have moved since the link was made. Here is how to find it.",
+  "quick": "Or go straight to",
+  "reportTitle": "Found a broken link?",
+  "reportSub": "Tell us where you came from and a volunteer will fix it.",
+  "report": "Report this page",
+  "issue.title": "Broken link: {path}",
+  "issue.body": "Page not found.\n\nAddress: {url}\nCame from: {referrer}\n",
+  "placeholderShort": "Try “business permit”"
+}

@@ -8,6 +8,7 @@ import Layout from "./components/layout/Layout.jsx";
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import HotlinesPage from "./pages/Hotlines.jsx";
+import NotFound from "./pages/NotFound.jsx";
 import { I18nProvider } from "./lib/I18n.jsx";
 
 function Pages({ lang }) {
@@ -26,6 +27,9 @@ function Pages({ lang }) {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/hotlines" element={<HotlinesPage />} />
+          {/* Anything else is a missing page. Keep the real list of pages in
+              src/routes.js in step with the routes above. */}
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </Layout>
     </I18nProvider>

@@ -1,0 +1,38 @@
+{
+  "heading": {
+    "text": "Hindi namin mahanap ang pahinang iyon",
+    "source": "18d853c7"
+  },
+  "body": {
+    "text": "Maaaring may typo ang address, o nailipat na ang pahina mula nang gawin ang link. Ito ang paraan para mahanap ito.",
+    "source": "5a1e161d"
+  },
+  "quick": {
+    "text": "O pumunta agad sa",
+    "source": "dbc98659"
+  },
+  "reportTitle": {
+    "text": "May sirang link?",
+    "source": "dba007d0"
+  },
+  "reportSub": {
+    "text": "Sabihin sa amin kung saan ka galing at aayusin ito ng isang volunteer.",
+    "source": "d0908f52"
+  },
+  "report": {
+    "text": "I-report ang pahinang ito",
+    "source": "061dc064"
+  },
+  "issue.title": {
+    "text": "Sirang link: {path}",
+    "source": "1995240b"
+  },
+  "issue.body": {
+    "text": "Hindi mahanap ang pahina.\n\nAddress: {url}\nGaling sa: {referrer}\n",
+    "source": "27dc68cb"
+  },
+  "placeholderShort": {
+    "text": "Subukan ang “business permit”",
+    "source": "a89d60d2"
+  }
+}

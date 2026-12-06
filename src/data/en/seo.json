@@ -10,5 +10,9 @@
   "hotlines.title": "Emergency Hotlines in Gloria | BetterGloria.org",
   "hotlines.description": "Emergency numbers for Gloria, Oriental Mindoro: police, fire and disaster rescue, each with its source and the date we last checked it.",
   "hotlines.ogTitle": "Emergency hotlines in Gloria",
-  "hotlines.ogDescription": "Police, fire and disaster rescue numbers for Gloria, with the date each was last checked."
+  "hotlines.ogDescription": "Police, fire and disaster rescue numbers for Gloria, with the date each was last checked.",
+  "notFound.title": "Page not found — BetterGloria.org",
+  "notFound.description": "We could not find that page. Go to the home page or see the emergency hotlines for Gloria, Oriental Mindoro.",
+  "notFound.ogTitle": "Page not found — BetterGloria.org",
+  "notFound.ogDescription": "We could not find that page."
 }

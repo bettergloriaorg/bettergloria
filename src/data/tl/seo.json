@@ -46,5 +46,21 @@
   "hotlines.ogDescription": {
     "text": "Mga numero ng pulis, bumbero at rescue sa Gloria, may petsa ng huling pagsusuri.",
     "source": "8d69af8b"
+  },
+  "notFound.title": {
+    "text": "Hindi mahanap ang pahina — BetterGloria.org",
+    "source": "fb839f17"
+  },
+  "notFound.description": {
+    "text": "Hindi namin mahanap ang pahinang iyon. Pumunta sa home page o tingnan ang mga emergency hotline ng Gloria, Oriental Mindoro.",
+    "source": "cdec8c6d"
+  },
+  "notFound.ogTitle": {
+    "text": "Hindi mahanap ang pahina — BetterGloria.org",
+    "source": "fb839f17"
+  },
+  "notFound.ogDescription": {
+    "text": "Hindi namin mahanap ang pahinang iyon.",
+    "source": "561abb0a"
   }
 }

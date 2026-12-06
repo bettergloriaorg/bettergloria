@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/make-route-files.mjs",
     "preview": "vite preview",
     "translations:sync": "node scripts/translations.mjs sync",
     "translations:check": "node scripts/translations.mjs check",
