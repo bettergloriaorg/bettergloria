@@ -9,7 +9,7 @@ import Icon from "../ui/Icon.jsx";
 const cards = [
   { key: "services", to: "/services", bar: "#36b383", ready: false },
   { key: "government", to: "/government", bar: "#e0c27e", ready: false },
-  { key: "hotlines", to: "/hotlines", bar: "#6fcea4", ready: false },
+  { key: "hotlines", to: "/hotlines", bar: "#6fcea4", ready: true },
   { key: "barangays", to: "/barangays", bar: "#b4873a", ready: false },
   { key: "transparency", to: "/transparency", bar: "#6fcea4", ready: false },
   { key: "about", to: "/about-gloria", bar: "#36b383", ready: false },

@@ -17,7 +17,7 @@ const groups = [
     links: [
       { key: "services", to: "/services", ready: false },
       { key: "government", to: "/government", ready: false },
-      { key: "hotlines", to: "/hotlines", ready: false },
+      { key: "hotlines", to: "/hotlines", ready: true },
       { key: "barangays", to: "/barangays", ready: false },
       { key: "transparency", to: "/transparency", ready: false },
     ],

@@ -6,25 +6,12 @@
 // an unconfirmed number cannot reach the page.
 
 import { LocalLink as Link } from "../ui/LocalLink.jsx";
-import data from "../../data/hotlines.json";
+import { hotlines, oldestCheck, formatCheckDate } from "../../lib/hotlines.js";
 import { T, useT, useLang } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";
 
 // The "All hotlines and offices" link appears once that page exists.
-const ALL_HOTLINES_PAGE_READY = false;
-
-const hotlines = data.hotlines.filter((h) => h.verified === true);
-
-// The oldest check date among the shown entries, so the page never claims
-// a fresher check than the oldest number it shows.
-const oldestCheck = hotlines.map((h) => h.lastChecked).sort()[0];
-
-function formatDate(isoDate, lang) {
-  return new Date(isoDate + "T00:00:00Z").toLocaleDateString(
-    lang === "tl" ? "fil-PH" : "en-PH",
-    { dateStyle: "long", timeZone: "UTC" }
-  );
-}
+const ALL_HOTLINES_PAGE_READY = true;
 
 export default function Hotlines() {
   const t = useT();
@@ -87,7 +74,7 @@ export default function Hotlines() {
           <T id="home.hotlines.source" />:{" "}
           <a href={hotlines[0].source}>gloria.gov.ph</a>.{" "}
           <T id="home.hotlines.lastChecked" />:{" "}
-          <time dateTime={oldestCheck}>{formatDate(oldestCheck, lang)}</time>.
+          <time dateTime={oldestCheck}>{formatCheckDate(oldestCheck, lang)}</time>.
         </p>
       </div>
     </section>

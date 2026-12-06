@@ -7,6 +7,7 @@ import { Routes, Route } from "react-router-dom";
 import Layout from "./components/layout/Layout.jsx";
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
+import HotlinesPage from "./pages/Hotlines.jsx";
 import { I18nProvider } from "./lib/I18n.jsx";
 
 function Pages({ lang }) {
@@ -24,6 +25,7 @@ function Pages({ lang }) {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
+          <Route path="/hotlines" element={<HotlinesPage />} />
         </Routes>
       </Layout>
     </I18nProvider>

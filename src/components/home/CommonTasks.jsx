@@ -12,7 +12,7 @@ const tasks = [
   { key: "records", icon: "scroll-text", to: "/services/civil-records", ready: false },
   { key: "garbage", icon: "trash-2", to: "/services/garbage-schedule", ready: false },
   { key: "ids", icon: "id-card", to: "/services/ids-and-assistance", ready: false },
-  { key: "hotlines", icon: "siren", to: "/hotlines", ready: false },
+  { key: "hotlines", icon: "siren", to: "/hotlines", ready: true },
 ];
 
 function Tile({ task }) {

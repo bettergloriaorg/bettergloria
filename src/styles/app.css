@@ -1713,3 +1713,62 @@ a.browse__card:hover .browse__label {
   }
 }
 
+
+/* ---------- Hotlines page ---------- */
+.hotline-urgent {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-5) 0 var(--space-8);
+  padding: var(--space-4);
+  font-weight: 600;
+  color: var(--danger-text);
+  background: var(--danger-subtle);
+  border-radius: var(--radius-md);
+}
+.hotline-urgent svg {
+  flex: none;
+}
+.hotline-list {
+  list-style: none;
+  margin: 0 0 var(--space-10);
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+.hotline {
+  padding: var(--space-5);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.hotline h2 {
+  margin: 0;
+}
+.hotline__for {
+  margin: var(--space-1) 0 var(--space-3);
+  color: var(--text-muted);
+}
+.hotline__numbers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hotline__numbers a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 48px;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--primary-text);
+  text-decoration: none;
+}
+.hotline__numbers a:hover span {
+  text-decoration: underline;
+}
+.hotline-more {
+  margin: 0 0 var(--space-2);
+}
