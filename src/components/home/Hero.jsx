@@ -1,4 +1,4 @@
-// The top of the home page: a photo of Gloria, the tagline, the H1, a one-line
+// The top of the home page: a photo of Gloria, the H1, a one-line
 // subhead and the search box. The photo's place name and credit sit in the
 // bottom corner.
 //
@@ -22,24 +22,9 @@ export default function Hero() {
 
   return (
     <section className="hero">
-      {photo && (
-        <img
-          className="hero__photo"
-          src={`/photos/hero/${photo.file}`}
-          alt={photo.alt}
-          width="1600"
-          height="900"
-        />
-      )}
       <div className="hero__scrim" aria-hidden="true" />
 
       <div className="container hero__content">
-        {/* The tagline is small and decorative. The H1 is the page's one
-            real heading and comes first in the document. */}
-        <p className="hero__tagline">
-          <span className="hero__rule" aria-hidden="true" />
-          <T id="home.hero.tagline" />
-        </p>
         <h1>
           <T id="home.hero.title" />
         </h1>
@@ -77,6 +62,16 @@ export default function Hero() {
 
         <HeroChips />
       </div>
+
+      {photo && (
+        <img
+          className="hero__photo"
+          src={`/photos/hero/${photo.file}`}
+          alt={photo.alt}
+          width="1600"
+          height="900"
+        />
+      )}
 
       {photo && (
         <p className="hero__credit">

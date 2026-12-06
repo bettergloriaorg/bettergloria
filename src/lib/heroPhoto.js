@@ -1,9 +1,6 @@
-// Chooses which photo the home page hero shows.
-//
-// TESTING PHASE: a random photo on every page load, so layout and credit
-// display can be checked with different pictures.
-// FINAL: one photo per day, rolling over at 12am Philippine time. To switch, change the last line of
-// pickHeroPhoto() to `return photos[dailyIndex(photos.length)];`.
+// Chooses which photo the home page hero shows: one photo per day, changing at
+// 12am Philippine time. Every visitor sees the same photo all day, so the
+// browser can cache it instead of downloading a different one on each visit.
 //
 // Only photos with permission confirmed are used.
 
@@ -21,7 +18,7 @@ function dailyIndex(count) {
 
 export function pickHeroPhoto() {
   if (photos.length === 0) return null;
-  return photos[Math.floor(Math.random() * photos.length)];
+  return photos[dailyIndex(photos.length)];
 }
 
 export { dailyIndex };
