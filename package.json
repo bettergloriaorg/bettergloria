@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "translations:sync": "node scripts/translations.mjs sync",
-    "translations:check": "node scripts/translations.mjs check"
+    "translations:check": "node scripts/translations.mjs check",
+    "translations:approve": "node scripts/translations.mjs approve"
   },
   "dependencies": {
     "react": "^18.3.1",

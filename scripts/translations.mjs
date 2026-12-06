@@ -1,6 +1,8 @@
 // Translation helper. Run with:
 //   npm run translations:sync    create/update the Tagalog files
 //   npm run translations:check   report what still needs translating
+//   npm run translations:approve confirm that stale Tagalog still matches the
+//                                new English (see approve() below)
 //
 // English lives in src/data/en/<file>.json as { "key": "English text" }.
 // Tagalog lives in src/data/tl/<file>.json as
@@ -80,6 +82,34 @@ function sync() {
   }
 }
 
+// When the English changes, the Tagalog for it is "stale" and the site shows
+// English until someone confirms the Tagalog still says the same thing. This
+// command is that confirmation: it re-stamps every stale entry with the
+// current English. Only run it after reading the stale entries (translations:check
+// lists them) and updating any Tagalog that no longer matches. Optionally pass
+// file names to limit it, for example: translations:approve hotlines seo
+function approve() {
+  const only = process.argv.slice(3).map((n) => n.replace(/\.json$/, "") + ".json");
+  for (const file of enFiles) {
+    if (only.length && !only.includes(file)) continue;
+    const en = loadEnglish(file);
+    const tlPath = path.join(TL_DIR, file);
+    if (!fs.existsSync(tlPath)) continue;
+    const tl = readJson(tlPath);
+    const approved = [];
+    for (const key of Object.keys(en)) {
+      const entry = tl[key];
+      if (!entry || !entry.text || entry.text === en[key]) continue;
+      if (entry.source !== fingerprint(en[key])) {
+        entry.source = fingerprint(en[key]);
+        approved.push(key);
+      }
+    }
+    if (approved.length) writeJson(tlPath, tl);
+    console.log(`${file}: ${approved.length} approved` + approved.map((k) => `\n  ${k}`).join(""));
+  }
+}
+
 function check() {
   let errors = 0;
   let pending = 0;
@@ -110,7 +140,9 @@ function check() {
         } else console.log(`pending  ${file}: ${key}`);
       } else if (entry.source !== fingerprint(en[key])) {
         stale++;
-        const why = entry.source ? "English changed" : "run translations:sync";
+        const why = entry.source
+          ? "English changed; fix the Tagalog if needed, then run translations:approve"
+          : "run translations:sync";
         if (emergency) {
           console.error(`ERROR ${file}: emergency "${key}" is stale (${why}).`);
           errors++;
@@ -130,7 +162,8 @@ function check() {
 
 if (mode === "sync") sync();
 else if (mode === "check") check();
+else if (mode === "approve") approve();
 else {
-  console.error("Usage: node scripts/translations.mjs <sync|check> [--strict]");
+  console.error("Usage: node scripts/translations.mjs <sync|check|approve> [--strict]");
   process.exit(1);
 }

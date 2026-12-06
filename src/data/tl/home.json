@@ -1,14 +1,10 @@
 {
-  "hero.tagline": {
-    "text": "Gloria, ginawang malinaw.",
-    "source": "0a0dbafd"
-  },
   "hero.title": {
     "text": "Hanapin ang kailangan mo sa Munisipyo ng Gloria",
     "source": "398bcc4f"
   },
   "hero.sub": {
-    "text": "Serbisyo, hotline, opisina, at pampublikong datos, sa isang lugar.",
+    "text": "Serbisyo, hotline, opisina, pampublikong datos, at iba pa",
     "source": "c8eb087e"
   },
   "hero.search.label": {
@@ -405,7 +401,7 @@
   },
   "note.title": {
     "text": "Ang BetterGloria.org ay website ng komunidad na pinapatakbo ng mga volunteers, hindi ito ang opisyal na website ng munisipyo.",
-    "source": "a6dc711c"
+    "source": "1cc2ddd4"
   },
   "note.body": {
     "text": "Tinitipon namin ang mga pampublikong impormasyon ng Gloria sa isang lugar, at naka-link ang bawat pinagkunan namin.",
