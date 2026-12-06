@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.w3.org/2000/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bettergloria.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/about</loc>
+  </url>
+</urlset>

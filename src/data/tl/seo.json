@@ -1,0 +1,50 @@
+{
+  "home.title": {
+    "text": "BetterGloria.org: Serbisyo, Hotline at Datos ng Gloria, Oriental Mindoro",
+    "source": "25f0cac7"
+  },
+  "home.description": {
+    "text": "Hanapin ang serbisyo, hotline, opisina, at pampublikong datos ng Gloria, Oriental Mindoro, sa isang lugar. Volunteer-run na community site, hindi opisyal na website ng munisipyo.",
+    "source": "3cab9ef0"
+  },
+  "home.ogTitle": {
+    "text": "BetterGloria.org: Gloria, nilinaw",
+    "source": "08556f7d"
+  },
+  "home.ogDescription": {
+    "text": "Serbisyo, hotline at pampublikong datos ng Gloria, Oriental Mindoro, sa isang lugar.",
+    "source": "6de49796"
+  },
+  "about.title": {
+    "text": "Tungkol sa BetterGloria.org | BetterGloria",
+    "source": "70f1a326"
+  },
+  "about.description": {
+    "text": "Ano ang BetterGloria.org: libreng website na gawa ng mga volunteer na nagtitipon ng pampublikong impormasyon ng Gloria sa isang lugar. Hindi opisyal na website ng munisipyo.",
+    "source": "2be628a1"
+  },
+  "about.ogTitle": {
+    "text": "Tungkol sa BetterGloria.org",
+    "source": "4045e5bc"
+  },
+  "about.ogDescription": {
+    "text": "Libreng website na gawa ng mga volunteer na nagtitipon ng pampublikong impormasyon ng Gloria sa isang lugar.",
+    "source": "efa5cc01"
+  },
+  "hotlines.title": {
+    "text": "Mga Emergency Hotline sa Gloria | BetterGloria.org",
+    "source": "831a34cd"
+  },
+  "hotlines.description": {
+    "text": "Mga emergency na numero sa Gloria, Oriental Mindoro: pulis, bumbero at sakuna/rescue, bawat isa may source at petsa ng huling pagsusuri.",
+    "source": "cd38d322"
+  },
+  "hotlines.ogTitle": {
+    "text": "Mga emergency hotline sa Gloria",
+    "source": "a8e8919d"
+  },
+  "hotlines.ogDescription": {
+    "text": "Mga numero ng pulis, bumbero at rescue sa Gloria, may petsa ng huling pagsusuri.",
+    "source": "8d69af8b"
+  }
+}

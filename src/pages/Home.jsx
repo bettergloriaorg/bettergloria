@@ -1,3 +1,4 @@
+import Seo from "../components/layout/Seo.jsx";
 import Hero from "../components/home/Hero.jsx";
 import NodeBand from "../components/home/NodeBand.jsx";
 import Hotlines from "../components/home/Hotlines.jsx";
@@ -16,6 +17,7 @@ import UnofficialNote from "../components/home/UnofficialNote.jsx";
 export default function Home() {
   return (
     <>
+      <Seo page="home" />
       <Hero />
       <NodeBand />
       <Hotlines />
