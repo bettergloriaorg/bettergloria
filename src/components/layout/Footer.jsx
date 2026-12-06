@@ -61,15 +61,14 @@ export default function Footer() {
       <div className="container">
         <div className="site-footer__top">
           <div className="site-footer__brand">
-            {/* The same wordmark file the mobile header uses. The on-dark
-                version is used in both themes because the footer is always
-                dark. The brand name is not translated. */}
+            {/* The dark-background logo is used in both themes because the
+                footer is always dark. The brand name is not translated. */}
             <img
-              className="site-footer__wordmark"
-              src="/logo/bettergloria-wordmark-on-dark.svg"
-              alt="BetterGloria"
-              width="169"
-              height="40"
+              className="site-footer__logo"
+              src="/logo/bettergloria-bamboo-lockup-dark.svg"
+              alt="BetterGloria.org"
+              width="220"
+              height="55"
             />
             <p className="site-footer__disclaimer">
               <T id="shared.footer.disclaimer" />

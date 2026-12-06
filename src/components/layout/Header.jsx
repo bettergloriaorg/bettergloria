@@ -1,7 +1,7 @@
 // The site header: the logo, the main navigation, and a light/dark toggle.
-// The logo comes in four SVG files (full logo and wordmark, each for light and
-// dark backgrounds). CSS picks the right one by screen width and theme, so this
-// component only has to render the links, not switch images in JavaScript.
+// The logo comes in two SVG files (full logo, one for light and one for dark
+// backgrounds). CSS picks the right one by theme, so this component only has to
+// render the links, not switch images in JavaScript.
 
 import { Link, useLocation } from "react-router-dom";
 import { LocalNavLink as NavLink, switchLangPath } from "../ui/LocalLink.jsx";
@@ -112,35 +112,21 @@ export default function Header() {
         {/* The logo is one link. The images inside are decorative (alt="")
             because the link's aria-label already says "BetterGloria, home". */}
         <NavLink to="/" className="logo-link" aria-label={t("shared.logo.homeLabel")}>
-          {/* Desktop: full logo. Hidden on narrow screens by CSS. */}
+          {/* The full logo at every screen size. CSS shows the light or dark
+              version to match the theme and sets the width. */}
           <img
             className="logo logo--full logo--light"
-            src="/logo/bettergloria-logo.svg"
+            src="/logo/bettergloria-bamboo-lockup-light.svg"
             alt=""
             width="240"
             height="60"
           />
           <img
             className="logo logo--full logo--dark"
-            src="/logo/bettergloria-logo-on-dark.svg"
+            src="/logo/bettergloria-bamboo-lockup-dark.svg"
             alt=""
             width="240"
             height="60"
-          />
-          {/* Mobile: wordmark only. Shown on narrow screens by CSS. */}
-          <img
-            className="logo logo--wordmark logo--light"
-            src="/logo/bettergloria-wordmark.svg"
-            alt=""
-            width="169"
-            height="40"
-          />
-          <img
-            className="logo logo--wordmark logo--dark"
-            src="/logo/bettergloria-wordmark-on-dark.svg"
-            alt=""
-            width="169"
-            height="40"
           />
         </NavLink>
 

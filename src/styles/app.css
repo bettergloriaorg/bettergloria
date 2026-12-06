@@ -108,29 +108,20 @@ a {
 .logo {
   display: none;
 }
-.logo--wordmark {
-  width: 169px;
+.logo--full {
+  width: 190px; /* phones */
 }
+@media (min-width: 48em) {
 .logo--full {
   width: 240px;
 }
-
-/* Narrow screens (below 48em): wordmark. Light theme uses the light image,
-   dark theme uses the on-dark image. */
-@media (max-width: 47.99em) {
-  :root:not([data-theme="dark"]) .logo--wordmark.logo--light,
-  [data-theme="dark"] .logo--wordmark.logo--dark {
-    display: block;
-  }
 }
 
-/* Wide screens (48em and up): full logo, same theme rule. */
-@media (min-width: 48em) {
+/* Light theme shows the light image, dark theme the on-dark one. */
   :root:not([data-theme="dark"]) .logo--full.logo--light,
   [data-theme="dark"] .logo--full.logo--dark {
     display: block;
   }
-}
 
 /* The panel holds the nav and the theme button. Wide screens: one row.
    Narrow screens (below 48em): hidden until the menu button opens it. */
@@ -354,7 +345,6 @@ a {
   .theme-switch {
     display: block;
   }
-}
 }
 
 /* --- Page content --- */
@@ -1073,9 +1063,9 @@ a {
   }
 }
 
-.site-footer__wordmark {
+.site-footer__logo {
   display: block;
-  width: 169px;
+  width: 220px;
   max-width: 100%;
   height: auto;
   margin-bottom: var(--space-4);
