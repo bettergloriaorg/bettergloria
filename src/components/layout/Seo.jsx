@@ -1,5 +1,6 @@
 // Sets the page's <title>, description, canonical link and language alternates
-// for the current page and language. Each page renders one <Seo>.
+// for the current page and language. Each page renders one <Seo>. index.html
+// holds the English defaults for the moment before this runs.
 //
 //   <Seo page="home" />                     translated page: lists both languages
 //   <Seo page="about" translated={false} /> English-only page: the Tagalog URL

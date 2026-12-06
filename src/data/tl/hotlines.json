@@ -12,19 +12,19 @@
     "source": "3a305d3f"
   },
   "for.emergency": {
-    "text": "Pulis, bumbero at medikal na emergency saanman sa Pilipinas.",
+    "text": "Pulis, bumbero at medikal na emergency saanman sa Pilipinas",
     "source": "406bb26a"
   },
   "for.police": {
-    "text": "Krimen, aksidente at anumang kailangan ng pulis.",
+    "text": "Krimen, aksidente at anumang kailangan ng pulis",
     "source": "b3161944"
   },
   "for.fire": {
-    "text": "Sunog at pagsagip mula sa sunog.",
+    "text": "Sunog at pagsagip mula sa sunog",
     "source": "1de893be"
   },
   "for.rescue": {
-    "text": "Baha, bagyo, landslide at iba pang sakuna, at pagsagip.",
+    "text": "Baha, bagyo, landslide at iba pang sakuna, at pagsagip",
     "source": "db6b0406"
   },
   "more.heading": {
@@ -32,7 +32,7 @@
     "source": "6f3de927"
   },
   "more.body": {
-    "text": "Mga numero lang na nasuri namin laban sa pampublikong source ang inilalagay namin. Wala pa rito ang numero ng rural health unit, ospital, electric cooperative, water district at Coast Guard.",
+    "text": "Mga numero lang na nasuri namin laban sa pampublikong source ang inilalagay namin. Wala pa rito ang numero ng health center, ospital, ORMECO, at Coast Guard.",
     "source": "edcb0f93"
   }
 }

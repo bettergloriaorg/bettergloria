@@ -3,14 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BetterGloria: Services, Hotlines and Records for Gloria, Oriental Mindoro</title>
+    <title>BetterGloria.org: Services, Hotlines and Records for Gloria, Oriental Mindoro</title>
     <meta
       name="description"
       content="Find services, hotlines, offices and public records for Gloria, Oriental Mindoro, in one place. A volunteer-run site, not the official municipal website."
     />
     <script>
-      // Pick the theme before the first paint so there is no flash of the
-      // wrong one: the visitor's saved choice, else the device setting.
       try {
         var saved = localStorage.getItem("bg-theme");
         var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
@@ -20,8 +18,6 @@
         );
       } catch (e) {}
     </script>
-    <!-- Each page updates the title, description, canonical and hreflang tags
-         when it loads (see Seo.jsx). These are the English defaults. -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="BetterGloria" />
     <meta name="twitter:card" content="summary" />

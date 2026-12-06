@@ -224,7 +224,7 @@
     "source": "aa05aec5"
   },
   "today.hall.opensToday": {
-    "text": "Bukas ngayon",
+    "text": "Magbubukas ngayong araw, {time}",
     "source": "657a7bd0"
   },
   "today.hall.closesAt": {
@@ -440,7 +440,7 @@
     "source": "61a20627"
   },
   "today.hall.closures": {
-    "text": "Mga paparating na pagsasara",
+    "text": "Sarado sa mga darating na petsa",
     "source": "8cad0d37"
   },
   "today.hall.map": {

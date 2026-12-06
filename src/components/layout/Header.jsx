@@ -21,10 +21,11 @@ export default function Header() {
   const otherLang = lang === "tl" ? "en" : "tl";
   const otherPath =
     switchLangPath(location.pathname, otherLang) + location.search + location.hash;
-  // The theme. index.html sets <html data-theme> before the page paints (the
-  // saved choice, otherwise the device's light/dark setting), so this state
-  // starts from that. A choice is saved only when the visitor makes one; until
-  // then the page keeps following the device setting.
+  // The theme. A script in index.html sets <html data-theme> before the page
+  // paints, so there is no flash of the wrong theme. It uses the saved choice,
+  // otherwise the device's light/dark setting, and this state starts from that.
+  // A choice is saved only when the visitor makes one; until then the page
+  // keeps following the device setting.
   const [theme, setTheme] = useState(
     () => document.documentElement.getAttribute("data-theme") || "light"
   );
