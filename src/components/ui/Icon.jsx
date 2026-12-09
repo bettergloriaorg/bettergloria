@@ -212,6 +212,12 @@ const shapes = {
       <path d="m19 12-7 7-7-7" />
     </>
   ),
+  "arrow-left": (
+    <>
+      <path d="M19 12H5" />
+      <path d="m12 19-7-7 7-7" />
+    </>
+  ),
   "arrow-right": (
     <>
       <path d="M5 12h14" />

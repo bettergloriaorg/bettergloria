@@ -2914,3 +2914,221 @@ p.chart-fig__title {
     column-gap: var(--space-12);
   }
 }
+
+/* ============================================================
+   History page (/about-gloria/history), from the "History — Desktop"
+   frame. The side list and the article sit in two columns from 64em (1024px)
+   and stack below that, with the list on top. Colors are tokens only.
+   ============================================================ */
+
+.history-page__intro {
+  padding-block: var(--space-8) var(--space-12);
+  background: var(--surface-sunken);
+}
+.history-page__title-block {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 55rem;
+  margin-top: var(--space-6);
+}
+.history-page__meta {
+  margin: 0;
+  font-size: var(--text-body-s);
+  color: var(--text-muted);
+}
+
+.history-page__body {
+  display: grid;
+  gap: var(--space-10);
+  padding-block: var(--space-10) var(--space-16);
+}
+.history-page__rail {
+  display: grid;
+  gap: var(--space-8);
+  align-content: start;
+}
+.history-page__rail .button {
+  justify-self: start;
+}
+.history-page__toc {
+  padding-left: var(--space-5);
+  border-left: 2px solid var(--border-strong);
+}
+.history-page__toc-label {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.history-page__toc ul {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* The current section is marked with a background and an inset bar, not a
+   heavier font, so no link changes size and the others never shift. */
+.history-page__toc a {
+  display: flex;
+  align-items: center;
+  min-height: 2rem;
+  padding-inline: var(--space-3);
+  margin-left: calc(var(--space-3) * -1);
+  color: var(--link);
+  border-radius: var(--radius-sm);
+}
+.history-page__toc a[aria-current="true"] {
+  color: var(--text-strong);
+  background: var(--primary-subtle);
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+
+.history-page__article {
+  display: grid;
+  gap: var(--space-12);
+  min-width: 0;
+}
+.history-page__section {
+  display: grid;
+  gap: var(--space-5);
+  align-content: start;
+  scroll-margin-top: var(--space-4);
+}
+.history-page__section > p {
+  margin: 0;
+  font-size: var(--text-body-l);
+  line-height: 1.65;
+}
+.history-page__h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.35rem + 0.7vw, 1.875rem); /* 24 -> 30 */
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--text-strong);
+}
+
+.keydates {
+  margin: 0;
+}
+.keydates__row {
+  display: grid;
+  gap: var(--space-1);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+.keydates__row:first-child {
+  border-top: 1px solid var(--border);
+}
+.keydates dt {
+  font-weight: 700;
+  color: var(--primary-text);
+}
+.keydates dd {
+  margin: 0;
+}
+@media (min-width: 40em) {
+  .keydates__row {
+    grid-template-columns: 11.875rem minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+.barrio-box {
+  padding: var(--space-6) var(--space-6);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-lg);
+}
+.barrio-box__title {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-body);
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.barrio-box__list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 40em) {
+  /* Fill down each column first, 9 + 9 + 7, so the list reads in the same order as the design. */
+  .barrio-box__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(9, auto);
+    grid-auto-flow: column;
+    column-gap: var(--space-6);
+    row-gap: var(--space-2);
+  }
+}
+
+.history-sources {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.history-sources li {
+  display: grid;
+  gap: var(--space-1);
+}
+.history-sources a {
+  font-weight: 600;
+  color: var(--link);
+}
+.history-sources__name {
+  font-weight: 600;
+  color: var(--text-strong);
+}
+.history-sources__note {
+  font-size: var(--text-body-s);
+  color: var(--text-muted);
+}
+
+.report-box {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+  padding: var(--space-5) var(--space-6);
+  background: var(--secondary-subtle);
+  border-radius: var(--radius-lg);
+}
+.report-box p {
+  margin: 0;
+}
+@media (min-width: 40em) {
+  .report-box {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-4);
+  }
+}
+
+@media (min-width: 64em) {
+  .history-page__intro {
+    padding-block: var(--space-10) var(--space-12);
+  }
+  .history-page__body {
+    grid-template-columns: 17.5rem minmax(0, 45rem);
+    gap: var(--space-16);
+    padding-block: var(--space-16) 5.5rem;
+  }
+  /* The rail follows the reader down the article. align-self: start keeps it
+     as tall as its content, so it has room to slide inside the taller grid row. */
+  .history-page__rail {
+    position: sticky;
+    top: var(--space-6);
+    align-self: start;
+  }
+}
+
+/* A short window cannot fit the rail and the page, so let it scroll away. */
+@media (min-width: 64em) and (max-height: 32rem) {
+  .history-page__rail {
+    position: static;
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "title": {
+    "text": "Kasaysayan ng Gloria",
+    "source": "0b710a18"
+  },
+  "lede": {
+    "text": "Ang Gloria ay nagpasimula bilang Tambong, isang pamayanan sa tabing dagat sa timog ng Pinamalayan. Ito ay naging sariling bayan noong 1966 matapos na mag-petisyon ang mga residente ng 25 na barrio upang humiwalay.",
+    "source": "e2c89899"
+  },
+  "checked": {
+    "text": "Huling sinuri {date}",
+    "source": "2a108cac"
+  },
+  "basedOn": {
+    "text": "Base sa RA 4651, Pelaez v. Auditor General, at opisyal na kasaysayan ayon sa munisipyo at probinsya.",
+    "source": "64bb5c50"
+  },
+  "onpage.label": {
+    "text": "Sa pahinang ito",
+    "source": "01e78f47"
+  },
+  "back": {
+    "text": "Bumalik sa Tungkol sa Gloria",
+    "source": "bd75c7f2"
+  },
+  "event.mangyan.date": {
+    "text": "Bago ang 1900",
+    "source": "11e6d318"
+  },
+  "event.mangyan.title": {
+    "text": "Pamayanang Mangyan",
+    "source": "c904ec01"
+  },
+  "event.mangyan.body": {
+    "text": "May mga pamayanan na ng katutubong Mangyan na nakatira sa lugar nang ilang salinlahi bago pa dumating ang mga dayo galing sa ibang lugar.",
+    "source": "d7a016c3"
+  },
+  "event.tambong.date": {
+    "text": "Bandang 1900",
+    "source": "d0a65932"
+  },
+  "event.tambong.title": {
+    "text": "Tambong",
+    "source": ""
+  },
+  "event.tambong.body": {
+    "text": "Ilang pamilya galing sa hilaga ng Marinduque ang nairahan sa aplaya sa timog ng Pinamalayan at ipinangalan ito sa halamang \"tambong\".",
+    "source": "89354296"
+  },
+  "event.maligaya.date": {
+    "text": "Bandang 1930",
+    "source": "caa41129"
+  },
+  "event.maligaya.title": {
+    "text": "Maligaya",
+    "source": ""
+  },
+  "event.maligaya.body": {
+    "text": "Umabot sa lugar ang national road at maraming pamilya ang lumipat papalapit dito. Nahati ang Tambong: ang parteng aplaya ay nanatili ang pangalan, at ang nasa tabing kalsada ay naging Maligaya.",
+    "source": "018165fa"
+  },
+  "event.eo-117.date": {
+    "text": "Oktubre 1, 1964",
+    "source": "454adca4"
+  },
+  "event.eo-117.title": {
+    "text": "Executive Order No. 117",
+    "source": ""
+  },
+  "event.eo-117.body": {
+    "text": "Nilikha ni Presidente Diosdado Macapagal and Munisipalidad ng Gloria mula sa 25 na barrio.",
+    "source": "9c70dd61"
+  },
+  "event.eo-117.tag": {
+    "text": "Araw ng pagkatatag",
+    "source": "5a65cae7"
+  },
+  "event.eo-140.date": {
+    "text": "Pebrero 25, 1965",
+    "source": "41a1c617"
+  },
+  "event.eo-140.title": {
+    "text": "Executive Order No. 140",
+    "source": ""
+  },
+  "event.eo-140.body": {
+    "text": "Isang panibagong utos ang nagtakda ng hangganan ng bayan.",
+    "source": "eefacd28"
+  },
+  "event.pelaez.date": {
+    "text": "Disyembre 24, 1965",
+    "source": "19c0557f"
+  },
+  "event.pelaez.title": {
+    "text": "Pelaez v. Auditor General",
+    "source": ""
+  },
+  "event.pelaez.body": {
+    "text": "Pinagtibay ng Korte Suprema na hindi maaaring lumikha ng bayan ang isang presidente gamit ang executive order, at pinawalang-bisa nito ang pagkakagawa ng Gloria at ng iba pang mga bayang kagaya nito.",
+    "source": "0df224fd"
+  },
+  "event.ra-4651.date": {
+    "text": "Hunyo 9, 1966",
+    "source": "ddb97b78"
+  },
+  "event.ra-4651.title": {
+    "text": "Republic Act No. 4651",
+    "source": ""
+  },
+  "event.ra-4651.body": {
+    "text": "Pormal na ginawa ng Kongreso ang munisipalidad mula sa 25 na barrio, at ang sentro ng pamahalaan sa Maligaya.",
+    "source": "737365fa"
+  },
+  "event.ra-4651.tag": {
+    "text": "Legal nang isang bayan",
+    "source": "c58d7dfa"
+  },
+  "event.first-election.date": {
+    "text": "1967",
+    "source": ""
+  },
+  "event.first-election.title": {
+    "text": "Unang lokal na halalan",
+    "source": "38671a69"
+  },
+  "event.first-election.body": {
+    "text": "Ang naunang hinirang na alkaldeng si Nicolas M. Jamilla Sr. ay nanalo sa kauna-unahang halalan sa bayan, at nagsilbi hanggang 1972.",
+    "source": "6bcae5d6"
+  },
+  "event.municipal-building.date": {
+    "text": "1972",
+    "source": ""
+  },
+  "event.municipal-building.title": {
+    "text": "Munisipyo",
+    "source": "4eaf4729"
+  },
+  "event.municipal-building.body": {
+    "text": "Ang munisipyo ay itinayo sa dalawang ektaryang lupa na ipinagkaloob noong 1968. Hanggang noon, ang pagpupulong ng konseho ay idinadaas sa bahay ng mga tao.",
+    "source": "db680d78"
+  },
+  "keydates.heading": {
+    "text": "Mga natatanging petsa",
+    "source": "5bc74a49"
+  },
+  "keydates.mangyan": {
+    "text": "May mga pamayanan ng katutubong Mangyan na naninirahan sa lugar",
+    "source": "72154268"
+  },
+  "keydates.tambong": {
+    "text": "Nanirahan ang mga pamilyang Marinduqueño sa Tambong",
+    "source": "96ca08b1"
+  },
+  "keydates.maligaya": {
+    "text": "Umabot ang national road sa lugar at nabuo ang Maligaya",
+    "source": "5c564177"
+  },
+  "keydates.eo-117": {
+    "text": "Nilikha ng Executive Order No. 117 ang Gloria (araw ng pagkatatag)",
+    "source": "c9e49d11"
+  },
+  "keydates.eo-140": {
+    "text": "Itinakda ng Executive Order No. 140 ang mga hangganan nito",
+    "source": "104b9bce"
+  },
+  "keydates.pelaez": {
+    "text": "Pinawalang-bisa ng Pelaez v. Auditor General ang mga bayang nilikha ng executive order",
+    "source": "a38ef3aa"
+  },
+  "keydates.ra-4651": {
+    "text": "Pormal na ginawa ng Republic Act No. 4651 ang Gloria bilang isang munisipalidad",
+    "source": "7c85ec70"
+  },
+  "keydates.first-election": {
+    "text": "Unang lokal na halalan",
+    "source": "38671a69"
+  },
+  "keydates.municipal-building": {
+    "text": "Natapos ang pagtatayo ng munisipyo",
+    "source": "7cbe5294"
+  },
+  "settlement.heading": {
+    "text": "Mula Tambong hanggang naging Maligaya",
+    "source": "194086ff"
+  },
+  "settlement.p1": {
+    "text": "Sa pagpasok ng ika-20 siglo, ilang pamilyang nagmula sa hilaga ng Marinduque ang naglakbay at nanirahan sa tabing dagat sa timog ng Pinamalayan. Tinawag nilang Tambong ang lugar dahil sa halaman na may malapad na dahon na karaniwang makikita sa lugar. Mayroon nang mga pamayanan ng katutubong Mangyan sa lugar, at ang mga bagong lipat na dayuhan ay nakipagkalakalan sa kanila habang nilinis ang mga lupain sa bandang looban upang magtanim ng palay at mais. Ilan pang mga pamilyang Marinduqueño ang sumunod na nanirahan sa mga sumunod na dekada.",
+    "source": "1878e026"
+  },
+  "settlement.p2": {
+    "text": "Bandang taong 1930, nakarating ang national road mula sa Pinamalayan hanggang sa Bongabong, at maraming pamilya ang lumipat sa looban malapit sa kalsada. Sa pamamagitan ni Bokal Alfredo Mendoza, nahati ang Tambong sa dalawa. Ang nasa bandang aplaya ay nanatili ang pangalan habang ang nasa bandang kalsada ay naging Maligaya, nangangahulugang \"masaya\" dahil sa saganang ani matapos lumipat. Ilang mga pamilya pa galing sa ibang probinsya ang lumipat sa lugar upang magtanim at makipagkalakalan.",
+    "source": "a6268551"
+  },
+  "town.heading": {
+    "text": "Pagiging isang bayan",
+    "source": "2d37e954"
+  },
+  "town.p1": {
+    "text": "Habang lumalaki ang Maligaya at ang ibang barrio sa paligid nito, itinulak ng mga residente na magkaroon ng sarili nilang pamahalaan. Pinangunahan ito ni Nicolas M. Jamilla Sr. sa tulong ng Gobernador ng Mindoro na si Rodolfo Ignacio. 25 mga barrio ang nagpetisyon na humiwalay sa Pinamalayan.",
+    "source": "385b4f14"
+  },
+  "town.barrios.title": {
+    "text": "Ang 25 na mga barrio",
+    "source": "371447a7"
+  },
+  "town.p2": {
+    "text": "Nilikha ni Presidente Diosdado Macapagal ang Munisipalidad ng Gloria sa pamamagitan ng Executive Order No. 117 noong Oktubre 1, 1964. Ito ang petsang ipinagdidiwang ng Gloria bilang araw ng pagkakatatag. Isa pang sumunod na utos, ang Executive Order No. 140 noong Pebrero 25, 1965 ang nagtakda ng hangganan ng bayan.",
+    "source": "acb659c7"
+  },
+  "town.p3": {
+    "text": "Hindi nagtagal ang legal na batayan ng bayan. Noong Disyembre 24, 1965, sa Pelaez v. Auditor General, nagpasya ang Korte Suprema na hindi maaaring lumikha ng munisipalidad ang isang pangulo sa pamamagitan ng isang executive order. Ang pagpapasyang ito ay nagpawalang-bisa sa Gloria kasama ang ibang bayang ginawa sa kaparehas na paraan.",
+    "source": "ae59672e"
+  },
+  "town.p4": {
+    "text": "Ang House Bill No. 6107, na isinulong ng Kinatawang Luciano Joson, ay naging Republic Act No. 4651 noong Hunyo 9, 1966. Ang batas na ito ang pormal na naghiwalay sa 25 na barrio mula sa Pinamalayan at ginawa itong \"isang natatangi at malayang munisipalidad,\" na may sentro ng pamahalaan sa Barrio Maligaya. Itinakda rin nito ang kauna-unahang halalan ng bayan para sa 1967. Ang Gloria ay ang pinakabagong bayan ng Oriental Mindoro noong panahong iyon.",
+    "source": "f4aad3d9"
+  },
+  "name.heading": {
+    "text": "Ang pangalan",
+    "source": "a52aec8f"
+  },
+  "name.p1": {
+    "text": "Bilang pasasalamat kay Presidente Macapagal, ang bayan ay ipinangalan sa kanyang anak na si Gloria, na kalaunan ay nagsilbi ring Presidente ng Pilipinas mula taong 2001 hanggang 2010. Sa lumang kasaysayan ng munisipalidad ay nagdagdag ng isa pang kahulugan: “glory o luwalhati,” para sa magandang kabuhayan ng mga taga-Maligaya.",
+    "source": "2f5c3c40"
+  },
+  "early.heading": {
+    "text": "Ang mga unang taon",
+    "source": "fdd80c49"
+  },
+  "early.p1": {
+    "text": "Napili ni Pangulong Macapagal si Nicolas M. Jamilla Sr. bilang unang punong-bayan ng Gloria noong 1964. Nanalo siya sa unang halalan ng bayan noong 1967, ayon sa RA 4651, at nagsilbi hanggang sa idineklara ang martial law noong 1972.",
+    "source": "65c36067"
+  },
+  "early.p2": {
+    "text": "Wala pang munisipyo ang bagong pamahalaan noon. Ang mga nahirang na konseho ay nagtipon lamang sa bahay ng mga residente, magmula sa bahay ni Albino Janda, Genaro Olavidez at ng pamilya Ylagan.",
+    "source": "997487be"
+  },
+  "early.p3": {
+    "text": "Noong 1968, ipinagkaloob ng Gloria Realty Development Corporation and dalawang ektaryang lupain, na siyang tinayuan ng munisipyo noong 1972. Sa mga sumunod na taon, bumili pa ang munisipalidad ng humigit-kumulang sampung ektarya ng lupain, at ito na ngayon ang pinaglagyan ng pampublikong libingan, sports center, agricultural center at breeding station, kasama na ang dating Medicare.",
+    "source": "9eb7eb56"
+  },
+  "renamed.heading": {
+    "text": "Mga bagong pangalan ng mga barrio",
+    "source": "0bc76743"
+  },
+  "renamed.intro": {
+    "text": "Walong barrio ang pinalitan ang pangalan.",
+    "source": "b26c04ef"
+  },
+  "renamed.former": {
+    "text": "Dating pangalan",
+    "source": "0dbb880f"
+  },
+  "renamed.present": {
+    "text": "Kasalukuyang pangalan",
+    "source": "c9f1c4ff"
+  },
+  "renamed.outro": {
+    "text": "Dalawa pang mga barangay, ang Bulaklakan at Alma Villa, ang kalauna'y ginawa, at naging 27 ang Gloria. Ang ilang mga lumang pangalan ay nakikita pa din sa ilang paaralan gaya ng Batingan Elementary School, Malusak Elementary School at Bulbugan National High School.",
+    "source": "1e500969"
+  },
+  "sources.heading": {
+    "text": "Mga pinagkunan ng impormasyon",
+    "source": "a2c773d1"
+  },
+  "sources.ra-4651.title": {
+    "text": "Republic Act No. 4651 (Supreme Court e-Library)",
+    "source": ""
+  },
+  "sources.ra-4651.note": {
+    "text": "Ang batas na pormal na lumikha sa Gloria: ang 25 na barrio, ang Maligaya bilang sentro ng pamahalaan, at ang unang halalan noong 1967.",
+    "source": "f78fb638"
+  },
+  "sources.pelaez.title": {
+    "text": "Pelaez v. Auditor General, G.R. No. L-23825",
+    "source": ""
+  },
+  "sources.pelaez.note": {
+    "text": "Ang 1965 na desisyon ng Supreme Court tungkol sa mga bayan na nilikha sa pamamagitan ng isang executive order.",
+    "source": "8c089467"
+  },
+  "sources.municipal.title": {
+    "text": "Municipality of Gloria, history page (lumang website noong 2008)",
+    "source": "6b963daa"
+  },
+  "sources.municipal.note": {
+    "text": "Ang listahan ng barrio, mga executive orders, mga unang pagpupulong ng konseho, donasyon ng lupain at mga barrio na pinalitan ang pangalan.",
+    "source": "55d1151a"
+  },
+  "sources.ppdo.title": {
+    "text": "Oriental Mindoro PPDO, history of cities and municipalities",
+    "source": ""
+  },
+  "sources.ppdo.note": {
+    "text": "Ang pamayanan ng Tambong, ang pakikipagkalakalan sa mga katutubong Mangyan, at ang papel ni Gobernador Ignacio.",
+    "source": "be8f1e0b"
+  },
+  "report.text": {
+    "text": "May alam ka bang dapat idagdag o itama? Nakakatulong ang mga lumang tala, litrato o dokumento sa pagkumpirma ng mga petsa.",
+    "source": "f1702917"
+  },
+  "report.button": {
+    "text": "Magpadala ng pagtatama",
+    "source": "16b60fc4"
+  }
+}

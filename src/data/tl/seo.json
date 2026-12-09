@@ -16,8 +16,8 @@
     "source": "6de49796"
   },
   "aboutGloria.title": {
-    "text": "About Gloria, Oriental Mindoro | BetterGloria.org",
-    "source": ""
+    "text": "Tungkol sa Gloria, Oriental Mindoro | BetterGloria.org",
+    "source": "59e9e8a2"
   },
   "aboutGloria.description": {
     "text": "Gloria, Oriental Mindoro sa isang sulyap: kasaysayan, populasyon, tala ng kahirapan, lupa at kapaligiran, at ang pera ng bayan, lahat ay may pinagkunan ng impormasyon.",
@@ -30,6 +30,22 @@
   "aboutGloria.ogDescription": {
     "text": "Kasaysayan, populasyon, lupa at pera ng Gloria, Oriental Mindoro, may mga pinagmulan ng impormasyon.",
     "source": "ef99637e"
+  },
+  "history.title": {
+    "text": "Kasaysayan ng Gloria, Oriental Mindoro | BetterGloria.org",
+    "source": "c3ba74e0"
+  },
+  "history.description": {
+    "text": "Paano nagsimba ang Gloria bilang Tambong, nagmula bilang isang bayan noong 1966 at nakakuha ng pangalang Gloria, kasama ang mga pangunahing petsa, 25 na nagsimba na barrio at mga pinagmulan.",
+    "source": "561b1ad2"
+  },
+  "history.ogTitle": {
+    "text": "Kasaysayan ng Gloria, Oriental Mindoro",
+    "source": "184b683e"
+  },
+  "history.ogDescription": {
+    "text": "Magmula sa Tambong hanggang sa maging Munisipalidad ng Gloria: mga natatanging petsa, ang mga nagtatag na barrio, at ang pinagmulan ng impormasyon.",
+    "source": "cdf83c5b"
   },
   "hotlines.title": {
     "text": "Mga Emergency Hotline sa Gloria | BetterGloria.org",

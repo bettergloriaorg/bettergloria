@@ -8,7 +8,8 @@
 //
 // The page is translated (<Seo translated />). Strings still pending a Tagalog
 // translation fall back to English and are marked lang="en" by the I18n helpers.
-// The timeline text (history.json) is English only for now.
+// The timeline and the history sources take their text from
+// src/data/en/history.json; the dates and links stay in src/data/history.json.
 
 import Seo from "../components/layout/Seo.jsx";
 import NodeBand from "../components/home/NodeBand.jsx";
@@ -31,7 +32,7 @@ import history from "../data/history.json";
 // A link or button to another page appears only when that page exists, the
 // same rule as the home page. Flip a flag when its page is built. The
 // addresses below are guesses to confirm against the sitemap at that time.
-const HISTORY_PAGE_READY = false; // "Read the full history of Gloria"
+const HISTORY_PAGE_READY = true; // "Read the full history of Gloria" (/about-gloria/history)
 const BARANGAY_PAGES_READY = false; // barangay names become links; "Compare all barangays"
 const HAZARDS_PAGE_READY = false; // "Hazards by barangay"
 const INCOME_PAGE_READY = false; // "See income since 2009"
@@ -60,10 +61,10 @@ const firstPovertyRow = poverty.rows[0];
 const incomeYear = income.rows.filter((r) => !r.preliminary).at(-1);
 const incomeTotal = incomeYear.annualRegularIncome;
 
-// Every source on the page: the history ones, the sheet's list, and the two
-// data sets that carry their own link.
-const sourceList = [
-  ...history.sources,
+// The sources that come from the sheet and the two data sets that carry their
+// own link. The history sources are added inside the page, where their text can
+// be translated.
+const dataSources = [
   ...sources.map((s) => ({ title: s.title, label: s.label, url: s.url })),
   { title: "Bureau of Local Government Finance", label: "Annual regular income, 2009–2025", url: income.sourceUrl },
   { title: "Philippine Statistics Authority", label: "City and municipal poverty estimates, 2018–2023", url: poverty.sourceUrl },
@@ -83,6 +84,16 @@ const sections = [
 export default function About() {
   const t = useT();
   const T = (id, values) => fill(t(id), values);
+
+  // Every source on the page: the history ones, then the data ones.
+  const sourceList = [
+    ...history.sources.map((s) => ({
+      title: t(`history.sources.${s.id}.title`),
+      label: t(`history.sources.${s.id}.note`),
+      url: s.url,
+    })),
+    ...dataSources,
+  ];
 
   const checkedDates = [
     ["about.sources.checked.town", lastChecked.town],
@@ -203,7 +214,7 @@ export default function About() {
               </div>
             </div>
             {HISTORY_PAGE_READY && (
-              <Link className="button button--outline" to="/history">
+              <Link className="button button--outline" to="/about-gloria/history">
                 {t("about.history.link")}
                 <Icon name="arrow-right" size={18} />
               </Link>
