@@ -616,6 +616,23 @@
     "source": "DILG municipal officials export · DILG barangay officials · Gloria official website. Last checked Dec 8, 2026.",
     "sourceUrl": "https://elopd.dilg.gov.ph/elopds/default/export-officials?psgc=17&type="
   },
+  "summary": {
+    "barangaysBelow40m": 24,
+    "hazards": {
+      "groundShakingProne": 27,
+      "groundShakingIntensity": "Intensity VIII",
+      "ashfallProne": 27,
+      "liquefactionHigh": 11,
+      "landslideHigh": [
+        "Buong Lupa"
+      ],
+      "floodModerate": [
+        "Guimbonan"
+      ],
+      "floodNotReported": 26,
+      "checked": "2026-12-08"
+    }
+  },
   "sources": [
     {
       "label": "Population, 2024 census",

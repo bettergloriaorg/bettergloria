@@ -3,10 +3,10 @@
   "home.description": "Find services, hotlines, offices and public records for Gloria, Oriental Mindoro, in one place. A volunteer-run site, not the official municipal website.",
   "home.ogTitle": "BetterGloria.org: Services, Hotlines and Records for Gloria, Oriental Mindoro",
   "home.ogDescription": "Services, hotlines and public records for Gloria, Oriental Mindoro, in one place.",
-  "about.title": "About BetterGloria | BetterGloria",
-  "about.description": "What BetterGloria is: a free, volunteer-built site that collects Gloria's public information in one place. Not an official municipal website.",
-  "about.ogTitle": "About BetterGloria.org",
-  "about.ogDescription": "A free, volunteer-built site that collects Gloria's public information in one place.",
+  "aboutGloria.title": "About Gloria, Oriental Mindoro | BetterGloria.org",
+  "aboutGloria.description": "Gloria, Oriental Mindoro at a glance: history, population, poverty estimates, land and environment, and town finances, each with its source.",
+  "aboutGloria.ogTitle": "About Gloria, Oriental Mindoro",
+  "aboutGloria.ogDescription": "History, population, land and finances of Gloria, Oriental Mindoro, with sources.",
   "hotlines.title": "Emergency Hotlines in Gloria | BetterGloria.org",
   "hotlines.description": "Emergency numbers for Gloria, Oriental Mindoro: police, fire and disaster rescue, each with its source and the date we last checked it.",
   "hotlines.ogTitle": "Emergency hotlines in Gloria",
@@ -14,5 +14,9 @@
   "notFound.title": "Page not found — BetterGloria.org",
   "notFound.description": "We could not find that page. Go to the home page or see the emergency hotlines for Gloria, Oriental Mindoro.",
   "notFound.ogTitle": "Page not found — BetterGloria.org",
-  "notFound.ogDescription": "We could not find that page."
+  "notFound.ogDescription": "We could not find that page.",
+  "aboutBetterGloria.title": "About BetterGloria | BetterGloria",
+  "aboutBetterGloria.description": "What BetterGloria is: a free, volunteer-built site that collects Gloria's public information in one place. Not an official municipal website.",
+  "aboutBetterGloria.ogTitle": "About BetterGloria.org",
+  "aboutBetterGloria.ogDescription": "A free, volunteer-built site that collects Gloria's public information in one place."
 }

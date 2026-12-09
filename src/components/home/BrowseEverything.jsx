@@ -12,7 +12,7 @@ const cards = [
   { key: "hotlines", to: "/hotlines", bar: "#6fcea4", ready: true },
   { key: "barangays", to: "/barangays", bar: "#b4873a", ready: false },
   { key: "transparency", to: "/transparency", bar: "#6fcea4", ready: false },
-  { key: "about", to: "/about-gloria", bar: "#36b383", ready: false },
+  { key: "about", to: "/about-gloria", bar: "#36b383", ready: true },
 ];
 
 function Card({ card }) {

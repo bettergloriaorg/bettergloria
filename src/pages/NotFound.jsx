@@ -24,7 +24,7 @@ const shortcuts = [
   { id: "home.browse.services.label", to: "/services", ready: false },
   { id: "home.browse.hotlines.label", to: "/hotlines", ready: true },
   { id: "home.browse.barangays.label", to: "/barangays", ready: false },
-  { id: "home.browse.about.label", to: "/about-gloria", ready: false },
+  { id: "home.browse.about.label", to: "/about-gloria", ready: true },
 ].filter((s) => s.ready);
 
 export default function NotFound() {

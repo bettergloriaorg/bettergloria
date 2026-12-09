@@ -233,3 +233,19 @@
   --deep-muted: #a6e2c5;
   --deep-strong: #ffffff;
 }
+
+/* Chart marks. The design draws light bars and ranges with a dark outline, so
+   the mark is told apart by its outline, not its fill: --chart-outline is
+   10:1 on white (light) and 11:1 on the dark card (dark), above the 3:1 needed
+   for graphics (WCAG 1.4.11). Axis lines use --border-strong (3.5:1 light,
+   3.8:1 dark) and the tree loss bars use --secondary (3.2:1 light, 9.7:1 dark). */
+:root {
+  --chart-fill: #a6e2c5;
+  --chart-outline: #0a4c36;
+  --chart-dot: #0a4c36;
+}
+[data-theme="dark"] {
+  --chart-fill: #1f7a58;
+  --chart-outline: #a6e2c5;
+  --chart-dot: #a6e2c5;
+}

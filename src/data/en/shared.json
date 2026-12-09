@@ -35,5 +35,6 @@
   "footer.link.allLgu": "All BetterLGU sites",
   "status.comingSoon": "Coming soon",
   "language.label": "Language",
-  "language.switchTo": "Switch language to {language}"
+  "language.switchTo": "Switch language to {language}",
+  "breadcrumb.label": "Breadcrumb"
 }

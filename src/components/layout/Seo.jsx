@@ -3,7 +3,7 @@
 // holds the English defaults for the moment before this runs.
 //
 //   <Seo page="home" />                     translated page: lists both languages
-//   <Seo page="about" translated={false} /> English-only page: the Tagalog URL
+//   <Seo page="aboutGloria" translated={false} /> English-only page: the Tagalog URL
 //                                           points to the English one as canonical
 //   <Seo page="notFound" noindex />         error page: title and description only,
 //                                           no canonical or alternates, and a

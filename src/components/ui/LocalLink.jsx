@@ -1,6 +1,6 @@
 // Links that stay in the current language. English pages live at "/" and
-// Tagalog pages at "/tl/", so on a Tagalog page a link to "/about" has to
-// point at "/tl/about". Use these in place of react-router's Link and NavLink
+// Tagalog pages at "/tl/", so on a Tagalog page a link to "/hotlines" has to
+// point at "/tl/hotlines". Use these in place of react-router's Link and NavLink
 // for every link to a page on this site.
 
 import { Link, NavLink } from "react-router-dom";
@@ -11,7 +11,7 @@ export function localizePath(to, lang) {
   return to === "/" ? "/tl" : "/tl" + to;
 }
 
-// The same page in another language: "/tl/about" -> "/about" and back.
+// The same page in another language: "/tl/hotlines" -> "/hotlines" and back.
 export function switchLangPath(pathname, targetLang) {
   const base = pathname.replace(/^\/tl(?=\/|$)/, "") || "/";
   return targetLang === "tl" ? localizePath(base, "tl") : base;

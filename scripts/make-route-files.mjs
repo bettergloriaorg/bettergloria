@@ -4,8 +4,8 @@
 // A single-page app normally answers every address with index.html and status
 // 200, so a mistyped address looks like a working page ("soft 404") and search
 // engines keep it. Instead this script:
-//   1. writes a real file for every page: dist/about/index.html and
-//      dist/tl/about/index.html (the same app shell as index.html), and
+//   1. writes a real file for every page: dist/hotlines/index.html and
+//      dist/tl/hotlines/index.html (the same app shell as index.html), and
 //   2. writes dist/404.html, also the app shell. React then shows the Not Found
 //      page for the address.
 // Cloudflare Pages answers any address that has no file with 404.html AND a 404

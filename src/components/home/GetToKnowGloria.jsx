@@ -9,7 +9,7 @@ import Icon from "../ui/Icon.jsx";
 import Dot from "../ui/Dot.jsx";
 
 // These links appear once their pages exist.
-const EXPLORE_PAGE_READY = false;
+const EXPLORE_PAGE_READY = true;
 const CONTRIBUTE_PAGE_READY = false;
 
 const shown = photos.photos.filter((p) => p.permission === true).slice(0, 3);

@@ -1,0 +1,386 @@
+{
+  "heading": {
+    "text": "Tungkol sa Gloria",
+    "source": "d19fb586"
+  },
+  "lede": {
+    "text": "Ang Gloria ay isang munisipalidad sa probinsya ng Oriental Mindoro na may {barangays} na mga barangay at {population} na mga tao noong taong 2024. Nagsimula ito bilang Tambong, isang pamayanan sa tabing dagat sa timog ng Pinamalayan, at opisyal na naging hiwalay na bayan noong 1966.",
+    "source": "58babd30"
+  },
+  "onthispage.label": {
+    "text": "Sa pahinang ito",
+    "source": "01e78f47"
+  },
+  "facts.label": {
+    "text": "Isang sulyap sa Gloria",
+    "source": "4ec22457"
+  },
+  "fact.founding.label": {
+    "text": "Araw ng pagkatatag",
+    "source": "5a65cae7"
+  },
+  "fact.founding.value": {
+    "text": "Okt. 1, 1964",
+    "source": "f931be96"
+  },
+  "fact.founding.note": {
+    "text": "Munisipalidad sa RA 4651 noong 1966",
+    "source": "aa6e7abe"
+  },
+  "fact.population.label": {
+    "text": "Populasyon, 2024",
+    "source": "04707d6a"
+  },
+  "fact.population.note": {
+    "text": "Senso noong 2024",
+    "source": "ab5b370c"
+  },
+  "fact.households.label": {
+    "text": "Sambahayan, 2024",
+    "source": "d71727b3"
+  },
+  "fact.households.note": {
+    "text": "{size} mga tao bawat sambahayan",
+    "source": "aab92c1b"
+  },
+  "fact.barangays.label": {
+    "text": "Mga barangay",
+    "source": "e2af38cd"
+  },
+  "fact.barangays.note": {
+    "text": "{count} ang may bagong pangalan",
+    "source": "80ceed8a"
+  },
+  "fact.land.label": {
+    "text": "Sukat ng lupa",
+    "source": "4560c645"
+  },
+  "fact.land.value": {
+    "text": "{area} km²",
+    "source": ""
+  },
+  "fact.land.note": {
+    "text": "{coast}",
+    "source": ""
+  },
+  "history.heading": {
+    "text": "Kasaysayan",
+    "source": "7d96597f"
+  },
+  "history.timeline.label": {
+    "text": "Pagkakasunod-sunod ng kasaysayan ng Gloria",
+    "source": "73adc4b5"
+  },
+  "history.name.title": {
+    "text": "Saan nanggaling ang pangalan",
+    "source": "e2f5909d"
+  },
+  "history.name.body": {
+    "text": "Ang bayan ay ipinangalan bilang pasasalamat kay Presidente Macapagal sa kanyang anak na babaeng si Gloria, na kalauna'y naging Pangulo ng Pilipinas simula 2001 hanggang 2010. Naglagay ng pangalawang ibig sabihin ang opisyal na kasaysayan ng munisipyo: “kaluwalhatian,” para sa magandang kapalaran ng mga naninirahan sa Maligaya.",
+    "source": "92b1d7a4"
+  },
+  "history.renamed.title": {
+    "text": "Mga barriong may bagong pangalan",
+    "source": "ea7c5191"
+  },
+  "history.renamed.former": {
+    "text": "Dating pangalan",
+    "source": "0dbb880f"
+  },
+  "history.renamed.present": {
+    "text": "Kasalukuyang pangalan",
+    "source": "c9f1c4ff"
+  },
+  "history.link": {
+    "text": "Basahin ang buong kasaysayan ng Gloria",
+    "source": "dd60e848"
+  },
+  "people.heading": {
+    "text": "Populasyon at sambahayan",
+    "source": "412d39c3"
+  },
+  "people.body": {
+    "text": "Ang populasyon ng Gloria ay lumago mula {first} noong {firstYear} hanggang {last} noong {lastYear}. Mula 1990, mas mabilis na lumago ang mga sambahayan, mula {hhFirst} noong 1990 hanggang {hhLast} noong {lastYear}, na may mas kaunting tao sa bawat isa.",
+    "source": "49bea46e"
+  },
+  "people.chart.title": {
+    "text": "Populasyon sa senso, 1970 hanggang 2024",
+    "source": "1ccb4d10"
+  },
+  "people.chart.summary": {
+    "text": "Tsart ng populasyon ng Gloria sa bawat senso mula 1970 hanggang 2024. Lumago ito mula  {first} noong {firstYear} hanggang {last} noong {lastYear}. Ang kaparehong impormasyon ay nasa talaan.",
+    "source": "98df92f7"
+  },
+  "people.chart.source": {
+    "text": "Pinagkunan: mga senso ng PSA sa PhilAtlas (1970–2020) at PSA OpenStat (2024). Ang mga bilang bago ang 1970 ay hindi available para sa Gloria.",
+    "source": "707ed2d2"
+  },
+  "people.table.year": {
+    "text": "Taon",
+    "source": "155ee43c"
+  },
+  "people.table.population": {
+    "text": "Populasyon",
+    "source": "e71ce5d2"
+  },
+  "people.households.title": {
+    "text": "Mga sambahayan",
+    "source": "079317ab"
+  },
+  "people.households.year": {
+    "text": "Taon",
+    "source": "155ee43c"
+  },
+  "people.households.count": {
+    "text": "Mga sambahayan",
+    "source": "079317ab"
+  },
+  "people.households.size": {
+    "text": "Katao sa bawat bahay",
+    "source": "e5c60318"
+  },
+  "people.households.chart.summary": {
+    "text": "Tsart ng mga sambahayan sa Gloria sa bawat senso simula 1990. Umangat ito mula {first} noong {firstYear} hanggang {last} noong {lastYear}. Ang kaparehas na impormasyon, kasama ang mga tao sa bawat sambahayan, ay nasa talaan.",
+    "source": "b7855fbf"
+  },
+  "people.households.unit": {
+    "text": "Sa libo-libong sambahayan",
+    "source": "2c7bbdf4"
+  },
+  "people.households.note": {
+    "text": "Ang tao sa bawat sambahayan ay ang populasyon na hinati sa bilang ng sambahayan. ang datos ng 1990–2015 ay galing sa PhilAtlas; ang 2020 at 2024 ay galing sa PSA.",
+    "source": "f4d62a5c"
+  },
+  "people.growth.label": {
+    "text": "Paglago sa bawat taon, {from}–{to}",
+    "source": "27c62ac1"
+  },
+  "people.growth.note": {
+    "text": "Bumaba mula sa {previous} noong {previousFrom}–{from}",
+    "source": "bc6593a5"
+  },
+  "poverty.heading": {
+    "text": "Kahirapan",
+    "source": "96258fbe"
+  },
+  "poverty.body": {
+    "text": "Tantiya ng PSA na {latest} ng populasyon ng Gloria ang nabuhay sa ibaba ng linya ng kahirapan noong {latestYear}, mula sa {first} noong {firstYear}. Ang 2021 at 2023 na mga tantya ay nag-o-overlap, kaya ang pagkakaiba sa pagitan nila ay hindi makabuluhan.",
+    "source": "2068e45a"
+  },
+  "poverty.chart.title": {
+    "text": "Parte ng mga tao sa ibaba ng linya ng kahirapan, gamit ang 90% na hanay ng kumpiyansa ng PSA",
+    "source": "4c9146a4"
+  },
+  "poverty.chart.summary": {
+    "text": "Tsart ng parte ng mga taong nasa ilalim ng linya ng kahirapan, na may 90% na hanay ng kumpiyansa ng PSA sa bawat taon. {rows}. Ang kaparehas na impormasyon ay nasa talaan.",
+    "source": "f3eb8de1"
+  },
+  "poverty.chart.row": {
+    "text": "{year}: {estimate}, mula {low} hanggang {high}",
+    "source": "714dc6c0"
+  },
+  "poverty.chart.value": {
+    "text": "{estimate}  ({low}–{high})",
+    "source": ""
+  },
+  "poverty.chart.source": {
+    "text": "Pinagkunan: tantiya ng PSA sa antas ng kahirapan sa mga siyudad at munisipalidad, 2018, 2021 and 2023.",
+    "source": "b7545d0e"
+  },
+  "poverty.table.year": {
+    "text": "Taon",
+    "source": "155ee43c"
+  },
+  "poverty.table.estimate": {
+    "text": "Tantiya",
+    "source": "2649bd57"
+  },
+  "poverty.table.low": {
+    "text": "Saklaw, mababa",
+    "source": "16b84354"
+  },
+  "poverty.table.high": {
+    "text": "Saklaw, mataas",
+    "source": "e4c855ce"
+  },
+  "land.heading": {
+    "text": "Lupa at kapaligiran",
+    "source": "f1b67778"
+  },
+  "land.body": {
+    "text": "{below} sa {total} na mga sentro ng barangay sa Gloria ay nasa mas mababa sa 40 metro sa taas ng lebel ng dagat. Ang kalupaan ay umaangat patungo sa hilaga, kung saan ang Mirayan at Buong Lupa ay katabi ng Sablayan, Occidental Mindoro.",
+    "source": "50211012"
+  },
+  "land.tree.title": {
+    "text": "Nawalang saklaw ng mga puno, 2001–2025",
+    "source": "1ae78dd5"
+  },
+  "land.tree.unit": {
+    "text": "ektarya",
+    "source": "f3c3a0ee"
+  },
+  "land.tree.body": {
+    "text": "Ito ay {share} ng {base} na ektarya ng saklaw ng puno noong taong 2000. Karamihan dito ay pinutol para sa agrikultura at pagpapalit ng pananim. Ang pinakamalaking kawalan sa loob ng isang taon ay {peak} ektarya noong {peakYear}.",
+    "source": "2cf0222d"
+  },
+  "land.tree.source": {
+    "text": "Global Nature Watch. Kasama sa saklaw ng puno ang mga plantasyon at mga punong pananim, at ito ay sinusukat sa hangganang mas malaki kaysa sa bayan.",
+    "source": "c5144f2e"
+  },
+  "land.tree.chart.title": {
+    "text": "Nawalang saklaw ng puno sa bawat taon",
+    "source": "a0ff564e"
+  },
+  "land.tree.chart.summary": {
+    "text": "Bar chart of hectares of tree cover lost each year from 2001 to 2025. The largest loss was {peak} hectares, in {peakYear}. The same numbers are in the table view.",
+    "source": ""
+  },
+  "land.tree.peak": {
+    "text": "{peakYear}: {peak} ektarya",
+    "source": "9a323c17"
+  },
+  "land.tree.table.year": {
+    "text": "Taon",
+    "source": "155ee43c"
+  },
+  "land.tree.table.lost": {
+    "text": "Ektaryang nawala",
+    "source": "e53ae3d8"
+  },
+  "land.sky.title": {
+    "text": "Estado ng panggabing kalangitan sa kabayanan",
+    "source": "0d01115f"
+  },
+  "land.sky.unit": {
+    "text": "Bortle scale",
+    "source": ""
+  },
+  "land.sky.body": {
+    "text": "Minamarkahan ito ng Light Pollution Map bilang {label} na polusyon ng liwanag. Ang kaliwanagan ng kalangitan ay {sqm} mag/arcsec².",
+    "source": "9b79bcdc"
+  },
+  "land.sky.why": {
+    "text": "Ang Bortle scale ay sumusukat sa liwanag ng kalangitan sa gabi, polusyon ng liwanag, at kung gaano kalinaw makita ang mga bagay sa kalangitan. Ito ay may antas mula 1 (pinakamadilim) hanggang 9 (pinakamaliwanag). Pinapakita nito kung gaano karaming artipisyal na liwanag ang umaabot sa lugar, at tumutulong ito sa mga taong nanonood ng bituin at kumukuha ng larawan ng kalangitan na matantiya kung ilang bituin ang kanilang makikita. Ang Milky Way ay minarkahang {milkyWay}.",
+    "source": "3c40cf35"
+  },
+  "land.sky.source": {
+    "text": "Mapa ng polusyon ng liwanag, tantiya noong {estimated}",
+    "source": "63b623ed"
+  },
+  "land.carbon.title": {
+    "text": "Karbon na kinuha ng mga puno, taunang average",
+    "source": "6368b853"
+  },
+  "land.carbon.unit": {
+    "text": "toneladang CO₂e, neto",
+    "source": "1daf51f2"
+  },
+  "land.carbon.body": {
+    "text": "Ang mga puno sa Gloria ay kumuha ng nasa {removed} tonelada ng CO₂e sa bawat taon at nagbuga ng nasa {emitted} dahil sa pagkawala ng puno 2001–2025.",
+    "source": "82bb1eda"
+  },
+  "land.carbon.sink": {
+    "text": "Mas marami ang inaalis na karbon nito kaysa sa binubuga.",
+    "source": "4d78dd5b"
+  },
+  "land.carbon.why": {
+    "text": "Kinukuha ng mga puno ang carbon dioxide sa hangin habang sila ay lumalaki, na nakakatulong sa pagbagal ng pagbabago ng klima. Kapag pinutol o sinunog ang mga puno, ang karbon na iyon ay bumabalik sa hangin. Binibilang ng CO₂e ang lahat ng mga greenhouse gas sa isang unit.",
+    "source": "6cecd355"
+  },
+  "land.carbon.source": {
+    "text": "Global Nature Watch. Kasama lang ang sakop ng puno, hindi ang ibang emisyon ng bayan.",
+    "source": "e94bdd0b"
+  },
+  "land.hazards.title": {
+    "text": "Mga panganib",
+    "source": "dc1985da"
+  },
+  "land.hazards.body": {
+    "text": "Lahat ng {total} na mga barangay ay delikado sa pagyanig ng lupa na aabot sa {intensity} at sa pag-ulan ng abo. {liquefaction} na mga barangay ay delikado sa liquefaction o paglambot ng lupa. Ang {landslide} ay delikado sa pagguho ng lupa, at ang {flood} ay may katamtamang panganib sa baha.",
+    "source": "1493027a"
+  },
+  "land.hazards.caveat": {
+    "text": "Ang mga resulta dito ay para lamang sa isang lugar sa barangay, hindi sa pangkalahatan. Ang “walang ulat” ay hindi nangangahulugan na walang panganib: halimbawa, ang pagbaha ay naiulat lamang sa {flood}. Huling sinuri noong {date}. Tingnan ang bawat barangay para sa mas detalyadong impormasyon.",
+    "source": "8534707f"
+  },
+  "land.hazards.button": {
+    "text": "Mga panganib sa bawat barangay",
+    "source": "4d8d38ac"
+  },
+  "barangays.heading": {
+    "text": "Mga barangay",
+    "source": "e2af38cd"
+  },
+  "barangays.body": {
+    "text": "Ang Gloria ay may {count} na mga barangay: {urban} urban at {rural} rural. Ang bilang ng populasyon ay batay sa senso noong 2024.",
+    "source": "f246015f"
+  },
+  "barangays.bodyPages": {
+    "text": "Ang bawat barangay ay may sariling pahina kung saan nakalista ang mga opisyal, serbisyo, panganib, populasyon, at mga karatig-barangay.",
+    "source": "a4c21730"
+  },
+  "barangays.list": {
+    "text": "Mga barangay sa Gloria",
+    "source": "fb8cc289"
+  },
+  "barangays.button": {
+    "text": "Ihambing ang mga barangay",
+    "source": "1d2571ad"
+  },
+  "finance.heading": {
+    "text": "Pera ng bayan",
+    "source": "00f65190"
+  },
+  "finance.label": {
+    "text": "Regular na kita sa bawat taon, {year}",
+    "source": "eee8b30a"
+  },
+  "finance.amount.spoken": {
+    "text": "{amount} milyong piso",
+    "source": "6c8c061f"
+  },
+  "finance.body": {
+    "text": "Nasa {nta} ng total ng taong {year} ang nanggaling sa parte ng Gloria sa pambansang buwis, ang National Tax Allotment. Nasa {local} ang nanggaling sa lokal na buwis at bayarin.",
+    "source": "7bd48869"
+  },
+  "finance.button": {
+    "text": "Tingnan ang kinita simula 2009",
+    "source": "7b2e101e"
+  },
+  "sources.heading": {
+    "text": "Mga pinagkunan ng impormasyon",
+    "source": "a2c773d1"
+  },
+  "sources.checked": {
+    "text": "Huling sinuri:",
+    "source": "bc87d0ca"
+  },
+  "sources.checked.town": {
+    "text": "Impormasyon sa bayan",
+    "source": "3854f8d0"
+  },
+  "sources.checked.hazards": {
+    "text": "Mga panganib",
+    "source": "dc1985da"
+  },
+  "sources.noDate": {
+    "text": "Ang petsa ng pagsuri sa senso, kita, kahirapan, at saklaw ng puno ay hindi pa nakatala.",
+    "source": "9e64f057"
+  },
+  "chart.view": {
+    "text": "View",
+    "source": ""
+  },
+  "chart.chart": {
+    "text": "Tsart",
+    "source": "00df38eb"
+  },
+  "chart.table": {
+    "text": "Talaan",
+    "source": "d70ceb7f"
+  },
+  "chart.tableLabel": {
+    "text": "{title}, talaan",
+    "source": "533689d9"
+  }
+}

@@ -146,5 +146,9 @@
   "language.switchTo": {
     "text": "Palitan ang wika sa {language}",
     "source": "e47c8bb4"
+  },
+  "breadcrumb.label": {
+    "text": "Breadcrumb",
+    "source": ""
   }
 }

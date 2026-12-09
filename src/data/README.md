@@ -59,7 +59,7 @@ hosted build needs nothing but the repo.
 
 | File | What it is |
 |---|---|
-| `gloria.json` | Town facts (coordinates, elevation, land area), census and household table 1970 to 2024, BLGF annual regular income 2009 to 2025, poverty 2018, 2021 and 2023 with confidence ranges, environment (tree cover loss by year, carbon, night sky), town-level BIR zonal values, municipal officials, source links and last-checked dates. |
+| `gloria.json` | Town facts (coordinates, elevation, land area), census and household table 1970 to 2024, BLGF annual regular income 2009 to 2025, poverty 2018, 2021 and 2023 with confidence ranges, environment (tree cover loss by year, carbon, night sky), town-level BIR zonal values, municipal officials, a `summary` of counts worked out from the 27 barangay files (barangays under 40 m, hazard counts and names), source links and last-checked dates. |
 | `barangays/<slug>.json` | One file per barangay (27), for example `lucio-laurel.json`. Name, slug, short name ("commonly called"), former name, urban or rural, population 1990 to 2024, coordinates, elevation, "bordered by", hazards (each level in words), nearest school and health facility with distances, officials, sitios and puroks, zonal values, reference links and a `lastChecked` date per section. |
 | `barangays/index.json` | The list for the barangays index page: name, slug, 2024 population, former name, urban or rural, PSGC code, plus the sitio and purok names so the "Find my barangay" search can match them. |
 | `geo/gloria-barangays.json` | One SVG path per barangay in a 480 by 300 viewBox, keyed by PSGC code. Also stores the projection numbers, the license and the source. |

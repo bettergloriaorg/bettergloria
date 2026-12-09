@@ -25,8 +25,9 @@ const groups = [
   {
     id: "about",
     links: [
-      { key: "about", to: "/about", ready: true },
-      { key: "neutral", to: "/about#neutral", ready: false },
+      // About BetterGloria.org (the site itself) has no page yet.
+      { key: "about", to: "/about-bettergloria", ready: false },
+      { key: "neutral", to: "/about-bettergloria#neutral", ready: false },
       { key: "contribute", to: "/contribute", ready: false },
       { key: "contact", to: "/contact", ready: false },
     ],

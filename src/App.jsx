@@ -25,7 +25,7 @@ function Pages({ lang }) {
             Inside the "/tl/*" route below, these paths are relative to /tl. */}
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
+          <Route path="/about-gloria" element={<About />} />
           <Route path="/hotlines" element={<HotlinesPage />} />
           {/* Anything else is a missing page. Keep the real list of pages in
               src/routes.js in step with the routes above. */}

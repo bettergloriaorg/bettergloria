@@ -15,21 +15,21 @@
     "text": "Serbisyo, hotline at pampublikong datos ng Gloria, Oriental Mindoro, sa isang lugar.",
     "source": "6de49796"
   },
-  "about.title": {
-    "text": "Tungkol sa BetterGloria.org",
-    "source": "70f1a326"
+  "aboutGloria.title": {
+    "text": "About Gloria, Oriental Mindoro | BetterGloria.org",
+    "source": ""
   },
-  "about.description": {
-    "text": "Ano ang BetterGloria.org: libreng website na gawa ng mga volunteer na nagtitipon ng pampublikong impormasyon ng Gloria sa isang lugar. Hindi opisyal na website ng munisipyo.",
-    "source": "2be628a1"
+  "aboutGloria.description": {
+    "text": "Gloria, Oriental Mindoro sa isang sulyap: kasaysayan, populasyon, tala ng kahirapan, lupa at kapaligiran, at ang pera ng bayan, lahat ay may pinagkunan ng impormasyon.",
+    "source": "a2f2f21b"
   },
-  "about.ogTitle": {
-    "text": "Tungkol sa BetterGloria.org",
-    "source": "223af964"
+  "aboutGloria.ogTitle": {
+    "text": "Tungkol sa Gloria, Oriental Mindoro",
+    "source": "5ce661b8"
   },
-  "about.ogDescription": {
-    "text": "Libreng website na gawa ng mga volunteer na nagtitipon ng pampublikong impormasyon ng Gloria sa isang lugar.",
-    "source": "342c945b"
+  "aboutGloria.ogDescription": {
+    "text": "Kasaysayan, populasyon, lupa at pera ng Gloria, Oriental Mindoro, may mga pinagmulan ng impormasyon.",
+    "source": "ef99637e"
   },
   "hotlines.title": {
     "text": "Mga Emergency Hotline sa Gloria | BetterGloria.org",
@@ -62,5 +62,21 @@
   "notFound.ogDescription": {
     "text": "Hindi namin mahanap ang pahinang iyon.",
     "source": "561abb0a"
+  },
+  "aboutBetterGloria.title": {
+    "text": "Tungkol sa BetterGloria.org",
+    "source": "70f1a326"
+  },
+  "aboutBetterGloria.description": {
+    "text": "Ano ang BetterGloria.org: libreng website na gawa ng mga volunteer na nagtitipon ng pampublikong impormasyon ng Gloria sa isang lugar. Hindi opisyal na website ng munisipyo.",
+    "source": "2be628a1"
+  },
+  "aboutBetterGloria.ogTitle": {
+    "text": "Tungkol sa BetterGloria.org",
+    "source": "223af964"
+  },
+  "aboutBetterGloria.ogDescription": {
+    "text": "Libreng website na gawa ng mga volunteer na nagtitipon ng pampublikong impormasyon ng Gloria sa isang lugar.",
+    "source": "342c945b"
   }
 }

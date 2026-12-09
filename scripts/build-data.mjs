@@ -962,6 +962,26 @@ const indexFile = {
     .sort((a, b) => a.name.localeCompare(b.name)),
 };
 
+// Town-wide counts taken from the 27 barangay records, so a page that needs a
+// sentence like "11 are highly susceptible to liquefaction" does not have to
+// load every barangay file. Each hazard level is from ONE point per barangay
+// (see the barangay hazards note), and "Not reported" is never counted as safe.
+const hazardItem = (b, key) => b.hazards.items.find((i) => i.key === key);
+const namesWhere = (key, level) => barangays.filter((b) => hazardItem(b, key)?.level === level).map((b) => b.name);
+const townSummary = {
+  barangaysBelow40m: barangays.filter((b) => b.location.elevationM < 40).length,
+  hazards: {
+    groundShakingProne: namesWhere("groundShaking", "Prone").length,
+    groundShakingIntensity: hazardItem(barangays[0], "groundShaking")?.detail ?? null,
+    ashfallProne: namesWhere("ashfall", "Prone").length,
+    liquefactionHigh: namesWhere("liquefaction", "Highly Susceptible").length,
+    landslideHigh: namesWhere("rainInducedLandslide", "High Susceptibility"),
+    floodModerate: namesWhere("flood", "Moderate Susceptibility"),
+    floodNotReported: namesWhere("flood", "Not reported").length,
+    checked: barangays[0].lastChecked.hazards,
+  },
+};
+
 const gloria = {
   town: {
     name: "Gloria",
@@ -1037,6 +1057,7 @@ const gloria = {
     source: offSource?.text ?? null,
     sourceUrl: offSource?.url ?? null,
   },
+  summary: townSummary,
   sources: townSources,
   lastChecked: {
     town: locationChecked, // coordinates, elevation, land area: the Geography tab's fetch date

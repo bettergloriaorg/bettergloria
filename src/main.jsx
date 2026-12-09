@@ -1,6 +1,6 @@
 // This is the entry point. It does three things, once:
 //  1. pulls in the design tokens and the base styles (order matters: tokens first),
-//  2. wraps the app in the router so URLs like /about work,
+//  2. wraps the app in the router so URLs like /about-gloria work,
 //  3. mounts <App /> into the <div id="root"> from index.html.
 
 import React from "react";
