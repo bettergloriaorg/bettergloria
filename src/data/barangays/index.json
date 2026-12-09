@@ -1,0 +1,288 @@
+{
+  "count": 27,
+  "populationYear": 2024,
+  "totalPopulation": 52296,
+  "urbanCount": 1,
+  "ruralCount": 26,
+  "barangays": [
+    {
+      "name": "Agos",
+      "slug": "agos",
+      "psgc": "1705206002",
+      "population2024": 1164,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Agsalin",
+      "slug": "agsalin",
+      "psgc": "1705206001",
+      "population2024": 764,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Alma Villa",
+      "slug": "alma-villa",
+      "psgc": "1705206029",
+      "population2024": 1578,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Andres Bonifacio",
+      "slug": "andres-bonifacio",
+      "psgc": "1705206003",
+      "population2024": 1744,
+      "formerName": "Batingan",
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Balete",
+      "slug": "balete",
+      "psgc": "1705206004",
+      "population2024": 2787,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Banus",
+      "slug": "banus",
+      "psgc": "1705206005",
+      "population2024": 2636,
+      "formerName": null,
+      "urbanRural": "urban",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Banutan",
+      "slug": "banutan",
+      "psgc": "1705206006",
+      "population2024": 1145,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Bulaklakan",
+      "slug": "bulaklakan",
+      "psgc": "1705206008",
+      "population2024": 1273,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Buong Lupa",
+      "slug": "buong-lupa",
+      "psgc": "1705206007",
+      "population2024": 1414,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Gaudencio Antonino",
+      "slug": "gaudencio-antonino",
+      "psgc": "1705206009",
+      "population2024": 1876,
+      "formerName": "Tinalunan",
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Guimbonan",
+      "slug": "guimbonan",
+      "psgc": "1705206010",
+      "population2024": 1273,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Kawit",
+      "slug": "kawit",
+      "psgc": "1705206012",
+      "population2024": 2438,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Lucio Laurel",
+      "slug": "lucio-laurel",
+      "psgc": "1705206013",
+      "population2024": 2589,
+      "formerName": "Calamundingan",
+      "urbanRural": "rural",
+      "sitiosPuroks": [
+        {
+          "type": "purok",
+          "name": "Palayan",
+          "otherSpellings": []
+        },
+        {
+          "type": "purok",
+          "name": "Bayanihan",
+          "otherSpellings": []
+        },
+        {
+          "type": "purok",
+          "name": "Pulong Sagingan",
+          "otherSpellings": []
+        },
+        {
+          "type": "purok",
+          "name": "Kambal na Bukal",
+          "otherSpellings": []
+        },
+        {
+          "type": "purok",
+          "name": "Pagkakaisa",
+          "otherSpellings": []
+        },
+        {
+          "type": "purok",
+          "name": "Riverside",
+          "otherSpellings": []
+        },
+        {
+          "type": "purok",
+          "name": "Lupang Pangarap",
+          "otherSpellings": []
+        }
+      ]
+    },
+    {
+      "name": "Macario Adriatico",
+      "slug": "macario-adriatico",
+      "psgc": "1705206014",
+      "population2024": 1144,
+      "formerName": "Tubag",
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Malamig",
+      "slug": "malamig",
+      "psgc": "1705206015",
+      "population2024": 3286,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Malayong",
+      "slug": "malayong",
+      "psgc": "1705206016",
+      "population2024": 1237,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Maligaya",
+      "slug": "maligaya",
+      "psgc": "1705206017",
+      "population2024": 3282,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Malubay",
+      "slug": "malubay",
+      "psgc": "1705206018",
+      "population2024": 1265,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Manguyang",
+      "slug": "manguyang",
+      "psgc": "1705206020",
+      "population2024": 1942,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Maragooc",
+      "slug": "maragooc",
+      "psgc": "1705206021",
+      "population2024": 1877,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Mirayan",
+      "slug": "mirayan",
+      "psgc": "1705206022",
+      "population2024": 1552,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Narra",
+      "slug": "narra",
+      "psgc": "1705206023",
+      "population2024": 3298,
+      "formerName": "Malusak",
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Papandungin",
+      "slug": "papandungin",
+      "psgc": "1705206024",
+      "population2024": 1090,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "San Antonio",
+      "slug": "san-antonio",
+      "psgc": "1705206025",
+      "population2024": 1405,
+      "formerName": "Dalagan",
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Santa Maria",
+      "slug": "santa-maria",
+      "psgc": "1705206026",
+      "population2024": 2300,
+      "formerName": "Bulbugan",
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Santa Theresa",
+      "slug": "santa-theresa",
+      "psgc": "1705206027",
+      "population2024": 2417,
+      "formerName": "Langang",
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    },
+    {
+      "name": "Tambong",
+      "slug": "tambong",
+      "psgc": "1705206028",
+      "population2024": 3520,
+      "formerName": null,
+      "urbanRural": "rural",
+      "sitiosPuroks": null
+    }
+  ]
+}

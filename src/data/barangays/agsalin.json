@@ -1,0 +1,266 @@
+{
+  "name": "Agsalin",
+  "slug": "agsalin",
+  "shortName": null,
+  "formerName": null,
+  "psgc": "1705206001",
+  "urbanRural": "rural",
+  "setting": null,
+  "population": {
+    "year": 2024,
+    "count": 764,
+    "shareOfTown": 0.014609147927183723,
+    "yearlyGrowth2020to2024": -0.00496152418884277,
+    "history": [
+      {
+        "year": 1990,
+        "count": 629
+      },
+      {
+        "year": 1995,
+        "count": 742
+      },
+      {
+        "year": 2000,
+        "count": 731
+      },
+      {
+        "year": 2007,
+        "count": 721
+      },
+      {
+        "year": 2010,
+        "count": 694
+      },
+      {
+        "year": 2015,
+        "count": 678
+      },
+      {
+        "year": 2020,
+        "count": 780
+      },
+      {
+        "year": 2024,
+        "count": 764
+      }
+    ],
+    "source": "1990 to 2020 from PhilAtlas barangay pages, which cite PSA census results; confirm against PSA before publishing. 2024 from the Population 2024 tab (PSA 2024 POPCEN). Fetched Dec 7, 2026."
+  },
+  "location": {
+    "coordinates": {
+      "lat": 12.8832,
+      "lng": 121.4717
+    },
+    "elevationM": 10.7,
+    "areaKm2": 2.54,
+    "borderedBy": {
+      "philatlas": {
+        "inGloria": [
+          "banus",
+          "maragooc",
+          "santa-maria"
+        ],
+        "otherTowns": [
+          {
+            "barangay": "Pag-asa",
+            "town": "Bansud"
+          },
+          {
+            "barangay": "Proper Bansud",
+            "town": "Bansud"
+          }
+        ]
+      },
+      "boundaryFile": [
+        "banus",
+        "maragooc",
+        "santa-maria"
+      ],
+      "listsAgree": true
+    },
+    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026.",
+    "source": "PhilAtlas · philippines-json-maps · Esri World Imagery Wayback"
+  },
+  "hazards": {
+    "assessedPoint": {
+      "lat": 12.8832,
+      "lng": 121.4717
+    },
+    "items": [
+      {
+        "key": "groundShaking",
+        "label": "Ground shaking",
+        "level": "Prone",
+        "detail": "Intensity VIII",
+        "reported": true
+      },
+      {
+        "key": "liquefaction",
+        "label": "Liquefaction",
+        "level": "Highly Susceptible",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "tsunami",
+        "label": "Tsunami",
+        "level": "Data being updated",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "rainInducedLandslide",
+        "label": "Rain-induced landslide",
+        "level": "Low Susceptibility",
+        "detail": "No identified landslides",
+        "reported": true
+      },
+      {
+        "key": "flood",
+        "label": "Flood",
+        "level": "Not reported",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "stormSurge",
+        "label": "Storm surge",
+        "level": "Data being updated",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "groundRupture",
+        "label": "Ground rupture",
+        "level": "Safe",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "ashfall",
+        "label": "Ashfall",
+        "level": "Prone",
+        "detail": null,
+        "reported": true
+      }
+    ],
+    "nearestActiveFault": "About 23.4 km northeast of the Central Mindoro Fault",
+    "fullReport": {
+      "label": "Agsalin hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.47170/12.88320"
+    },
+    "note": "Each row is HazardHunterPH's assessment of ONE point (the barangay's PhilAtlas coordinates), not the whole barangay; hazards elsewhere in the barangay can differ. Earthquake-induced landslide was 'Temporarily unavailable' and the volcanic hazards other than ashfall were 'Safe' at every point. HazardHunterPH listed flood for Guimbonan only, and no rain-induced landslide there; 'Not reported' means the tool showed no row for it, not that the hazard is absent. Assessed Dec 7 to 8, 2026.",
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "nearby": {
+    "measuredFrom": "the barangay center point (PhilAtlas coordinates)",
+    "elementarySchool": {
+      "name": "Agsalin Es",
+      "distanceM": 1400,
+      "distanceText": "1.4 km"
+    },
+    "highSchool": {
+      "name": "Pag-asa Nhs",
+      "distanceM": 2300,
+      "distanceText": "2.3 km"
+    },
+    "healthFacility": {
+      "name": "Agsalin Barangay Health Center",
+      "distanceM": 601,
+      "distanceText": "601 m"
+    },
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "officials": [
+    {
+      "position": "Punong barangay",
+      "name": "Reynaldo D. Pelobello",
+      "notes": "DILG lists 5 kagawads, not 7"
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Venancio S. Ricaro Jr.",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Orlando R. Mamitag",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Merlinda M. Fampulme",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Flora C. Mingo",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Joma C. Mabunga",
+      "notes": null
+    },
+    {
+      "position": "SK chairperson",
+      "name": "John Cris R. Fajilagot",
+      "notes": null
+    },
+    {
+      "position": "Barangay secretary",
+      "name": "Rosalie B. Mingo",
+      "notes": null
+    }
+  ],
+  "sitiosPuroks": null,
+  "zonalValues": {
+    "matched": true,
+    "residential": {
+      "median": 250,
+      "min": 250,
+      "max": 250
+    },
+    "commercial": null,
+    "agricultural": {
+      "median": 35,
+      "min": 20,
+      "max": 50
+    },
+    "note": null,
+    "source": "PlaceCheck (BetterGov) · BIR RDO 63 schedule (zip) · ren.ph: Gloria zonal values"
+  },
+  "referenceLinks": {
+    "philatlas": {
+      "label": "Agsalin on PhilAtlas",
+      "url": "https://www.philatlas.com/luzon/mimaropa/oriental-mindoro/gloria/agsalin.html"
+    },
+    "hazardReport": {
+      "label": "Agsalin hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.47170/12.88320"
+    },
+    "historicalImagery": {
+      "label": "Agsalin imagery",
+      "url": "https://livingatlas.arcgis.com/wayback/#mapCenter=121.4717%2C12.8832%2C16"
+    }
+  },
+  "hall": {
+    "directions": null,
+    "hours": null,
+    "contacts": null,
+    "facebookUrl": null
+  },
+  "services": null,
+  "immunization": null,
+  "lastChecked": {
+    "profile": null,
+    "population": "2026-12-07",
+    "location": "2026-12-07",
+    "hazards": "2026-12-08",
+    "nearby": "2026-12-08",
+    "officials": "2026-12-08",
+    "sitiosPuroks": null,
+    "zonalValues": "2026-12-09"
+  }
+}

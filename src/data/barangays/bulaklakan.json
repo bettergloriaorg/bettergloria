@@ -1,0 +1,275 @@
+{
+  "name": "Bulaklakan",
+  "slug": "bulaklakan",
+  "shortName": null,
+  "formerName": null,
+  "psgc": "1705206008",
+  "urbanRural": "rural",
+  "setting": null,
+  "population": {
+    "year": 2024,
+    "count": 1273,
+    "shareOfTown": 0.02434220590484932,
+    "yearlyGrowth2020to2024": 0.021293182254285448,
+    "history": [
+      {
+        "year": 1990,
+        "count": 565
+      },
+      {
+        "year": 1995,
+        "count": 631
+      },
+      {
+        "year": 2000,
+        "count": 917
+      },
+      {
+        "year": 2007,
+        "count": 1026
+      },
+      {
+        "year": 2010,
+        "count": 1066
+      },
+      {
+        "year": 2015,
+        "count": 1126
+      },
+      {
+        "year": 2020,
+        "count": 1166
+      },
+      {
+        "year": 2024,
+        "count": 1273
+      }
+    ],
+    "source": "1990 to 2020 from PhilAtlas barangay pages, which cite PSA census results; confirm against PSA before publishing. 2024 from the Population 2024 tab (PSA 2024 POPCEN). Fetched Dec 7, 2026."
+  },
+  "location": {
+    "coordinates": {
+      "lat": 12.9808,
+      "lng": 121.4782
+    },
+    "elevationM": 12.1,
+    "areaKm2": 2.1,
+    "borderedBy": {
+      "philatlas": {
+        "inGloria": [
+          "alma-villa",
+          "andres-bonifacio",
+          "maligaya"
+        ],
+        "otherTowns": [
+          {
+            "barangay": "Del Razon",
+            "town": "Pinamalayan"
+          }
+        ]
+      },
+      "boundaryFile": [
+        "maligaya",
+        "tambong"
+      ],
+      "listsAgree": false
+    },
+    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026.",
+    "source": "PhilAtlas · philippines-json-maps · Esri World Imagery Wayback"
+  },
+  "hazards": {
+    "assessedPoint": {
+      "lat": 12.9808,
+      "lng": 121.4782
+    },
+    "items": [
+      {
+        "key": "groundShaking",
+        "label": "Ground shaking",
+        "level": "Prone",
+        "detail": "Intensity VIII",
+        "reported": true
+      },
+      {
+        "key": "liquefaction",
+        "label": "Liquefaction",
+        "level": "Highly Susceptible",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "tsunami",
+        "label": "Tsunami",
+        "level": "Data being updated",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "rainInducedLandslide",
+        "label": "Rain-induced landslide",
+        "level": "Low Susceptibility",
+        "detail": "No identified landslides",
+        "reported": true
+      },
+      {
+        "key": "flood",
+        "label": "Flood",
+        "level": "Not reported",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "stormSurge",
+        "label": "Storm surge",
+        "level": "Data being updated",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "groundRupture",
+        "label": "Ground rupture",
+        "level": "Safe",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "ashfall",
+        "label": "Ashfall",
+        "level": "Prone",
+        "detail": null,
+        "reported": true
+      }
+    ],
+    "nearestActiveFault": "About 27.8 km northeast of the Central Mindoro Fault",
+    "fullReport": {
+      "label": "Bulaklakan hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.47820/12.98080"
+    },
+    "note": "Each row is HazardHunterPH's assessment of ONE point (the barangay's PhilAtlas coordinates), not the whole barangay; hazards elsewhere in the barangay can differ. Earthquake-induced landslide was 'Temporarily unavailable' and the volcanic hazards other than ashfall were 'Safe' at every point. HazardHunterPH listed flood for Guimbonan only, and no rain-induced landslide there; 'Not reported' means the tool showed no row for it, not that the hazard is absent. Assessed Dec 7 to 8, 2026.",
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "nearby": {
+    "measuredFrom": "the barangay center point (PhilAtlas coordinates)",
+    "elementarySchool": {
+      "name": "Quinabigan Es",
+      "distanceM": 1000,
+      "distanceText": "1 km"
+    },
+    "highSchool": {
+      "name": "President Diosdado Macapagal Mnhs",
+      "distanceM": 913,
+      "distanceText": "913 m"
+    },
+    "healthFacility": {
+      "name": "Bulaklakan Barangay Health Center",
+      "distanceM": 815,
+      "distanceText": "815 m"
+    },
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "officials": [
+    {
+      "position": "Punong barangay",
+      "name": "Nexard R. Hermosa",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Ramon L. Sol",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Romualdo J. Bawasanta",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Feliciano S. Historillo",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Raffy S. Mabuti",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Pablito M. Lope",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Jose L. Baynosa",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Leo D. Siasat",
+      "notes": null
+    },
+    {
+      "position": "SK chairperson",
+      "name": "John Allen M. Roldan",
+      "notes": null
+    },
+    {
+      "position": "Barangay secretary",
+      "name": "Pilar A. Manay",
+      "notes": null
+    }
+  ],
+  "sitiosPuroks": null,
+  "zonalValues": {
+    "matched": true,
+    "residential": {
+      "median": 375,
+      "min": 250,
+      "max": 500
+    },
+    "commercial": {
+      "median": 1000,
+      "min": 1000,
+      "max": 1000
+    },
+    "agricultural": {
+      "median": 33,
+      "min": 30,
+      "max": 35
+    },
+    "note": null,
+    "source": "PlaceCheck (BetterGov) · BIR RDO 63 schedule (zip) · ren.ph: Gloria zonal values"
+  },
+  "referenceLinks": {
+    "philatlas": {
+      "label": "Bulaklakan on PhilAtlas",
+      "url": "https://www.philatlas.com/luzon/mimaropa/oriental-mindoro/gloria/bulaklakan.html"
+    },
+    "hazardReport": {
+      "label": "Bulaklakan hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.47820/12.98080"
+    },
+    "historicalImagery": {
+      "label": "Bulaklakan imagery",
+      "url": "https://livingatlas.arcgis.com/wayback/#mapCenter=121.4782%2C12.9808%2C16"
+    }
+  },
+  "hall": {
+    "directions": null,
+    "hours": null,
+    "contacts": null,
+    "facebookUrl": null
+  },
+  "services": null,
+  "immunization": null,
+  "lastChecked": {
+    "profile": null,
+    "population": "2026-12-07",
+    "location": "2026-12-07",
+    "hazards": "2026-12-08",
+    "nearby": "2026-12-08",
+    "officials": "2026-12-08",
+    "sitiosPuroks": null,
+    "zonalValues": "2026-12-09"
+  }
+}

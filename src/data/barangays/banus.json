@@ -1,0 +1,281 @@
+{
+  "name": "Banus",
+  "slug": "banus",
+  "shortName": null,
+  "formerName": null,
+  "psgc": "1705206005",
+  "urbanRural": "urban",
+  "setting": null,
+  "population": {
+    "year": 2024,
+    "count": 2636,
+    "shareOfTown": 0.05040538473305798,
+    "yearlyGrowth2020to2024": 0.003769048113120732,
+    "history": [
+      {
+        "year": 1990,
+        "count": 1698
+      },
+      {
+        "year": 1995,
+        "count": 2141
+      },
+      {
+        "year": 2000,
+        "count": 2005
+      },
+      {
+        "year": 2007,
+        "count": 2060
+      },
+      {
+        "year": 2010,
+        "count": 2253
+      },
+      {
+        "year": 2015,
+        "count": 2298
+      },
+      {
+        "year": 2020,
+        "count": 2595
+      },
+      {
+        "year": 2024,
+        "count": 2636
+      }
+    ],
+    "source": "1990 to 2020 from PhilAtlas barangay pages, which cite PSA census results; confirm against PSA before publishing. 2024 from the Population 2024 tab (PSA 2024 POPCEN). Fetched Dec 7, 2026."
+  },
+  "location": {
+    "coordinates": {
+      "lat": 12.8863,
+      "lng": 121.4491
+    },
+    "elevationM": 20.1,
+    "areaKm2": 4.5,
+    "borderedBy": {
+      "philatlas": {
+        "inGloria": [
+          "agsalin",
+          "manguyang",
+          "maragooc",
+          "santa-maria"
+        ],
+        "otherTowns": [
+          {
+            "barangay": "Conrazon",
+            "town": "Bansud"
+          },
+          {
+            "barangay": "Pag-asa",
+            "town": "Bansud"
+          }
+        ]
+      },
+      "boundaryFile": [
+        "agsalin",
+        "manguyang",
+        "santa-maria"
+      ],
+      "listsAgree": false
+    },
+    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026.",
+    "source": "PhilAtlas · philippines-json-maps · Esri World Imagery Wayback"
+  },
+  "hazards": {
+    "assessedPoint": {
+      "lat": 12.8863,
+      "lng": 121.4491
+    },
+    "items": [
+      {
+        "key": "groundShaking",
+        "label": "Ground shaking",
+        "level": "Prone",
+        "detail": "Intensity VIII",
+        "reported": true
+      },
+      {
+        "key": "liquefaction",
+        "label": "Liquefaction",
+        "level": "Moderately Susceptible",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "tsunami",
+        "label": "Tsunami",
+        "level": "Safe",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "rainInducedLandslide",
+        "label": "Rain-induced landslide",
+        "level": "Low Susceptibility",
+        "detail": "No identified landslides",
+        "reported": true
+      },
+      {
+        "key": "flood",
+        "label": "Flood",
+        "level": "Not reported",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "stormSurge",
+        "label": "Storm surge",
+        "level": "Data being updated",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "groundRupture",
+        "label": "Ground rupture",
+        "level": "Safe",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "ashfall",
+        "label": "Ashfall",
+        "level": "Prone",
+        "detail": null,
+        "reported": true
+      }
+    ],
+    "nearestActiveFault": "About 21.9 km east of the Central Mindoro Fault",
+    "fullReport": {
+      "label": "Banus hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.44910/12.88630"
+    },
+    "note": "Each row is HazardHunterPH's assessment of ONE point (the barangay's PhilAtlas coordinates), not the whole barangay; hazards elsewhere in the barangay can differ. Earthquake-induced landslide was 'Temporarily unavailable' and the volcanic hazards other than ashfall were 'Safe' at every point. HazardHunterPH listed flood for Guimbonan only, and no rain-induced landslide there; 'Not reported' means the tool showed no row for it, not that the hazard is absent. Assessed Dec 7 to 8, 2026.",
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "nearby": {
+    "measuredFrom": "the barangay center point (PhilAtlas coordinates)",
+    "elementarySchool": {
+      "name": "Banus Es",
+      "distanceM": 447,
+      "distanceText": "447 m"
+    },
+    "highSchool": {
+      "name": "Bansud Nhs - Regional Science High School",
+      "distanceM": 2000,
+      "distanceText": "2 km"
+    },
+    "healthFacility": {
+      "name": "Banus Barangay Health Center",
+      "distanceM": 777,
+      "distanceText": "777 m"
+    },
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "officials": [
+    {
+      "position": "Punong barangay",
+      "name": "Ruben N. Dimalibot",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Eladio M. Magadia",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Dennis T. Munoz",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Ma. Agnes M. Abing",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Erwin E. Caguimbal",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Rhodel B. Ramos",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Josephine M. Falculan",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Ernesto M. Dela Cruz",
+      "notes": null
+    },
+    {
+      "position": "SK chairperson",
+      "name": "Warine P. Himala",
+      "notes": null
+    },
+    {
+      "position": "Barangay secretary",
+      "name": "Abbie A. Dimalibot",
+      "notes": null
+    }
+  ],
+  "sitiosPuroks": null,
+  "zonalValues": {
+    "matched": true,
+    "residential": {
+      "median": 375,
+      "min": 250,
+      "max": 500
+    },
+    "commercial": {
+      "median": 1000,
+      "min": 1000,
+      "max": 1000
+    },
+    "agricultural": {
+      "median": 33,
+      "min": 20,
+      "max": 40
+    },
+    "note": null,
+    "source": "PlaceCheck (BetterGov) · BIR RDO 63 schedule (zip) · ren.ph: Gloria zonal values"
+  },
+  "referenceLinks": {
+    "philatlas": {
+      "label": "Banus on PhilAtlas",
+      "url": "https://www.philatlas.com/luzon/mimaropa/oriental-mindoro/gloria/banus.html"
+    },
+    "hazardReport": {
+      "label": "Banus hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.44910/12.88630"
+    },
+    "historicalImagery": {
+      "label": "Banus imagery",
+      "url": "https://livingatlas.arcgis.com/wayback/#mapCenter=121.4491%2C12.8863%2C16"
+    }
+  },
+  "hall": {
+    "directions": null,
+    "hours": null,
+    "contacts": null,
+    "facebookUrl": null
+  },
+  "services": null,
+  "immunization": null,
+  "lastChecked": {
+    "profile": null,
+    "population": "2026-12-07",
+    "location": "2026-12-07",
+    "hazards": "2026-12-08",
+    "nearby": "2026-12-08",
+    "officials": "2026-12-08",
+    "sitiosPuroks": null,
+    "zonalValues": "2026-12-09"
+  }
+}

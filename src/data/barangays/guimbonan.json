@@ -1,0 +1,269 @@
+{
+  "name": "Guimbonan",
+  "slug": "guimbonan",
+  "shortName": null,
+  "formerName": null,
+  "psgc": "1705206010",
+  "urbanRural": "rural",
+  "setting": null,
+  "population": {
+    "year": 2024,
+    "count": 1273,
+    "shareOfTown": 0.02434220590484932,
+    "yearlyGrowth2020to2024": 0.006908135371498592,
+    "history": [
+      {
+        "year": 1990,
+        "count": 979
+      },
+      {
+        "year": 1995,
+        "count": 997
+      },
+      {
+        "year": 2000,
+        "count": 1156
+      },
+      {
+        "year": 2007,
+        "count": 1130
+      },
+      {
+        "year": 2010,
+        "count": 1065
+      },
+      {
+        "year": 2015,
+        "count": 1104
+      },
+      {
+        "year": 2020,
+        "count": 1237
+      },
+      {
+        "year": 2024,
+        "count": 1273
+      }
+    ],
+    "source": "1990 to 2020 from PhilAtlas barangay pages, which cite PSA census results; confirm against PSA before publishing. 2024 from the Population 2024 tab (PSA 2024 POPCEN). Fetched Dec 7, 2026."
+  },
+  "location": {
+    "coordinates": {
+      "lat": 12.9076,
+      "lng": 121.4756
+    },
+    "elevationM": 17.6,
+    "areaKm2": 2.06,
+    "borderedBy": {
+      "philatlas": {
+        "inGloria": [
+          "gaudencio-antonino",
+          "maragooc",
+          "santa-maria",
+          "santa-theresa"
+        ],
+        "otherTowns": []
+      },
+      "boundaryFile": [
+        "gaudencio-antonino",
+        "lucio-laurel",
+        "maragooc",
+        "santa-theresa"
+      ],
+      "listsAgree": false
+    },
+    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026.",
+    "source": "PhilAtlas · philippines-json-maps · Esri World Imagery Wayback"
+  },
+  "hazards": {
+    "assessedPoint": {
+      "lat": 12.9076,
+      "lng": 121.4756
+    },
+    "items": [
+      {
+        "key": "groundShaking",
+        "label": "Ground shaking",
+        "level": "Prone",
+        "detail": "Intensity VIII",
+        "reported": true
+      },
+      {
+        "key": "liquefaction",
+        "label": "Liquefaction",
+        "level": "Highly Susceptible",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "tsunami",
+        "label": "Tsunami",
+        "level": "Data being updated",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "rainInducedLandslide",
+        "label": "Rain-induced landslide",
+        "level": "Not reported",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "flood",
+        "label": "Flood",
+        "level": "Moderate Susceptibility",
+        "detail": "0.5 to 1 meter flood height and/or 1 to 3 days flooding",
+        "reported": true
+      },
+      {
+        "key": "stormSurge",
+        "label": "Storm surge",
+        "level": "Data being updated",
+        "detail": null,
+        "reported": false
+      },
+      {
+        "key": "groundRupture",
+        "label": "Ground rupture",
+        "level": "Safe",
+        "detail": null,
+        "reported": true
+      },
+      {
+        "key": "ashfall",
+        "label": "Ashfall",
+        "level": "Prone",
+        "detail": null,
+        "reported": true
+      }
+    ],
+    "nearestActiveFault": "About 25.1 km east of the Central Mindoro Fault",
+    "fullReport": {
+      "label": "Guimbonan hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.47560/12.90760"
+    },
+    "note": "Each row is HazardHunterPH's assessment of ONE point (the barangay's PhilAtlas coordinates), not the whole barangay; hazards elsewhere in the barangay can differ. Earthquake-induced landslide was 'Temporarily unavailable' and the volcanic hazards other than ashfall were 'Safe' at every point. HazardHunterPH listed flood for Guimbonan only, and no rain-induced landslide there; 'Not reported' means the tool showed no row for it, not that the hazard is absent. Assessed Dec 7 to 8, 2026.",
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "nearby": {
+    "measuredFrom": "the barangay center point (PhilAtlas coordinates)",
+    "elementarySchool": {
+      "name": "Maragooc Es",
+      "distanceM": 312,
+      "distanceText": "312 m"
+    },
+    "highSchool": {
+      "name": "Bulbugan Nhs",
+      "distanceM": 1900,
+      "distanceText": "1.9 km"
+    },
+    "healthFacility": {
+      "name": "Guimbonan Barangay Health Center",
+      "distanceM": 151,
+      "distanceText": "151 m"
+    },
+    "source": "HazardHunterPH (DOST-PHIVOLCS GeoRiskPH; data from PHIVOLCS, MGB, PAGASA, DepEd, DOH, DPWH)"
+  },
+  "officials": [
+    {
+      "position": "Punong barangay",
+      "name": "Alejandro V. Soberano",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Marilyn D. Faner",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Joyce L. Fabregas",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Angelito N. Labog",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Marilou M. Acedillo",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Mar Lexter S. Sadiwa",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Ricky O. Vitto",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Benedicto S. Benitez",
+      "notes": null
+    },
+    {
+      "position": "SK chairperson",
+      "name": "Noimie M. Mindoro",
+      "notes": null
+    },
+    {
+      "position": "Barangay secretary",
+      "name": "Shahanie M. Narvaez",
+      "notes": null
+    }
+  ],
+  "sitiosPuroks": null,
+  "zonalValues": {
+    "matched": true,
+    "residential": {
+      "median": 250,
+      "min": 250,
+      "max": 250
+    },
+    "commercial": null,
+    "agricultural": {
+      "median": 35,
+      "min": 30,
+      "max": 400
+    },
+    "note": null,
+    "source": "PlaceCheck (BetterGov) · BIR RDO 63 schedule (zip) · ren.ph: Gloria zonal values"
+  },
+  "referenceLinks": {
+    "philatlas": {
+      "label": "Guimbonan on PhilAtlas",
+      "url": "https://www.philatlas.com/luzon/mimaropa/oriental-mindoro/gloria/guimbonan.html"
+    },
+    "hazardReport": {
+      "label": "Guimbonan hazard report (PDF)",
+      "url": "https://ulap-reports.georisk.gov.ph/api/reports/hazard-assessments/121.47560/12.90760"
+    },
+    "historicalImagery": {
+      "label": "Guimbonan imagery",
+      "url": "https://livingatlas.arcgis.com/wayback/#mapCenter=121.4756%2C12.9076%2C16"
+    }
+  },
+  "hall": {
+    "directions": null,
+    "hours": null,
+    "contacts": null,
+    "facebookUrl": null
+  },
+  "services": null,
+  "immunization": null,
+  "lastChecked": {
+    "profile": null,
+    "population": "2026-12-07",
+    "location": "2026-12-07",
+    "hazards": "2026-12-08",
+    "nearby": "2026-12-08",
+    "officials": "2026-12-08",
+    "sitiosPuroks": null,
+    "zonalValues": "2026-12-09"
+  }
+}
