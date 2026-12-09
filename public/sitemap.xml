@@ -18,4 +18,16 @@
   <url>
     <loc>https://bettergloria.org/about-gloria/history</loc>
   </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays" />
+  </url>
 </urlset>

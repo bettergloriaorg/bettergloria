@@ -161,6 +161,18 @@ export default function Header() {
                 </NavLink>
               </li>
               <li>
+                <NavLink to="/hotlines">
+                  <T id="shared.nav.hotlines" />
+                  <Icon name="chevron-right" size={20} />
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/government/barangays">
+                  <T id="shared.nav.barangays" />
+                  <Icon name="chevron-right" size={20} />
+                </NavLink>
+              </li>
+              <li>
                 <NavLink to="/about-gloria">
                   <T id="shared.nav.about" />
                   <Icon name="chevron-right" size={20} />

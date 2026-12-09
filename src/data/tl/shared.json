@@ -150,5 +150,13 @@
   "breadcrumb.label": {
     "text": "Breadcrumb",
     "source": ""
+  },
+  "nav.hotlines": {
+    "text": "Mga Hotline",
+    "source": "e3c64a0f"
+  },
+  "nav.barangays": {
+    "text": "Mga Barangay",
+    "source": "e2af38cd"
   }
 }

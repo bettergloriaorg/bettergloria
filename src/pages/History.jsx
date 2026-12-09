@@ -19,12 +19,14 @@ import { LocalLink as Link } from "../components/ui/LocalLink.jsx";
 import Icon from "../components/ui/Icon.jsx";
 import { T, useT, useRich, useLang } from "../lib/I18n.jsx";
 import { formatCheckDate } from "../lib/hotlines.js";
+import { PAGE_PATHS } from "../routes.js";
 import history from "../data/history.json";
 import barangayIndex from "../data/barangays/index.json";
 
 // A link or box appears only when what it leads to exists, the same rule as the
 // other pages.
-const BARANGAY_PAGES_READY = false; // present names in the renamed table become links
+// Names in the renamed table become links by themselves once barangay pages are added to src/routes.js.
+const BARANGAY_PAGES_READY = PAGE_PATHS.some((p) => p.startsWith("/government/barangays/"));
 const CORRECTION_FORM_READY = false; // the "Send a correction" box
 
 const renamed = barangayIndex.barangays
@@ -266,7 +268,7 @@ export default function History() {
                     {renamed.map((b) => (
                       <tr key={b.slug}>
                         <th scope="row">{b.formerName}</th>
-                        <td>{BARANGAY_PAGES_READY ? <Link to={`/barangays/${b.slug}`}>{b.name}</Link> : b.name}</td>
+                        <td>{BARANGAY_PAGES_READY ? <Link to={`/government/barangays/${b.slug}`}>{b.name}</Link> : b.name}</td>
                       </tr>
                     ))}
                   </tbody>

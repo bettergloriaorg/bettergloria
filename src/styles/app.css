@@ -3132,3 +3132,294 @@ p.chart-fig__title {
     position: static;
   }
 }
+
+/* --- Barangays index (/government/barangays) --- */
+
+.brgy-intro {
+  padding-block: var(--space-8) var(--space-12);
+  background: var(--surface-sunken);
+}
+.brgy-intro__row {
+  display: grid;
+  gap: var(--space-8);
+  margin-top: var(--space-6);
+}
+.brgy-intro__title {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 47rem;
+  align-content: start;
+}
+.brgy-intro__summary {
+  margin: 0;
+  color: var(--text-muted);
+}
+.brgy-search {
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+  max-width: 28.75rem;
+}
+.brgy-search__label {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.brgy-search__hint {
+  margin: 0;
+  font-size: var(--text-body-s);
+  color: var(--text-muted);
+}
+.brgy-search__box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3.25rem;
+  padding-inline: var(--space-4);
+  color: var(--text-muted);
+  background: var(--surface-raised);
+  border: 2px solid var(--border-strong);
+  border-radius: var(--radius-md);
+}
+.brgy-search__box:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.brgy-search__box input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+  font: inherit;
+  font-size: var(--text-body-l);
+  color: var(--text-strong);
+  background: transparent;
+  border: 0;
+  outline: 0;
+}
+.brgy-search__box input::placeholder {
+  color: var(--text-muted);
+}
+@media (min-width: 64em) {
+  .brgy-intro__row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 28.75rem);
+    align-items: end;
+  }
+}
+
+.brgy-directory {
+  padding-block: var(--space-10) var(--space-16);
+}
+.brgy-viewbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+.brgy-viewbar__count {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+.brgy-viewbar .view-toggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.5rem;
+}
+.brgy-empty {
+  margin: 0;
+  padding: var(--space-4);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+}
+
+.brgy-listmap {
+  display: grid;
+  gap: var(--space-8);
+}
+.brgy-listmap[hidden],
+.brgy-directory [hidden] {
+  display: none;
+}
+/* One list, flowed into columns, so A to Z reads down each column and a screen
+   reader still gets a single list. */
+.brgy-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  column-gap: var(--space-6);
+}
+.brgy-list__item {
+  display: grid;
+  gap: 2px;
+  padding: 0.625rem var(--space-3);
+  break-inside: avoid;
+  border-radius: var(--radius-md);
+}
+.brgy-list__name {
+  font-size: var(--text-body-l);
+  font-weight: 600;
+  color: var(--text-strong);
+}
+.brgy-list__name a {
+  color: var(--link);
+}
+.brgy-list__meta {
+  font-size: var(--text-body-s);
+  color: var(--text-muted);
+}
+.brgy-list__match {
+  color: var(--text-strong);
+}
+/* The marked item: a tint plus a bar, not color alone. */
+.brgy-list__item.is-active {
+  background: var(--primary-subtle);
+  box-shadow: inset 4px 0 0 var(--primary);
+}
+@media (min-width: 40em) {
+  .brgy-list {
+    column-count: 2;
+  }
+}
+@media (min-width: 64em) {
+  .brgy-listmap {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .brgy-list {
+    column-count: 3;
+  }
+  .brgy-mapfig {
+    position: sticky;
+    top: var(--space-6);
+  }
+}
+
+.brgy-mapfig {
+  margin: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+.brgy-mapfig figcaption {
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+.brgy-map {
+  position: relative;
+  padding: var(--space-5);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-lg);
+}
+.brgy-map__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.brgy-map__shape {
+  fill: var(--surface-raised);
+  stroke: var(--border-strong);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+.brgy-map__shape.is-dim {
+  fill: var(--surface-sunken);
+}
+.brgy-map__shape.is-active {
+  fill: var(--primary-subtle);
+  stroke: var(--primary);
+  stroke-width: 3;
+}
+.brgy-map__label {
+  position: absolute;
+  z-index: 1;
+  padding: 0.125rem var(--space-2);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--on-primary);
+  white-space: nowrap;
+  pointer-events: none;
+  background: var(--primary);
+  border-radius: var(--radius-sm);
+  transform: translate(0.75rem, -150%);
+}
+@media (forced-colors: active) {
+  .brgy-map__shape {
+    stroke: CanvasText;
+  }
+  .brgy-map__shape.is-active {
+    stroke: Highlight;
+  }
+}
+
+.brgy-table {
+  margin-top: 0;
+}
+.brgy-table table {
+  min-width: 46rem;
+}
+.brgy-table caption {
+  padding: 0 0 var(--space-3);
+  text-align: left;
+  color: var(--text-muted);
+  font-size: var(--text-body-s);
+}
+.brgy-table thead th {
+  padding: 0;
+  background: var(--surface-sunken);
+}
+.brgy-table thead button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.625rem 0.4375rem;
+  font: inherit;
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--text-strong);
+  text-align: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.brgy-table thead .num button {
+  justify-content: flex-end;
+}
+.brgy-table tbody th {
+  font-weight: 600;
+}
+.brgy-table th[scope="row"] a {
+  color: var(--link);
+}
+.brgy-table tfoot :where(th, td) {
+  font-weight: 700;
+  color: var(--text-strong);
+  background: var(--surface-sunken);
+  border-bottom: 0;
+}
+.brgy-table__code {
+  font-variant-numeric: tabular-nums;
+}
+/* The Barangay column stays in view while the table scrolls sideways. */
+.brgy-table :where(thead th:first-child, tbody th, tfoot th) {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--surface-raised);
+}
+.brgy-table thead th:first-child,
+.brgy-table tfoot th {
+  background: var(--surface-sunken);
+}
+.brgy-sortnote,
+.brgy-sources {
+  margin: var(--space-4) 0 0;
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+.brgy-sources {
+  margin-top: var(--space-8);
+}

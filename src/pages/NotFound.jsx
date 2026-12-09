@@ -23,7 +23,7 @@ const shortcuts = [
   { id: "shared.nav.home", to: "/", ready: true },
   { id: "home.browse.services.label", to: "/services", ready: false },
   { id: "home.browse.hotlines.label", to: "/hotlines", ready: true },
-  { id: "home.browse.barangays.label", to: "/barangays", ready: false },
+  { id: "home.browse.barangays.label", to: "/government/barangays", ready: true },
   { id: "home.browse.about.label", to: "/about-gloria", ready: true },
 ].filter((s) => s.ready);
 

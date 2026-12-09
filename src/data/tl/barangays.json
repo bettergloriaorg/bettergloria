@@ -1,0 +1,178 @@
+{
+  "title": {
+    "text": "Mga Barangay ng Gloria",
+    "source": "0b34ec32"
+  },
+  "intro": {
+    "text": "May 27 na barangay ang Gloria. Hanapin ang inyong barangay para makita ang barangay hall, mga serbisyo, opisyal at contact nito.",
+    "source": "3e47547d"
+  },
+  "summary": {
+    "text": "{count} na barangay, tirahan ng {population} na tao ayon sa senso noong {year}.",
+    "source": "14e67530"
+  },
+  "crumb.government": {
+    "text": "Pamahalaan",
+    "source": "7f5ea176"
+  },
+  "search.label": {
+    "text": "Hanapin ang aking barangay",
+    "source": "f8eddeed"
+  },
+  "search.hint": {
+    "text": "I-type ang pangalan ng barangay, sitio o purok.",
+    "source": "4b16df7f"
+  },
+  "search.placeholder": {
+    "text": "hal. Maligaya",
+    "source": "f714e0aa"
+  },
+  "search.clear": {
+    "text": "Burahin ang hinahanap",
+    "source": "5a13e946"
+  },
+  "search.sitio": {
+    "text": "Nasa barangay na ito ang {type} {name}.",
+    "source": "31394a8e"
+  },
+  "type.sitio": {
+    "text": "Sitio",
+    "source": ""
+  },
+  "type.purok": {
+    "text": "Purok",
+    "source": ""
+  },
+  "directory.heading": {
+    "text": "Lahat ng barangay",
+    "source": "aa64de6e"
+  },
+  "count.all": {
+    "text": "Ipinapakita ang lahat ng {total} na barangay",
+    "source": "d8840f09"
+  },
+  "count.some": {
+    "text": "Ipinapakita ang {n} sa {total} na barangay",
+    "source": "4553986b"
+  },
+  "match.one": {
+    "text": "1 barangay ang tumugma.",
+    "source": "ac206b5a"
+  },
+  "match.other": {
+    "text": "{n} na barangay ang tumugma.",
+    "source": "36445b66"
+  },
+  "match.none": {
+    "text": "Walang tumugmang barangay o sitio. Tingnan ang baybay, o hanapin sa listahan sa ibaba.",
+    "source": "41dbbc03"
+  },
+  "view.label": {
+    "text": "Tanawin",
+    "source": "5e4baa18"
+  },
+  "view.list": {
+    "text": "Listahan at mapa",
+    "source": "d2a04f72"
+  },
+  "view.table": {
+    "text": "Talahanayan",
+    "source": "d70ceb7f"
+  },
+  "list.label": {
+    "text": "Mga barangay, A hanggang Z",
+    "source": "f70bcc4b"
+  },
+  "list.people": {
+    "text": "{count} na tao",
+    "source": "a47a2f6f"
+  },
+  "list.formerly": {
+    "text": "Dating {name}",
+    "source": "af000080"
+  },
+  "map.caption": {
+    "text": "Ituro ang pangalan o hugis para makita ito sa mapa. Mga hangganan mula sa PSGC ng PSA, pinasimple. Tinatayang guhit lamang, hindi para sa legal o pang-survey na gamit.",
+    "source": "4594ae2e"
+  },
+  "table.caption": {
+    "text": "Mga barangay ng Gloria, kasama ang populasyon mula sa senso noong {year}.",
+    "source": "7d55f9c4"
+  },
+  "table.region": {
+    "text": "Talahanayan ng mga barangay",
+    "source": "51fd7a9a"
+  },
+  "table.name": {
+    "text": "Barangay",
+    "source": ""
+  },
+  "table.psgc": {
+    "text": "PSGC code",
+    "source": ""
+  },
+  "table.population": {
+    "text": "Populasyon ({year})",
+    "source": "6bc16268"
+  },
+  "table.former": {
+    "text": "Dating pangalan",
+    "source": "0dbb880f"
+  },
+  "table.urbanRural": {
+    "text": "Urban o rural",
+    "source": "97160c8c"
+  },
+  "table.urban": {
+    "text": "Urban",
+    "source": ""
+  },
+  "table.rural": {
+    "text": "Rural",
+    "source": ""
+  },
+  "table.none": {
+    "text": "Wala",
+    "source": "304ff7fb"
+  },
+  "table.totalAll": {
+    "text": "Gloria",
+    "source": ""
+  },
+  "table.totalSome": {
+    "text": "Mga tumugmang barangay",
+    "source": "8bb164b0"
+  },
+  "sort.az": {
+    "text": "A hanggang Z",
+    "source": "dd957b57"
+  },
+  "sort.za": {
+    "text": "Z hanggang A",
+    "source": "14859a45"
+  },
+  "sort.low": {
+    "text": "pinakamababa muna",
+    "source": "aa8a0095"
+  },
+  "sort.high": {
+    "text": "pinakamataas muna",
+    "source": "79c27eb9"
+  },
+  "sort.status": {
+    "text": "Nakaayos ayon sa {column}, {order}.",
+    "source": "7a8bf811"
+  },
+  "sort.hint": {
+    "text": "Piliin ang pamagat ng hanay para ayusin ayon dito.",
+    "source": "03d632c7"
+  },
+  "sources": {
+    "text": "Mga pinagmulan: 2024 Census of Population ng PSA; mga hangganan mula sa philippines-json-maps (PSGC).",
+    "source": "ba850c65"
+  },
+  "sources.checked": {
+    "text": "Huling sinuri noong {date}.",
+    "source": "ba0d30a6"
+  }
+}

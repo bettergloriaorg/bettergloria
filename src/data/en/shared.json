@@ -36,5 +36,7 @@
   "status.comingSoon": "Coming soon",
   "language.label": "Language",
   "language.switchTo": "Switch language to {language}",
-  "breadcrumb.label": "Breadcrumb"
+  "breadcrumb.label": "Breadcrumb",
+  "nav.hotlines": "Hotlines",
+  "nav.barangays": "Barangays"
 }

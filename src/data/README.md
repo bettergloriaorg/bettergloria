@@ -29,7 +29,13 @@ actually changes.
 - `id`: unique, lowercase, hyphens only. Never change it once published.
 - `category`: `town` or `barangay-fiesta`. (Add new categories in
   `src/components/home/UpcomingEvents.jsx`.)
-- `barangay`, `patron`: use `null` when they don't apply.
+- `barangay`: the barangay the fiesta belongs to, using the name in the
+  barangay data (short names like `G. Antonino` are fine). `null` for town events.
+- `sitio`: the sitio, zone or area when the fiesta is for part of a barangay
+  (for example `Kawit Zona` in Kawit, `Layang Layang` in Malamig). `null` otherwise.
+- `psgc`: the barangay's 10-digit PSGC code, as text. Links the fiesta to its
+  barangay page. `null` when the barangay isn't known yet.
+- `patron`: use `null` when it doesn't apply.
 - `date.rule`:
   - `fixed`: same day every year. Give `month` (1 to 12) and `day`.
   - `friday-after-corpus-christi`: moves every year; the site works it out.

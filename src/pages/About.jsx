@@ -26,6 +26,7 @@ import { useT } from "../lib/I18n.jsx";
 import { fill } from "../lib/i18n.js";
 import { formatCheckDate } from "../lib/hotlines.js";
 import gloria from "../data/gloria.json";
+import { PAGE_PATHS } from "../routes.js";
 import barangayIndex from "../data/barangays/index.json";
 import history from "../data/history.json";
 
@@ -33,7 +34,9 @@ import history from "../data/history.json";
 // same rule as the home page. Flip a flag when its page is built. The
 // addresses below are guesses to confirm against the sitemap at that time.
 const HISTORY_PAGE_READY = true; // "Read the full history of Gloria" (/about-gloria/history)
-const BARANGAY_PAGES_READY = false; // barangay names become links; "Compare all barangays"
+// Barangay names become links by themselves once barangay pages are added to src/routes.js.
+const BARANGAY_PAGES_READY = PAGE_PATHS.some((p) => p.startsWith("/government/barangays/"));
+const BARANGAY_INDEX_READY = PAGE_PATHS.includes("/government/barangays"); // "Compare all barangays"
 const HAZARDS_PAGE_READY = false; // "Hazards by barangay"
 const INCOME_PAGE_READY = false; // "See income since 2009"
 
@@ -391,7 +394,7 @@ export default function About() {
                 </p>
               </div>
               {HAZARDS_PAGE_READY && (
-                <Link className="button button--outline" to="/barangays#hazards">
+                <Link className="button button--outline" to="/government/barangays#hazards">
                   {t("about.land.hazards.button")}
                   <Icon name="arrow-right" size={16} />
                 </Link>
@@ -418,8 +421,8 @@ export default function About() {
                       })}
                 </p>
               </div>
-              {BARANGAY_PAGES_READY && (
-                <Link className="button button--primary" to="/barangays">
+              {BARANGAY_INDEX_READY && (
+                <Link className="button button--primary" to="/government/barangays">
                   {t("about.barangays.button")}
                   <Icon name="arrow-right" size={18} />
                 </Link>
@@ -428,7 +431,7 @@ export default function About() {
             <ul className="barangay-list" aria-label={t("about.barangays.list")}>
               {barangayIndex.barangays.map((b) => (
                 <li key={b.slug}>
-                  {BARANGAY_PAGES_READY ? <Link to={`/barangays/${b.slug}`}>{b.name}</Link> : b.name}
+                  {BARANGAY_PAGES_READY ? <Link to={`/government/barangays/${b.slug}`}>{b.name}</Link> : b.name}
                 </li>
               ))}
             </ul>

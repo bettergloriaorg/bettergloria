@@ -94,5 +94,21 @@
   "aboutBetterGloria.ogDescription": {
     "text": "Libreng website na gawa ng mga volunteer na nagtitipon ng pampublikong impormasyon ng Gloria sa isang lugar.",
     "source": "342c945b"
+  },
+  "barangays.title": {
+    "text": "Mga Barangay ng Gloria, Oriental Mindoro | BetterGloria.org",
+    "source": "a5bf93e6"
+  },
+  "barangays.description": {
+    "text": "Lahat ng 27 barangay ng Gloria, kasama ang populasyon noong 2024, dating pangalan at mapa. Hanapin ang inyong barangay ayon sa pangalan, sitio o purok.",
+    "source": "b937728c"
+  },
+  "barangays.ogTitle": {
+    "text": "Mga Barangay ng Gloria, Oriental Mindoro",
+    "source": "0302717c"
+  },
+  "barangays.ogDescription": {
+    "text": "Hanapin ang inyong barangay sa 27 ng Gloria, kasama ang populasyon, dating pangalan at mapa.",
+    "source": "83dd6233"
   }
 }

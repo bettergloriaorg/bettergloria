@@ -16,8 +16,11 @@ export default function Dot() {
 
 // Turns a string such as "Updated 9:45 AM · Source: Open-Meteo" into pieces
 // with a <Dot /> wherever " · " appears. Strings without one come back as is.
-export function withDots(text) {
-  if (typeof text !== "string" || !text.includes(" · ")) return text;
+// `mark` (optional) is applied to each piece of text, for example to wrap
+// words in a lang attribute.
+export function withDots(text, mark = (piece) => piece) {
+  if (typeof text !== "string") return text;
+  if (!text.includes(" · ")) return mark(text);
   const parts = text.split(" · ");
   return parts.map((part, i) => (
     <Fragment key={i}>
@@ -27,7 +30,7 @@ export function withDots(text) {
           <Dot />{" "}
         </>
       )}
-      {part}
+      {mark(part)}
     </Fragment>
   ));
 }
