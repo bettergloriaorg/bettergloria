@@ -9,6 +9,7 @@ import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import History from "./pages/History.jsx";
 import Barangays from "./pages/Barangays.jsx";
+import Barangay from "./pages/Barangay.jsx";
 import HotlinesPage from "./pages/Hotlines.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { I18nProvider } from "./lib/I18n.jsx";
@@ -38,6 +39,7 @@ function Pages({ lang }) {
           <Route path="/about-gloria" element={<About />} />
           <Route path="/about-gloria/history" element={<History />} />
           <Route path="/government/barangays" element={<Barangays />} />
+          <Route path="/government/barangays/:slug" element={<Barangay />} />
           <Route path="/hotlines" element={<HotlinesPage />} />
           {/* Anything else is a missing page. Keep the real list of pages in
               src/routes.js in step with the routes above. */}

@@ -325,9 +325,10 @@ export default function Barangays() {
                   active={active}
                   onActive={setActive}
                   linkTo={BARANGAY_PAGES_READY ? barangayPath : null}
+                  forestLabel={t("barangays.map.forest")}
                 />
                 <figcaption>
-                  <T id="barangays.map.caption" />
+                  <T id="barangays.map.caption" /> <T id="barangays.map.forestNote" />
                 </figcaption>
               </figure>
             </div>

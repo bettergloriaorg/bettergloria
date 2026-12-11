@@ -956,6 +956,8 @@ const indexFile = {
       population2024: b.population.count,
       formerName: b.formerName,
       urbanRural: b.urbanRural,
+      // The center point, for distances (a barangay page's "km from the town center").
+      coordinates: b.location.coordinates,
       // Names only, so the index page's search can match sitios and puroks too.
       sitiosPuroks: b.sitiosPuroks?.map(({ type, name, otherSpellings }) => ({ type, name, otherSpellings })) ?? null,
     }))

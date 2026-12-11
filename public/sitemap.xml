@@ -30,4 +30,328 @@
     <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays" />
   </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/agos</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/agos" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/agos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/agos" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/agos</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/agos" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/agos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/agos" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/agsalin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/agsalin" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/agsalin" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/agsalin" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/agsalin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/agsalin" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/agsalin" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/agsalin" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/alma-villa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/alma-villa" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/alma-villa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/alma-villa" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/alma-villa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/alma-villa" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/alma-villa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/alma-villa" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/andres-bonifacio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/andres-bonifacio" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/andres-bonifacio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/andres-bonifacio" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/andres-bonifacio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/andres-bonifacio" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/andres-bonifacio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/andres-bonifacio" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/balete</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/balete" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/balete" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/balete" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/balete</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/balete" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/balete" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/balete" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/banus</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/banus" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/banus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/banus" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/banus</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/banus" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/banus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/banus" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/banutan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/banutan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/banutan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/banutan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/banutan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/banutan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/banutan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/banutan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/bulaklakan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/bulaklakan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/bulaklakan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/bulaklakan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/bulaklakan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/bulaklakan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/bulaklakan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/bulaklakan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/buong-lupa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/buong-lupa" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/buong-lupa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/buong-lupa" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/buong-lupa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/buong-lupa" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/buong-lupa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/buong-lupa" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/gaudencio-antonino</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/gaudencio-antonino" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/gaudencio-antonino" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/gaudencio-antonino" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/gaudencio-antonino</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/gaudencio-antonino" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/gaudencio-antonino" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/gaudencio-antonino" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/guimbonan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/guimbonan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/guimbonan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/guimbonan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/guimbonan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/guimbonan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/guimbonan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/guimbonan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/kawit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/kawit" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/kawit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/kawit" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/kawit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/kawit" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/kawit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/kawit" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/lucio-laurel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/lucio-laurel" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/lucio-laurel" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/lucio-laurel" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/lucio-laurel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/lucio-laurel" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/lucio-laurel" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/lucio-laurel" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/macario-adriatico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/macario-adriatico" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/macario-adriatico" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/macario-adriatico" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/macario-adriatico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/macario-adriatico" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/macario-adriatico" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/macario-adriatico" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/malamig</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/malamig" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/malamig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/malamig" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/malamig</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/malamig" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/malamig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/malamig" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/malayong</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/malayong" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/malayong" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/malayong" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/malayong</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/malayong" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/malayong" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/malayong" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/maligaya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/maligaya" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/maligaya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/maligaya" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/maligaya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/maligaya" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/maligaya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/maligaya" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/malubay</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/malubay" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/malubay" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/malubay" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/malubay</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/malubay" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/malubay" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/malubay" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/manguyang</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/manguyang" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/manguyang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/manguyang" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/manguyang</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/manguyang" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/manguyang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/manguyang" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/maragooc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/maragooc" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/maragooc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/maragooc" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/maragooc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/maragooc" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/maragooc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/maragooc" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/mirayan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/mirayan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/mirayan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/mirayan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/mirayan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/mirayan" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/mirayan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/mirayan" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/narra</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/narra" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/narra" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/narra" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/narra</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/narra" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/narra" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/narra" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/papandungin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/papandungin" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/papandungin" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/papandungin" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/papandungin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/papandungin" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/papandungin" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/papandungin" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/san-antonio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/san-antonio" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/san-antonio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/san-antonio" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/san-antonio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/san-antonio" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/san-antonio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/san-antonio" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/santa-maria</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/santa-maria" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/santa-maria" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/santa-maria" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/santa-maria</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/santa-maria" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/santa-maria" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/santa-maria" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/santa-theresa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/santa-theresa" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/santa-theresa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/santa-theresa" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/santa-theresa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/santa-theresa" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/santa-theresa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/santa-theresa" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/government/barangays/tambong</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/tambong" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/tambong" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/tambong" />
+  </url>
+  <url>
+    <loc>https://bettergloria.org/tl/government/barangays/tambong</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bettergloria.org/government/barangays/tambong" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bettergloria.org/tl/government/barangays/tambong" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bettergloria.org/government/barangays/tambong" />
+  </url>
 </urlset>

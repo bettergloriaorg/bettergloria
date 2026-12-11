@@ -26,5 +26,9 @@
   "barangays.title": "Barangays of Gloria, Oriental Mindoro | BetterGloria.org",
   "barangays.description": "All 27 barangays of Gloria with their 2024 populations, former names and a map. Find your barangay by name, sitio or purok.",
   "barangays.ogTitle": "Barangays of Gloria, Oriental Mindoro",
-  "barangays.ogDescription": "Find your barangay among Gloria's 27, with population, former names and a map."
+  "barangays.ogDescription": "Find your barangay among Gloria's 27, with population, former names and a map.",
+  "barangay.title": "Barangay {name}, Gloria, Oriental Mindoro | BetterGloria.org",
+  "barangay.description": "Barangay {name} in Gloria, Oriental Mindoro: population, officials, nearby schools and health center, hazard levels and maps, and land values, each with its source.",
+  "barangay.ogTitle": "Barangay {name}, Gloria, Oriental Mindoro",
+  "barangay.ogDescription": "Population, officials, nearby facilities and hazards for Barangay {name}, with sources."
 }

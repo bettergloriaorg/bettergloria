@@ -174,5 +174,13 @@
   "sources.checked": {
     "text": "Huling sinuri noong {date}.",
     "source": "ba0d30a6"
+  },
+  "map.forest": {
+    "text": "Forest land (not part of a barangay)",
+    "source": ""
+  },
+  "map.forestNote": {
+    "text": "The shaded area is forest land, which the government administers separately from the barangays.",
+    "source": ""
   }
 }

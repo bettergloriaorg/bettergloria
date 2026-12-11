@@ -1,0 +1,329 @@
+{
+  "description": "Hand-written text for each barangay page. Unlike src/data/barangays/*.json, which npm run data:build regenerates (so hand edits there are overwritten), this file is never overwritten. Add plain-text paragraphs under \"living\" (shown at the end of 'Living in {name}') and \"history\" (shown in 'History and places'). Give each section a short \"source\" (who or what the text is based on) and a \"checked\" date (YYYY-MM-DD); the page shows both. Leave \"paragraphs\" empty to show nothing. Tourist spots will get their own section later.",
+  "barangays": {
+    "agos": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "agsalin": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "alma-villa": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "andres-bonifacio": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "balete": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "banus": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "banutan": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "bulaklakan": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "buong-lupa": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "gaudencio-antonino": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "guimbonan": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "kawit": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "lucio-laurel": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "macario-adriatico": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "malamig": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "malayong": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "maligaya": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "malubay": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "manguyang": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "maragooc": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "mirayan": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "narra": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "papandungin": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "san-antonio": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "santa-maria": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "santa-theresa": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    },
+    "tambong": {
+      "living": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      },
+      "history": {
+        "paragraphs": [],
+        "source": null,
+        "checked": null
+      }
+    }
+  }
+}

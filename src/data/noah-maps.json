@@ -1,0 +1,277 @@
+{
+  "description": "Barangays that get the interactive Project NOAH hazard map, and the tile file for each. A barangay not listed here keeps the static map (src/data/hazard-maps.json). The file is one slice covering the whole town (zoom 11 to 14), shared by every barangay; it is a slice of the NOAH PMTiles archive cut with `pmtiles extract` (see handover/HANDOVER.md for the exact command). To switch on another barangay, add its slice here.",
+  "source": "Project NOAH (DOST), with PAGASA and UP NIGS, via BetterGov open data (dataset 22), ODbL",
+  "sliceFetched": "2026-12-11",
+  "maps": {
+    "agos": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4211,
+        12.9625,
+        121.4563,
+        12.9821
+      ]
+    },
+    "agsalin": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.46,
+        12.8769,
+        121.4855,
+        12.8899
+      ]
+    },
+    "alma-villa": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4324,
+        12.9485,
+        121.458,
+        12.9668
+      ]
+    },
+    "andres-bonifacio": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4473,
+        12.9571,
+        121.4678,
+        12.977
+      ]
+    },
+    "balete": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4564,
+        12.9226,
+        121.4959,
+        12.9449
+      ]
+    },
+    "banus": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4308,
+        12.8778,
+        121.4635,
+        12.8964
+      ]
+    },
+    "banutan": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4195,
+        12.9108,
+        121.4455,
+        12.9252
+      ]
+    },
+    "bulaklakan": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4669,
+        12.9755,
+        121.4914,
+        12.9882
+      ]
+    },
+    "buong-lupa": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.32,
+        12.918,
+        121.3873,
+        12.9753
+      ]
+    },
+    "gaudencio-antonino": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4439,
+        12.903,
+        121.4681,
+        12.92
+      ]
+    },
+    "guimbonan": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4669,
+        12.9008,
+        121.4846,
+        12.9144
+      ]
+    },
+    "kawit": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4542,
+        12.9519,
+        121.4965,
+        12.9661
+      ]
+    },
+    "lucio-laurel": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4431,
+        12.9134,
+        121.4719,
+        12.9353
+      ]
+    },
+    "macario-adriatico": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4162,
+        12.9336,
+        121.4489,
+        12.9528
+      ]
+    },
+    "malamig": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.376,
+        12.9434,
+        121.4342,
+        12.9744
+      ]
+    },
+    "malayong": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4195,
+        12.9234,
+        121.446,
+        12.9368
+      ]
+    },
+    "maligaya": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4597,
+        12.96,
+        121.4836,
+        12.9757
+      ]
+    },
+    "malubay": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.3915,
+        12.9302,
+        121.4201,
+        12.9493
+      ]
+    },
+    "manguyang": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.3345,
+        12.882,
+        121.4366,
+        12.9388
+      ]
+    },
+    "maragooc": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4603,
+        12.8869,
+        121.4834,
+        12.9045
+      ]
+    },
+    "mirayan": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.3382,
+        12.9142,
+        121.4002,
+        12.9627
+      ]
+    },
+    "narra": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4483,
+        12.9366,
+        121.4874,
+        12.9581
+      ]
+    },
+    "papandungin": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4311,
+        12.9314,
+        121.4572,
+        12.9446
+      ]
+    },
+    "san-antonio": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4811,
+        12.9292,
+        121.4987,
+        12.9542
+      ]
+    },
+    "santa-maria": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4303,
+        12.8873,
+        121.4625,
+        12.9121
+      ]
+    },
+    "santa-theresa": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4693,
+        12.9094,
+        121.4915,
+        12.9296
+      ]
+    },
+    "tambong": {
+      "file": "/maps/noah/gloria.pmtiles",
+      "sizeMiB": 12.6,
+      "bounds": [
+        121.4803,
+        12.9614,
+        121.4951,
+        12.9804
+      ]
+    }
+  }
+}

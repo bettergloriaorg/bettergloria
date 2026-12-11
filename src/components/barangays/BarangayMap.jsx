@@ -12,9 +12,10 @@ import { useRef, useState } from "react";
 import geo from "../../data/geo/gloria-barangays.json";
 import { LocalLink as Link } from "../ui/LocalLink.jsx";
 
-export default function BarangayMap({ barangays, matching, active, onActive, linkTo }) {
+export default function BarangayMap({ barangays, matching, active, onActive, linkTo, forestLabel }) {
   const boxRef = useRef(null);
   const [pointer, setPointer] = useState(null); // where the name label sits
+  const [overForest, setOverForest] = useState(false); // pointing at the forest land
   const bySlug = new Map(barangays.map((b) => [b.psgc, b]));
   const filtering = matching.size < barangays.length;
   const activeBarangay = barangays.find((b) => b.slug === active);
@@ -34,8 +35,21 @@ export default function BarangayMap({ barangays, matching, active, onActive, lin
         onMouseLeave={() => {
           onActive(null);
           setPointer(null);
+          setOverForest(false);
         }}
       >
+        {/* The forest land is not a barangay: it has its own look and is never a link. */}
+        <path
+          d={geo.forest.path}
+          fillRule={geo.fillRule}
+          className="brgy-map__forest"
+          onMouseEnter={() => {
+            onActive(null);
+            setOverForest(true);
+          }}
+          onMouseMove={track}
+          onMouseLeave={() => setOverForest(false)}
+        />
         {Object.entries(geo.paths).map(([psgc, d]) => {
           const b = bySlug.get(psgc);
           if (!b) return null;
@@ -47,7 +61,10 @@ export default function BarangayMap({ barangays, matching, active, onActive, lin
                 "brgy-map__shape" +
                 (filtering && !matching.has(b.slug) ? " is-dim" : "")
               }
-              onMouseEnter={() => onActive(b.slug)}
+              onMouseEnter={() => {
+                onActive(b.slug);
+                setOverForest(false);
+              }}
               onMouseMove={track}
               onClick={() => onActive(b.slug)}
             />
@@ -71,6 +88,11 @@ export default function BarangayMap({ barangays, matching, active, onActive, lin
           />
         )}
       </svg>
+      {overForest && pointer && (
+        <span className="brgy-map__label brgy-map__label--forest" style={{ left: pointer.x, top: pointer.y }}>
+          {forestLabel}
+        </span>
+      )}
       {activeBarangay && pointer && (
         <span className="brgy-map__label" style={{ left: pointer.x, top: pointer.y }}>
           {activeBarangay.name}

@@ -10,7 +10,6 @@
 // Tagalog text is reviewed. Until then a Tagalog visitor sees English, marked
 // lang="en", and the page's search address stays the English one.
 
-import { useEffect, useState } from "react";
 import Seo from "../components/layout/Seo.jsx";
 import NodeBand from "../components/home/NodeBand.jsx";
 import Hotlines from "../components/home/Hotlines.jsx";
@@ -19,6 +18,7 @@ import { LocalLink as Link } from "../components/ui/LocalLink.jsx";
 import ExternalLink from "../components/ui/ExternalLink.jsx";
 import Icon from "../components/ui/Icon.jsx";
 import { T, useT, useRich, useLang } from "../lib/I18n.jsx";
+import { useCurrentSection } from "../lib/useCurrentSection.js";
 import { formatCheckDate } from "../lib/hotlines.js";
 import { PAGE_PATHS } from "../routes.js";
 import history from "../data/history.json";
@@ -46,41 +46,11 @@ const sections = [
   ["sources", "history.sources.heading"],
 ];
 
-// Tells which section the reader is in, for the "On this page" list. A section
-// counts as current while it overlaps the top third of the window; the last
-// section counts once the reader reaches the bottom of the page.
-function useCurrentSection() {
-  const [current, setCurrent] = useState(sections[0][0]);
-
-  useEffect(() => {
-    const update = () => {
-      const bottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
-      if (bottom) return setCurrent(sections[sections.length - 1][0]);
-      const line = window.innerHeight / 3;
-      let found = sections[0][0];
-      for (const [id] of sections) {
-        const el = document.getElementById(id);
-        if (el && el.getBoundingClientRect().top <= line) found = id;
-      }
-      setCurrent(found);
-    };
-    update();
-    window.addEventListener("scroll", update, { passive: true });
-    window.addEventListener("resize", update);
-    return () => {
-      window.removeEventListener("scroll", update);
-      window.removeEventListener("resize", update);
-    };
-  }, []);
-
-  return current;
-}
-
 export default function History() {
   const t = useT();
   const lang = useLang();
   const { rich } = useRich();
-  const current = useCurrentSection();
+  const current = useCurrentSection(sections.map(([id]) => id));
 
   return (
     <>

@@ -110,5 +110,21 @@
   "barangays.ogDescription": {
     "text": "Hanapin ang inyong barangay sa 27 ng Gloria, kasama ang populasyon, dating pangalan at mapa.",
     "source": "83dd6233"
+  },
+  "barangay.title": {
+    "text": "Barangay {name}, Gloria, Oriental Mindoro | BetterGloria.org",
+    "source": ""
+  },
+  "barangay.description": {
+    "text": "Barangay {name} in Gloria, Oriental Mindoro: population, officials, nearby schools and health center, hazard levels and maps, and land values, each with its source.",
+    "source": ""
+  },
+  "barangay.ogTitle": {
+    "text": "Barangay {name}, Gloria, Oriental Mindoro",
+    "source": ""
+  },
+  "barangay.ogDescription": {
+    "text": "Population, officials, nearby facilities and hazards for Barangay {name}, with sources.",
+    "source": ""
   }
 }

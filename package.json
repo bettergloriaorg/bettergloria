@@ -7,6 +7,8 @@
     "dev": "vite",
     "data:build": "node scripts/build-data.mjs",
     "geo:build": "node scripts/build-geo.mjs",
+    "hazard-maps:build": "node scripts/build-hazard-maps.mjs",
+    "noah-summary:build": "node scripts/build-noah-summary.mjs",
     "build": "npm run data:build && vite build && node scripts/make-route-files.mjs",
     "preview": "vite preview",
     "translations:sync": "node scripts/translations.mjs sync",
@@ -14,13 +16,17 @@
     "translations:approve": "node scripts/translations.mjs approve"
   },
   "dependencies": {
+    "maplibre-gl": "^6.22.0",
+    "pmtiles": "^4.5.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.26.2"
   },
   "devDependencies": {
+    "@mapbox/vector-tile": "^2.0.4",
     "@vitejs/plugin-react": "^4.3.1",
     "exceljs": "^4.4.0",
+    "pbf": "^4.0.1",
     "vite": "^5.4.8"
   }
 }

@@ -22,7 +22,7 @@
   "list.label": "Barangays, A to Z",
   "list.people": "{count} people",
   "list.formerly": "Formerly {name}",
-  "map.caption": "Hover a name or a shape to find it on the map. Boundaries from PSA PSGC files, simplified. Approximate, not for legal or survey use.",
+  "map.caption": "Hover a name or a shape to find it on the map. Boundaries from NAMRIA and PSA, published by OCHA Philippines. Approximate, not for legal or survey use; the outlines of the upland barangays are especially rough.",
   "table.caption": "Barangays of Gloria, with population from the {year} census.",
   "table.region": "Table of barangays",
   "table.name": "Barangay",
@@ -41,6 +41,8 @@
   "sort.high": "highest first",
   "sort.status": "Sorted by {column}, {order}.",
   "sort.hint": "Select a column heading to sort by it.",
-  "sources": "Sources: PSA 2024 Census of Population; boundaries from philippines-json-maps (PSGC).",
-  "sources.checked": "Last checked {date}."
+  "sources": "Sources: PSA 2024 Census of Population; boundaries from NAMRIA and PSA, published by OCHA Philippines on the Humanitarian Data Exchange (CC BY-IGO).",
+  "sources.checked": "Last checked {date}.",
+  "map.forest": "Forest land (not part of a barangay)",
+  "map.forestNote": "The shaded area is forest land, which the government administers separately from the barangays."
 }

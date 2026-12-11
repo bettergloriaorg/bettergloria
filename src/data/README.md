@@ -107,34 +107,70 @@ the note wording in that style when you refresh.
 
 ## Boundary map
 
-`geo/gloria-barangays.json` comes from a separate script, because the boundaries
-almost never change:
+`geo/gloria-barangays.json` (flat SVG paths for the pages) and
+`public/maps/gloria-boundaries.geojson` (the same shapes for the interactive hazard
+map) come from a separate script, because the boundaries almost never change:
 
 ```
 npm run data:build   # first: the map is checked against the barangay list
 npm run geo:build
 ```
 
-It downloads one file from
-[faeldon/philippines-json-maps](https://github.com/faeldon/philippines-json-maps)
-(2023-4q release, medres, `bgysubmuns-municity-1705206000`), pinned to one exact
-commit, and saves it in `data/source/geo/` with the license. Later runs use the
-saved copy. License: MIT, Copyright (c) James Faeldon.
+The script works offline. It reads two small files saved in `data/source/geo/`,
+extracted from the official NAMRIA and PSA administrative boundaries (2023) as
+published by OCHA Philippines on the Humanitarian Data Exchange
+([data.humdata.org/dataset/cod-ab-phl](https://data.humdata.org/dataset/cod-ab-phl)):
+`ocha-namria-gloria-adm4.geojson` (the barangays) and
+`ocha-namria-gloria-adm3.geojson` (the whole-town outline). **License: CC BY-IGO**,
+which requires crediting the source ("NAMRIA and PSA, published by OCHA Philippines
+on HDX") wherever the shapes are shown. These are the original, unsimplified
+shapes; the script only rounds coordinates to 5 decimals (about 1 m).
 
-The repo already reduced this file to about 1% of the original points, so the
-shapes are rough polygons. The script projects them flat and rounds to 0.1 units; it
-removes nothing more. The total is 1.9 KB. If the shapes look too crude, the same
-release has a `hires` file (10% of the points); switch the file path in
-`scripts/build-geo.mjs`. The Gloria file is identical in the repo's newer PSGC 3Q
-2026 folder. The shapes add up to about 166 km², against the town's official
-245.52 km², so they are approximate and must not be used for legal or survey purposes.
+**Forest land.** The file has 28 features: the 27 barangays plus
+`1705206901`, "Forest Land under Jurisdiction of Gloria" (about 89.8 km²). It is
+not a barangay. It is the upland the government administers as forest. The
+barangays (166.4 km²) plus the forest land add up to the town outline (256.2 km²),
+and the script fails if they do not. The paths file keeps the forest under its own
+`forest` key (never in `paths`, which holds only the 27 barangays), and the maps
+draw it as a separate, dashed, tinted area labeled "Forest land (not part of a
+barangay)".
+
+The upland barangays (Manguyang, Buong Lupa, Mirayan) have only 12 to 25 points in
+the source itself, so their outlines are rough, and every map says so. Do not show a
+per-barangay area (km²) unless it has been checked: the area columns in the
+workbook's Geography tab, and its "bordered by (boundary file)" lists, came from the
+older faeldon/philippines-json-maps file and have not been recomputed from these
+shapes. The old files in `data/source/geo/` (`bgysubmuns-*`, `gloria-town-*`, MIT
+license) are no longer used.
 
 ## Hazard maps
 
-`public/maps/narra-flood.png` is a sample hazard map for the Narra page, to design
-against. The finished build should fetch one map per barangay from the GeoRiskPH
-MGB Flood MapServer export: a bounding box around each barangay, in EPSG:3857
-(Web Mercator), saved as an image next to the sample. That fetch is not built yet.
-Each map is also one point-in-time picture from a government source, so it carries
-that source and its date like any other record.
+Two kinds, side by side:
 
+**Static pictures (all 27 barangays).** `npm run hazard-maps:build` downloads one
+flood and one rain-induced landslide image per barangay from the GeoRiskPH MGB
+services into `public/maps/hazards/` and writes `hazard-maps.json` (where each image
+sits in the boundary drawing, and the fetch date). The images are committed;
+ordinary builds do not need the network. Run it again after `geo:build` changes the
+shapes (`-- --force` refetches everything).
+
+**Interactive map (Narra so far).** `noah-maps.json` lists the barangays that get the
+MapLibre map built from Project NOAH data, and the tile file for each. A tile file is
+a slice of BetterGov's NOAH archive (dataset 22, ODbL, one 5 GB PMTiles file on
+Hugging Face), cut with the `pmtiles` command-line tool (`brew install pmtiles`).
+The whole-town slice (12.6 MiB, zoom 11 to 14, shared by all 27 barangays; each barangay's bounds are in `noah-maps.json`):
+
+```
+pmtiles extract https://huggingface.co/datasets/bettergovph/project-noah-hazard-maps/resolve/main/PMTiles/noah_hazard_maps.pmtiles \
+  public/maps/noah/gloria.pmtiles --bbox=121.23,12.86,121.51,13.00 --minzoom=11 --maxzoom=14
+```
+
+Sizes measured Dec 11, 2026 (all nine layers): the whole town at zoom 11 to 14 is
+12.6 MiB; at zoom 10 or lower the files grow past 25 MiB, which Cloudflare Pages
+rejects. Any slice published here must be shared under the ODbL, and the page
+links to it.
+
+## Basemap and hazard summary
+
+- Street map slice: `pmtiles extract https://build.protomaps.com/20261210.pmtiles public/maps/basemap/gloria.pmtiles --bbox=121.23,12.86,121.51,13.00 --maxzoom=15` (OpenStreetMap, ODbL).
+- Percent of each barangay at each hazard level: `npm run noah-summary:build` writes `src/data/noah-summary.json`.

@@ -12,6 +12,10 @@
       "population2024": 1164,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9757,
+        "lng": 121.4456
+      },
       "sitiosPuroks": null
     },
     {
@@ -21,6 +25,10 @@
       "population2024": 764,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.8832,
+        "lng": 121.4717
+      },
       "sitiosPuroks": null
     },
     {
@@ -30,6 +38,10 @@
       "population2024": 1578,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9616,
+        "lng": 121.4384
+      },
       "sitiosPuroks": null
     },
     {
@@ -39,6 +51,10 @@
       "population2024": 1744,
       "formerName": "Batingan",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9649,
+        "lng": 121.4552
+      },
       "sitiosPuroks": null
     },
     {
@@ -48,6 +64,10 @@
       "population2024": 2787,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9361,
+        "lng": 121.4717
+      },
       "sitiosPuroks": null
     },
     {
@@ -57,6 +77,10 @@
       "population2024": 2636,
       "formerName": null,
       "urbanRural": "urban",
+      "coordinates": {
+        "lat": 12.8863,
+        "lng": 121.4491
+      },
       "sitiosPuroks": null
     },
     {
@@ -66,6 +90,10 @@
       "population2024": 1145,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9167,
+        "lng": 121.4395
+      },
       "sitiosPuroks": null
     },
     {
@@ -75,6 +103,10 @@
       "population2024": 1273,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9808,
+        "lng": 121.4782
+      },
       "sitiosPuroks": null
     },
     {
@@ -84,6 +116,10 @@
       "population2024": 1414,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9467,
+        "lng": 121.3416
+      },
       "sitiosPuroks": null
     },
     {
@@ -93,6 +129,10 @@
       "population2024": 1876,
       "formerName": "Tinalunan",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9103,
+        "lng": 121.4622
+      },
       "sitiosPuroks": null
     },
     {
@@ -102,6 +142,10 @@
       "population2024": 1273,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9076,
+        "lng": 121.4756
+      },
       "sitiosPuroks": null
     },
     {
@@ -111,6 +155,10 @@
       "population2024": 2438,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9599,
+        "lng": 121.4775
+      },
       "sitiosPuroks": null
     },
     {
@@ -120,6 +168,10 @@
       "population2024": 2589,
       "formerName": "Calamundingan",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9229,
+        "lng": 121.4673
+      },
       "sitiosPuroks": [
         {
           "type": "purok",
@@ -165,6 +217,10 @@
       "population2024": 1144,
       "formerName": "Tubag",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.943,
+        "lng": 121.4259
+      },
       "sitiosPuroks": null
     },
     {
@@ -174,6 +230,10 @@
       "population2024": 3286,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9575,
+        "lng": 121.4196
+      },
       "sitiosPuroks": null
     },
     {
@@ -183,6 +243,10 @@
       "population2024": 1237,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9278,
+        "lng": 121.4342
+      },
       "sitiosPuroks": null
     },
     {
@@ -192,6 +256,10 @@
       "population2024": 3282,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9723,
+        "lng": 121.4779
+      },
       "sitiosPuroks": null
     },
     {
@@ -201,6 +269,10 @@
       "population2024": 1265,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9396,
+        "lng": 121.4062
+      },
       "sitiosPuroks": null
     },
     {
@@ -210,6 +282,10 @@
       "population2024": 1942,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9071,
+        "lng": 121.4278
+      },
       "sitiosPuroks": null
     },
     {
@@ -219,6 +295,10 @@
       "population2024": 1877,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.8958,
+        "lng": 121.4714
+      },
       "sitiosPuroks": null
     },
     {
@@ -228,6 +308,10 @@
       "population2024": 1552,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.939,
+        "lng": 121.3827
+      },
       "sitiosPuroks": null
     },
     {
@@ -237,6 +321,10 @@
       "population2024": 3298,
       "formerName": "Malusak",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9533,
+        "lng": 121.4773
+      },
       "sitiosPuroks": null
     },
     {
@@ -246,6 +334,10 @@
       "population2024": 1090,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.939,
+        "lng": 121.4463
+      },
       "sitiosPuroks": null
     },
     {
@@ -255,6 +347,10 @@
       "population2024": 1405,
       "formerName": "Dalagan",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9483,
+        "lng": 121.4884
+      },
       "sitiosPuroks": null
     },
     {
@@ -264,6 +360,10 @@
       "population2024": 2300,
       "formerName": "Bulbugan",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.8993,
+        "lng": 121.4577
+      },
       "sitiosPuroks": null
     },
     {
@@ -273,6 +373,10 @@
       "population2024": 2417,
       "formerName": "Langang",
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9152,
+        "lng": 121.4815
+      },
       "sitiosPuroks": null
     },
     {
@@ -282,6 +386,10 @@
       "population2024": 3520,
       "formerName": null,
       "urbanRural": "rural",
+      "coordinates": {
+        "lat": 12.9715,
+        "lng": 121.4866
+      },
       "sitiosPuroks": null
     }
   ]

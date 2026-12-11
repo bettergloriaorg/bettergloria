@@ -1,0 +1,946 @@
+{
+  "crumb.government": {
+    "text": "Pamahalaan",
+    "source": "7f5ea176"
+  },
+  "crumb.barangays": {
+    "text": "Mga Barangay",
+    "source": "e2af38cd"
+  },
+  "title": {
+    "text": "Barangay {name}",
+    "source": ""
+  },
+  "summary": {
+    "text": "{population} na populasyon noong {year} senso.",
+    "source": "1323df99"
+  },
+  "summary.former": {
+    "text": "Dating tinatawag na {name}.",
+    "source": "b03f2215"
+  },
+  "toc.label": {
+    "text": "Sa pahinang ito",
+    "source": "01e78f47"
+  },
+  "back": {
+    "text": "Lahat ng Barangay",
+    "source": "aa64de6e"
+  },
+  "checked": {
+    "text": "Huling sinuri noong {date}",
+    "source": "2a108cac"
+  },
+  "none": {
+    "text": "Wala",
+    "source": "304ff7fb"
+  },
+  "notListed": {
+    "text": "Walang nailista",
+    "source": "49da925b"
+  },
+  "notYetVerified": {
+    "text": "Hindi pa kumpirmado",
+    "source": "3e8dfbd0"
+  },
+  "notYetConfirmed": {
+    "text": "Hindi pa kumpirmado",
+    "source": "1d1f8d9d"
+  },
+  "dash.note": {
+    "text": "A dash means there is nothing to show: the barangay has no such record, or our sources do not list one.",
+    "source": ""
+  },
+  "living.heading": {
+    "text": "Living in {name}",
+    "source": ""
+  },
+  "living.location": {
+    "text": "{name} is about {km} km {direction} of the town center in Maligaya, measured in a straight line between the two barangay center points.",
+    "source": ""
+  },
+  "living.locationCenter": {
+    "text": "{name} is the town center of Gloria, where the Municipal Hall is.",
+    "source": ""
+  },
+  "living.people": {
+    "text": "About {people} people live here. Its population {verb} {rate} a year since 2020, compared with {town} a year for Gloria as a whole.",
+    "source": ""
+  },
+  "living.verb.grew": {
+    "text": "grew",
+    "source": ""
+  },
+  "living.verb.fell": {
+    "text": "fell",
+    "source": ""
+  },
+  "living.note": {
+    "text": "Written from census, location and hazard data.",
+    "source": "b28d1fe7"
+  },
+  "direction.north": {
+    "text": "north",
+    "source": ""
+  },
+  "direction.northeast": {
+    "text": "northeast",
+    "source": ""
+  },
+  "direction.east": {
+    "text": "east",
+    "source": ""
+  },
+  "direction.southeast": {
+    "text": "southeast",
+    "source": ""
+  },
+  "direction.south": {
+    "text": "south",
+    "source": ""
+  },
+  "direction.southwest": {
+    "text": "southwest",
+    "source": ""
+  },
+  "direction.west": {
+    "text": "west",
+    "source": ""
+  },
+  "direction.northwest": {
+    "text": "northwest",
+    "source": ""
+  },
+  "where.heading": {
+    "text": "Where it is",
+    "source": ""
+  },
+  "where.caption": {
+    "text": "{name}, highlighted, is one of Gloria’s 27 barangays. Boundaries are approximate and not for legal or survey use.",
+    "source": "f449dbd0"
+  },
+  "where.bordered": {
+    "text": "Bordered by {list}.",
+    "source": ""
+  },
+  "where.otherTowns": {
+    "text": "Across the town line: {list}.",
+    "source": ""
+  },
+  "where.map": {
+    "text": "Open in OpenStreetMap",
+    "source": ""
+  },
+  "where.mapLabel": {
+    "text": "Map of Gloria with {name} highlighted",
+    "source": ""
+  },
+  "nearby.heading": {
+    "text": "What is nearby",
+    "source": ""
+  },
+  "nearby.intro": {
+    "text": "Nearest public schools and health facility to the barangay’s center point.",
+    "source": ""
+  },
+  "nearby.elementarySchool": {
+    "text": "Elementary school",
+    "source": ""
+  },
+  "nearby.highSchool": {
+    "text": "High school",
+    "source": ""
+  },
+  "nearby.healthFacility": {
+    "text": "Health",
+    "source": ""
+  },
+  "nearby.source": {
+    "text": "Source: HazardHunterPH, using DepEd and DOH records. Day care and evacuation centers are not listed yet.",
+    "source": ""
+  },
+  "hazards.heading": {
+    "text": "Hazards",
+    "source": ""
+  },
+  "hazards.intro": {
+    "text": "Hazard levels from HazardHunterPH at one point in the barangay, checked {date}. Check the source for your exact spot.",
+    "source": ""
+  },
+  "hazards.map.title": {
+    "text": "Susceptibility map: {name} and its neighbors",
+    "source": ""
+  },
+  "hazards.map.switch": {
+    "text": "Map layer",
+    "source": ""
+  },
+  "hazards.map.flood": {
+    "text": "Flood",
+    "source": ""
+  },
+  "hazards.map.landslide": {
+    "text": "Rain-induced landslide",
+    "source": ""
+  },
+  "hazards.map.alt": {
+    "text": "{layer} susceptibility map of {name} and its neighbors. The table below gives the hazard levels in words.",
+    "source": ""
+  },
+  "hazards.map.legend.flood": {
+    "text": "Flood susceptibility",
+    "source": ""
+  },
+  "hazards.map.legend.landslide": {
+    "text": "Rain-induced landslide susceptibility",
+    "source": ""
+  },
+  "hazards.map.low": {
+    "text": "Low",
+    "source": ""
+  },
+  "hazards.map.moderate": {
+    "text": "Moderate",
+    "source": ""
+  },
+  "hazards.map.high": {
+    "text": "High",
+    "source": ""
+  },
+  "hazards.map.veryHigh": {
+    "text": "Very high",
+    "source": ""
+  },
+  "hazards.map.debris": {
+    "text": "Debris flow zone",
+    "source": ""
+  },
+  "hazards.map.note": {
+    "text": "Colors show where the Mines and Geosciences Bureau (MGB) mapped susceptibility. An area with no color has no mapped zone in this data set, which does not mean it is safe. The table below is for one point only, so it can differ from the map. Source: MGB 1:10,000 susceptibility maps, via GeoRiskPH, fetched {date}. Approximate; not for legal use.",
+    "source": ""
+  },
+  "hazards.table.hazard": {
+    "text": "Hazard",
+    "source": ""
+  },
+  "hazards.table.level": {
+    "text": "Level",
+    "source": ""
+  },
+  "hazards.table.caption": {
+    "text": "Hazard levels for {name}",
+    "source": ""
+  },
+  "hazards.item.groundShaking": {
+    "text": "Ground shaking",
+    "source": ""
+  },
+  "hazards.item.liquefaction": {
+    "text": "Liquefaction",
+    "source": ""
+  },
+  "hazards.item.ashfall": {
+    "text": "Ashfall",
+    "source": ""
+  },
+  "hazards.item.rainInducedLandslide": {
+    "text": "Rain-induced landslide",
+    "source": ""
+  },
+  "hazards.item.groundRupture": {
+    "text": "Ground rupture",
+    "source": ""
+  },
+  "hazards.item.flood": {
+    "text": "Flood",
+    "source": ""
+  },
+  "hazards.item.stormSurge": {
+    "text": "Storm surge",
+    "source": ""
+  },
+  "hazards.item.tsunami": {
+    "text": "Tsunami",
+    "source": ""
+  },
+  "hazards.fault": {
+    "text": "Nearest active fault: {fault}.",
+    "source": ""
+  },
+  "hazards.report": {
+    "text": "Full hazard report for this point (PDF)",
+    "source": ""
+  },
+  "hazards.notReported": {
+    "text": "Not reported means HazardHunterPH showed no result for this hazard at the point. It does not mean the hazard is absent.",
+    "source": ""
+  },
+  "people.heading": {
+    "text": "Who lives here",
+    "source": ""
+  },
+  "people.chart.title": {
+    "text": "Population by census, {first} to {last}",
+    "source": ""
+  },
+  "people.chart.summary": {
+    "text": "Line chart of {name}’s population: {first} people in {firstYear}, {last} in {lastYear}. The table view lists every census.",
+    "source": ""
+  },
+  "people.table.year": {
+    "text": "Year",
+    "source": ""
+  },
+  "people.table.population": {
+    "text": "Population",
+    "source": ""
+  },
+  "people.text": {
+    "text": "{name} {verb} from {first} people in {firstYear} to {last} in {lastYear}. It {change} {amount} people since {sinceYear}, about {rate} a year, while Gloria’s population {townVerb} {town} a year.",
+    "source": ""
+  },
+  "people.verb.grew": {
+    "text": "grew",
+    "source": ""
+  },
+  "people.verb.fell": {
+    "text": "fell",
+    "source": ""
+  },
+  "people.change.added": {
+    "text": "added",
+    "source": ""
+  },
+  "people.change.lost": {
+    "text": "lost",
+    "source": ""
+  },
+  "people.source": {
+    "text": "Source: PSA censuses; 1990 to 2020 via PhilAtlas, 2024 from the PSA 2024 census. The years between censuses are uneven, so points are spaced evenly.",
+    "source": ""
+  },
+  "land.heading": {
+    "text": "Land and land values",
+    "source": ""
+  },
+  "land.intro": {
+    "text": "BIR zonal values are the government’s minimum value for taxing land sales, per square meter. They are not selling prices.",
+    "source": ""
+  },
+  "land.table.class": {
+    "text": "Land class",
+    "source": ""
+  },
+  "land.table.here": {
+    "text": "{name} (median)",
+    "source": ""
+  },
+  "land.table.town": {
+    "text": "Gloria (median)",
+    "source": ""
+  },
+  "land.table.caption": {
+    "text": "BIR zonal values per square meter, {name} compared with Gloria",
+    "source": ""
+  },
+  "land.residential": {
+    "text": "Residential",
+    "source": ""
+  },
+  "land.commercial": {
+    "text": "Commercial",
+    "source": ""
+  },
+  "land.agricultural": {
+    "text": "Agricultural",
+    "source": ""
+  },
+  "land.range": {
+    "text": "{median} ({min} to {max})",
+    "source": ""
+  },
+  "land.empty": {
+    "text": "The BIR schedule has no zonal values listed under the name {name}. They may be listed under another spelling, or under a nearby barangay.",
+    "source": ""
+  },
+  "land.note": {
+    "text": "Note: {note}.",
+    "source": ""
+  },
+  "land.source": {
+    "text": "Source: BIR RDO 63 schedule via PlaceCheck. Values are tax values, not market prices.",
+    "source": ""
+  },
+  "services.heading": {
+    "text": "Services at the barangay hall",
+    "source": ""
+  },
+  "services.intro": {
+    "text": "What you can get at the barangay hall, what to bring, and what it costs.",
+    "source": ""
+  },
+  "services.pending": {
+    "text": "Requirements, fee and processing time not yet verified",
+    "source": ""
+  },
+  "services.clearance": {
+    "text": "Barangay clearance",
+    "source": ""
+  },
+  "services.indigency": {
+    "text": "Certificate of indigency",
+    "source": ""
+  },
+  "services.residency": {
+    "text": "Certificate of residency",
+    "source": ""
+  },
+  "services.cedula": {
+    "text": "Community tax certificate (cedula)",
+    "source": ""
+  },
+  "services.business": {
+    "text": "Barangay business clearance",
+    "source": ""
+  },
+  "hall.heading": {
+    "text": "Barangay hall",
+    "source": ""
+  },
+  "hall.address": {
+    "text": "Address",
+    "source": ""
+  },
+  "hall.addressValue": {
+    "text": "Barangay {name}, Gloria, Oriental Mindoro",
+    "source": ""
+  },
+  "hall.hours": {
+    "text": "Office hours",
+    "source": ""
+  },
+  "hall.phone": {
+    "text": "Phone",
+    "source": ""
+  },
+  "hall.missing": {
+    "text": "We don’t have a verified number for this barangay hall yet. If you know it, tell us.",
+    "source": ""
+  },
+  "immunization.heading": {
+    "text": "Immunization schedule",
+    "source": ""
+  },
+  "immunization.intro": {
+    "text": "When and where babies and children in {name} can get routine vaccines. We publish a schedule only after the Gloria Rural Health Unit or the barangay health workers confirm it.",
+    "source": ""
+  },
+  "immunization.where": {
+    "text": "Where",
+    "source": ""
+  },
+  "immunization.day": {
+    "text": "Day and time",
+    "source": ""
+  },
+  "immunization.vaccines": {
+    "text": "Vaccines given",
+    "source": ""
+  },
+  "immunization.bring": {
+    "text": "What to bring",
+    "source": ""
+  },
+  "immunization.confirmedBy": {
+    "text": "Confirmed by",
+    "source": ""
+  },
+  "immunization.note": {
+    "text": "We’re confirming this schedule with the Rural Health Unit. Until then, ask your barangay health worker or the health center.",
+    "source": ""
+  },
+  "immunization.checked": {
+    "text": "Last checked: not yet confirmed",
+    "source": ""
+  },
+  "history.heading": {
+    "text": "History and places",
+    "source": ""
+  },
+  "history.former": {
+    "text": "{name} was called {former} until it was renamed.",
+    "source": ""
+  },
+  "history.noSitios": {
+    "text": "We don’t have a list of sitios and puroks for {name} yet. If you know them, tell us.",
+    "source": ""
+  },
+  "history.sitios": {
+    "text": "Sitios and puroks",
+    "source": ""
+  },
+  "history.sitiosNote": {
+    "text": "This list is not yet confirmed with the barangay hall.",
+    "source": ""
+  },
+  "history.type.sitio": {
+    "text": "Sitio",
+    "source": ""
+  },
+  "history.type.purok": {
+    "text": "Purok",
+    "source": ""
+  },
+  "officials.heading": {
+    "text": "Officials",
+    "source": ""
+  },
+  "officials.intro": {
+    "text": "As listed by the DILG. Officials change after each barangay election.",
+    "source": ""
+  },
+  "officials.punong": {
+    "text": "Punong barangay",
+    "source": ""
+  },
+  "officials.kagawad": {
+    "text": "Barangay kagawad",
+    "source": ""
+  },
+  "officials.sk": {
+    "text": "SK chairperson",
+    "source": ""
+  },
+  "officials.secretary": {
+    "text": "Barangay secretary",
+    "source": ""
+  },
+  "officials.treasurer": {
+    "text": "Barangay treasurer",
+    "source": ""
+  },
+  "officials.missing": {
+    "text": "Not listed by the DILG",
+    "source": ""
+  },
+  "projects.heading": {
+    "text": "Projects in this barangay",
+    "source": ""
+  },
+  "projects.soon": {
+    "text": "Coming soon: projects in this barangay, drawn from the Projects page.",
+    "source": ""
+  },
+  "glance.heading": {
+    "text": "At a glance",
+    "source": ""
+  },
+  "glance.population": {
+    "text": "Population, {year}",
+    "source": ""
+  },
+  "glance.share": {
+    "text": "Share of Gloria’s population",
+    "source": ""
+  },
+  "glance.urbanRural": {
+    "text": "Urban or rural",
+    "source": ""
+  },
+  "glance.urban": {
+    "text": "Urban (PSA classification)",
+    "source": ""
+  },
+  "glance.rural": {
+    "text": "Rural (PSA classification)",
+    "source": ""
+  },
+  "glance.former": {
+    "text": "Former name",
+    "source": ""
+  },
+  "glance.psgc": {
+    "text": "PSGC code",
+    "source": ""
+  },
+  "glance.elevation": {
+    "text": "Elevation at the barangay center",
+    "source": ""
+  },
+  "glance.elevationValue": {
+    "text": "About {m} meters",
+    "source": ""
+  },
+  "glance.sitios": {
+    "text": "Sitios and puroks",
+    "source": ""
+  },
+  "glance.sitiosCount": {
+    "text": "{n} listed, not yet confirmed",
+    "source": ""
+  },
+  "glance.sitiosMissing": {
+    "text": "Not listed yet",
+    "source": ""
+  },
+  "foot.prev": {
+    "text": "Previous barangay",
+    "source": ""
+  },
+  "foot.next": {
+    "text": "Next barangay",
+    "source": ""
+  },
+  "foot.label": {
+    "text": "Other barangays",
+    "source": ""
+  },
+  "people.unit": {
+    "text": "People, in thousands",
+    "source": ""
+  },
+  "noah.failed": {
+    "text": "The interactive map could not be loaded, so a static picture is shown instead.",
+    "source": ""
+  },
+  "noah.loading": {
+    "text": "Loading the hazard map…",
+    "source": ""
+  },
+  "noah.kinds": {
+    "text": "Hazard",
+    "source": ""
+  },
+  "noah.kind.flood": {
+    "text": "Flood",
+    "source": ""
+  },
+  "noah.kind.landslide": {
+    "text": "Landslide",
+    "source": ""
+  },
+  "noah.kind.debris": {
+    "text": "Debris flow",
+    "source": ""
+  },
+  "noah.kind.surge": {
+    "text": "Storm surge",
+    "source": ""
+  },
+  "noah.flood.label": {
+    "text": "Rain scenario",
+    "source": ""
+  },
+  "noah.surge.label": {
+    "text": "Storm surge height",
+    "source": ""
+  },
+  "noah.scenario.5": {
+    "text": "5-year",
+    "source": ""
+  },
+  "noah.scenario.25": {
+    "text": "25-year",
+    "source": ""
+  },
+  "noah.scenario.100": {
+    "text": "100-year",
+    "source": ""
+  },
+  "noah.surge.ssa1": {
+    "text": "2 to 3 m",
+    "source": ""
+  },
+  "noah.surge.ssa2": {
+    "text": "3 to 4 m",
+    "source": ""
+  },
+  "noah.surge.ssa3": {
+    "text": "4 to 5 m",
+    "source": ""
+  },
+  "noah.surge.ssa4": {
+    "text": "Over 5 m",
+    "source": ""
+  },
+  "noah.level.low": {
+    "text": "Low",
+    "source": ""
+  },
+  "noah.level.medium": {
+    "text": "Medium",
+    "source": ""
+  },
+  "noah.level.high": {
+    "text": "High",
+    "source": ""
+  },
+  "noah.legend.flood": {
+    "text": "Flood level",
+    "source": ""
+  },
+  "noah.legend.landslide": {
+    "text": "Landslide susceptibility",
+    "source": ""
+  },
+  "noah.legend.debris": {
+    "text": "Debris flow",
+    "source": ""
+  },
+  "noah.legend.surge": {
+    "text": "Storm surge flood level",
+    "source": ""
+  },
+  "noah.explain.flood": {
+    "text": "Low: up to 0.5 m deep. Medium: 0.5 to 1.5 m. High: more than 1.5 m. A 5-, 25- or 100-year rain is one heavy enough to happen about once in that many years on average; it can happen in any year.",
+    "source": "994cbc8e"
+  },
+  "noah.explain.surge": {
+    "text": "Low: 0.2 to 0.5 m deep. Medium: 0.5 to 1.5 m. High: more than 1.5 m. The height is the storm surge a typhoon could push in, in meters.",
+    "source": "0f2a66b2"
+  },
+  "noah.explain.debris": {
+    "text": "The area a debris flow (a fast mix of mud, rocks and water) or an alluvial fan could reach.",
+    "source": ""
+  },
+  "noah.map.label": {
+    "text": "Interactive hazard map of {name}. Move it with the arrow keys and zoom with plus and minus.",
+    "source": ""
+  },
+  "noah.zoomIn": {
+    "text": "Zoom in",
+    "source": ""
+  },
+  "noah.zoomOut": {
+    "text": "Zoom out",
+    "source": ""
+  },
+  "noah.reset": {
+    "text": "Show all of {name}",
+    "source": ""
+  },
+  "noah.gesture.windows": {
+    "text": "Use Ctrl + scroll to zoom the map",
+    "source": ""
+  },
+  "noah.gesture.mac": {
+    "text": "Use ⌘ + scroll to zoom the map",
+    "source": ""
+  },
+  "noah.gesture.mobile": {
+    "text": "Use two fingers to move the map",
+    "source": ""
+  },
+  "noah.pick.hint": {
+    "text": "Select a spot on the map to see its level in words.",
+    "source": ""
+  },
+  "noah.pick.level": {
+    "text": "At the spot you selected, the {hazard} map shows a level of: {level}.",
+    "source": "34c79a91"
+  },
+  "noah.pick.none": {
+    "text": "At the spot you selected, the {hazard} map shows no mapped area. An area with no color is not the same as safe.",
+    "source": ""
+  },
+  "noah.note": {
+    "text": "Colors show where Project NOAH’s computer models place each hazard; they are not an inspection of the ground. Check with the town MDRRMO and the Mines and Geosciences Bureau before building or buying land. This map and the table below come from different sources and can disagree. Barangay outlines come from a government boundary file and are approximate, especially in the uplands. Hazard data fetched {date}.",
+    "source": ""
+  },
+  "noah.credits": {
+    "text": "Hazard layers: {noah} (DOST), with PAGASA and UP NIGS, through {dataset} open data, under the {odbl}. Terrain: {terrain}. Boundaries: NAMRIA and PSA, published by OCHA Philippines on {hdx} ({ccby}). Map software: {maplibre}.",
+    "source": "aec68680"
+  },
+  "noah.slice": {
+    "text": "The slice of NOAH data used for this map is shared under the ODbL: {file}.",
+    "source": "7a38732e"
+  },
+  "noah.sliceLink": {
+    "text": "download the hazard data for this map ({size} MiB)",
+    "source": "4487007b"
+  },
+  "sources.heading": {
+    "text": "Sources",
+    "source": ""
+  },
+  "sources.intro": {
+    "text": "Where the facts and maps on this page come from.",
+    "source": ""
+  },
+  "sources.population": {
+    "text": "Population: Philippine Statistics Authority censuses (1990 to 2020 as reported by PhilAtlas, 2024 from the PSA 2024 census).",
+    "source": ""
+  },
+  "sources.hazards": {
+    "text": "Hazard levels and the nearest school and health facility: {hazardhunter} (DOST-PHIVOLCS GeoRiskPH).",
+    "source": ""
+  },
+  "sources.noah": {
+    "text": "Interactive hazard map: {noah} (DOST), with PAGASA and UP NIGS, through BetterGov open data (dataset 22), licensed {odbl}.",
+    "source": ""
+  },
+  "sources.mgb": {
+    "text": "Hazard map: Mines and Geosciences Bureau 1:10,000 susceptibility maps, through {georisk}.",
+    "source": ""
+  },
+  "sources.terrain": {
+    "text": "Terrain: {terrain}.",
+    "source": ""
+  },
+  "sources.boundaries": {
+    "text": "Boundaries: NAMRIA and PSA, published by OCHA Philippines on {hdx} ({ccby}). Approximate, not for legal or survey use; the outlines of upland barangays are rough.",
+    "source": ""
+  },
+  "sources.land": {
+    "text": "Land values: Bureau of Internal Revenue RDO 63 schedule, through {placecheck}.",
+    "source": ""
+  },
+  "sources.officials": {
+    "text": "Officials: Department of the Interior and Local Government (DILG) listing.",
+    "source": ""
+  },
+  "notes.source": {
+    "text": "Source: {source}",
+    "source": ""
+  },
+  "hall.links": {
+    "text": "Official website and social media",
+    "source": ""
+  },
+  "hall.hoursTypical": {
+    "text": "Typically 8:00 AM to 5:00 PM, Monday to Friday. Closed on the same national holidays as the Municipal Hall. Hours during the barangay fiesta are not yet confirmed.",
+    "source": ""
+  },
+  "hall.reported": {
+    "text": "The office hours and the patient transport van were reported to us as the same for every barangay. They are not yet confirmed with each barangay hall.",
+    "source": ""
+  },
+  "services.van": {
+    "text": "Patient transport van",
+    "source": ""
+  },
+  "services.van.note": {
+    "text": "Each barangay has a van for taking patients to a health facility. It is an ordinary van, not a fully equipped ambulance: it has no special medical equipment and no medical personnel. How to request it, and any fee, are not yet verified.",
+    "source": "0c376646"
+  },
+  "services.van.emergency": {
+    "text": "In a medical emergency, call the {hotlines} instead.",
+    "source": ""
+  },
+  "services.van.hotlines": {
+    "text": "emergency hotlines",
+    "source": ""
+  },
+  "sources.hall": {
+    "text": "Barangay hall office hours and the patient transport van: reported to us as the same for every barangay; not yet confirmed with each hall.",
+    "source": ""
+  },
+  "sources.notes": {
+    "text": "Written notes under Living in and History and places: credited under each note.",
+    "source": ""
+  },
+  "noah.level.zone": {
+    "text": "Area a debris flow could reach",
+    "source": ""
+  },
+  "noah.streetsLink": {
+    "text": "street map data ({size} MiB)",
+    "source": ""
+  },
+  "noah.area.summary": {
+    "text": "Share of {name} at each level, as numbers",
+    "source": ""
+  },
+  "noah.area.caption": {
+    "text": "Approximate share of {name} at each hazard level",
+    "source": ""
+  },
+  "noah.area.hazard": {
+    "text": "Hazard",
+    "source": ""
+  },
+  "noah.area.low": {
+    "text": "Low",
+    "source": ""
+  },
+  "noah.area.medium": {
+    "text": "Medium",
+    "source": ""
+  },
+  "noah.area.high": {
+    "text": "High",
+    "source": ""
+  },
+  "noah.area.zone": {
+    "text": "Debris flow area",
+    "source": ""
+  },
+  "noah.area.none": {
+    "text": "Not mapped",
+    "source": ""
+  },
+  "noah.area.na": {
+    "text": "not applicable",
+    "source": ""
+  },
+  "noah.area.note": {
+    "text": "Percent of the barangay’s land, counted from points {spacing} meters apart, so the numbers are approximate. “Not mapped” means the data shows no hazard there, which is not the same as safe.",
+    "source": ""
+  },
+  "noah.explain.patterns": {
+    "text": "Each level also has a pattern: dots for low, diagonal lines for medium, crosshatch for high, vertical lines for a debris flow area.",
+    "source": "343bb0cd"
+  },
+  "noah.patterns": {
+    "text": "Add patterns to the colors",
+    "source": ""
+  },
+  "where.view": {
+    "text": "View",
+    "source": ""
+  },
+  "where.view.streets": {
+    "text": "Streets",
+    "source": ""
+  },
+  "where.view.terrain": {
+    "text": "Terrain",
+    "source": ""
+  },
+  "where.map.label": {
+    "text": "Interactive street map of Gloria with {name} outlined. Use the arrow keys to move and plus and minus to zoom. The same information is in the text below.",
+    "source": ""
+  },
+  "where.credits": {
+    "text": "Streets and buildings: © OpenStreetMap contributors, packaged by Protomaps (ODbL). Terrain: Mapzen / AWS Open Data. Boundaries: NAMRIA and PSA, via OCHA (CC BY-IGO). Street names appear when you zoom in.",
+    "source": ""
+  },
+  "noah.explain.landslide": {
+    "text": "Project NOAH’s guidance for each level. Low: build only with continuous monitoring. Medium: build only with slope protection and intervention, and continuous monitoring. High: no-dwelling zone.",
+    "source": ""
+  },
+  "noah.level.debris": {
+    "text": "Area a debris flow could reach",
+    "source": ""
+  },
+  "living.hazards": {
+    "text": "At the one point assessed by HazardHunterPH, {list}.",
+    "source": ""
+  },
+  "living.hazards.liquefaction": {
+    "text": "the ground is highly susceptible to liquefaction in a strong earthquake",
+    "source": ""
+  },
+  "living.hazards.flood": {
+    "text": "flood susceptibility is {level}",
+    "source": ""
+  },
+  "living.hazards.landslide": {
+    "text": "rain-induced landslide susceptibility is {level}",
+    "source": ""
+  },
+  "hall.facebook": {
+    "text": "Official Facebook page",
+    "source": ""
+  }
+}
