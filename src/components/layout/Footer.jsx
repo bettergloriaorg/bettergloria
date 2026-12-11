@@ -9,6 +9,7 @@
 // with no ready links is left out. Internal links use `to`, external use `href`.
 
 import { LocalLink as Link } from "../ui/LocalLink.jsx";
+import ExternalLink from "../ui/ExternalLink.jsx";
 import { T, useT } from "../../lib/I18n.jsx";
 
 const groups = [
@@ -93,9 +94,9 @@ export default function Footer() {
                             <T id={`shared.footer.link.${l.key}`} />
                           </Link>
                         ) : (
-                          <a href={l.href}>
+                          <ExternalLink href={l.href}>
                             <T id={`shared.footer.link.${l.key}`} />
-                          </a>
+                          </ExternalLink>
                         )}
                       </li>
                     ))}
@@ -111,7 +112,16 @@ export default function Footer() {
             <T id="shared.footer.family" />
           </p>
           <p>
-            <T id="shared.footer.signoff" />
+            <T id="shared.footer.signoff" />{" "}
+            <span className="site-footer__cost">
+              <T id="shared.footer.cost.label" />{" "}
+              {/* Screen readers announce the peso sign as "P", so they get the
+                  amount in words instead. */}
+              <span aria-hidden="true">₱0.</span>
+              <span className="sr-only">
+                <T id="shared.footer.cost.spoken" />.
+              </span>
+            </span>
           </p>
         </div>
       </div>

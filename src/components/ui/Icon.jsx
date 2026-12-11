@@ -343,7 +343,7 @@ const shapes = {
 export default function Icon({ name, size = 20 }) {
   return (
     <svg
-      className="icon"
+      className={`icon icon-${name}`}
       width={size}
       height={size}
       viewBox="0 0 24 24"

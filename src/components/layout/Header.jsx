@@ -6,9 +6,8 @@
 import { Link, useLocation } from "react-router-dom";
 import { LocalNavLink as NavLink, switchLangPath } from "../ui/LocalLink.jsx";
 import { useEffect, useRef, useState } from "react";
-import { T, useT, useLang } from "../../lib/I18n.jsx";
+import { T, useT, useLang, useRich } from "../../lib/I18n.jsx";
 import Icon from "../ui/Icon.jsx";
-import { fill } from "../../lib/i18n.js";
 
 // Each language is named in itself, the usual convention for a switcher.
 const LANGUAGE_NAMES = { en: "English", tl: "Tagalog" };
@@ -16,6 +15,7 @@ const LANGUAGE_NAMES = { en: "English", tl: "Tagalog" };
 export default function Header() {
   const t = useT();
   const lang = useLang();
+  const { rich } = useRich();
   const location = useLocation();
   // The same page in the other language (separate URLs: "/" and "/tl/").
   const otherLang = lang === "tl" ? "en" : "tl";
@@ -181,20 +181,21 @@ export default function Header() {
             </ul>
           </nav>
 
-          {/* Wide screens: a pill that shows the OTHER language. It is a real
-              link (each language has its own URL). The visible name is the
-              language's own name, marked with its language so it is read
-              correctly; the accessible name adds what the link does. */}
-          <Link
-            to={otherPath}
-            className="lang-toggle"
-            hrefLang={otherLang}
-            aria-label={fill(t("shared.language.switchTo"), {
-              language: LANGUAGE_NAMES[otherLang],
-            })}
-          >
+          {/* Wide screens: a pill that shows the CURRENT language, so nobody
+              mistakes it for a "switch to English" button. It is a real link
+              (each language has its own URL). On hover and keyboard focus a
+              tooltip says what a click does, like the theme button. The tooltip
+              is also part of the link's name, which starts with the visible
+              text ("English, switch language to Tagalog"). */}
+          <Link to={otherPath} className="lang-toggle" hrefLang={otherLang}>
             <Icon name="globe" size={16} />
-            <span lang={otherLang}>{LANGUAGE_NAMES[otherLang]}</span>
+            <span lang={lang}>{LANGUAGE_NAMES[lang]}</span>
+            <span className="lang-toggle__tip">
+              <span className="sr-only">. </span>
+              {rich("shared.language.switchTo", {
+                language: <span lang={otherLang}>{LANGUAGE_NAMES[otherLang]}</span>,
+              })}
+            </span>
           </Link>
 
           {/* Wide screens: one round button. Its label says what a click

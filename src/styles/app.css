@@ -139,6 +139,7 @@ a {
   padding: 0;
 }
 .site-nav a {
+  position: relative;
   display: flex;
   align-items: center;
   color: var(--text);
@@ -146,10 +147,31 @@ a {
   font-weight: 600;
   padding-block: var(--space-2);
 }
-/* react-router adds .active to the current page's link. */
+/* The underline is a line along the bottom edge. It is drawn full width and
+   squashed to nothing; hover and keyboard focus grow it from the left. The
+   current page's link (react-router adds .active) keeps it fully grown. */
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+.site-nav a:is(:hover, :focus-visible)::after,
+.site-nav a.active::after {
+  transform: scaleX(1);
+}
 .site-nav a.active {
   color: var(--primary-text);
-  box-shadow: inset 0 -2px 0 var(--primary);
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-nav a::after {
+    transition: none;
+  }
 }
 /* The chevrons are for the mobile menu rows only. */
 .site-nav .icon {
@@ -178,7 +200,8 @@ a {
 }
 /* Tooltip. Hidden with opacity (not display or visibility) so the text stays
    in the accessibility tree as the button's name. */
-.theme-toggle__tip {
+.theme-toggle__tip,
+.lang-toggle__tip {
   position: absolute;
   top: calc(100% + var(--space-2));
   right: 0;
@@ -195,11 +218,14 @@ a {
   transition: opacity 0.15s ease;
 }
 .theme-toggle:hover .theme-toggle__tip,
-.theme-toggle:focus-visible .theme-toggle__tip {
+.theme-toggle:focus-visible .theme-toggle__tip,
+.lang-toggle:hover .lang-toggle__tip,
+.lang-toggle:focus-visible .lang-toggle__tip {
   opacity: 1;
 }
 @media (prefers-reduced-motion: reduce) {
-  .theme-toggle__tip {
+  .theme-toggle__tip,
+  .lang-toggle__tip {
     transition: none;
   }
 }
@@ -334,6 +360,9 @@ a {
     box-shadow: inset 4px 0 0 var(--primary);
     padding-inline: var(--space-4);
   }
+  .site-nav a::after {
+    display: none;
+  }
   .site-nav .icon {
     display: block;
     color: var(--text-muted);
@@ -371,6 +400,14 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+/* When the photo does not load, its alt text is shown instead. The hero is
+   always a dark green band, so the text is light in both themes. */
+.hero__photo--failed {
+  height: auto;
+  padding: var(--space-3) clamp(1.25rem, -0.14rem + 5.71vw, 5rem); /* same side margin as .container */
+  font-size: var(--text-body-s);
+  color: var(--hero-text-muted);
 }
 .hero__scrim {
   position: absolute;
@@ -1091,9 +1128,15 @@ a {
   color: var(--footer-link);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+  transition: text-underline-offset 0.15s ease;
 }
 .site-footer a:hover {
   color: var(--footer-strong);
+}
+/* Same as links in the page content: the underline moves 2px further from the
+   text on hover and keyboard focus. */
+.site-footer a:is(:hover, :focus-visible) {
+  text-underline-offset: 5px;
 }
 /* The default focus ring is dark green; use a light one on the dark band. */
 .site-footer :where(a):focus-visible {
@@ -1297,6 +1340,9 @@ a.task:hover .task__label {
   background: var(--footer-bg);
 }
 .mosaic img {
+  /* The tile is always dark, so a photo that fails to load shows its alt text
+     in light color in both themes. */
+  color: var(--hero-text-muted);
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1647,6 +1693,9 @@ a.browse__card:hover .browse__label {
   text-decoration: none;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-pill);
+}
+.lang-toggle {
+  position: relative; /* anchors the tooltip */
 }
 .lang-toggle:hover {
   background: var(--surface-sunken);
@@ -2371,11 +2420,25 @@ p.chart-fig__title {
 .chart-fig .table-scroll {
   max-height: 22rem;
 }
+/* No overflow: hidden here, because it would clip the focus ring of the
+   buttons at the ends. Instead the end buttons round their own outer corners
+   so the selected fill still follows the rounded frame. */
 .view-toggle {
   display: inline-flex;
-  overflow: hidden;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
+}
+.view-toggle button:first-child {
+  border-start-start-radius: calc(var(--radius-md) - 1px);
+  border-end-start-radius: calc(var(--radius-md) - 1px);
+}
+.view-toggle button:last-child {
+  border-start-end-radius: calc(var(--radius-md) - 1px);
+  border-end-end-radius: calc(var(--radius-md) - 1px);
+}
+.view-toggle button:focus-visible {
+  position: relative;
+  z-index: 1; /* keeps the whole ring above the neighbouring button */
 }
 .view-toggle button {
   min-height: 2rem;
@@ -3272,10 +3335,10 @@ p.chart-fig__title {
 .brgy-list__match {
   color: var(--text-strong);
 }
-/* The marked item: a tint plus a bar, not color alone. */
+/* The marked item: a tint plus a 1px outline, not color alone. */
 .brgy-list__item.is-active {
   background: var(--primary-subtle);
-  box-shadow: inset 4px 0 0 var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
 }
 @media (min-width: 40em) {
   .brgy-list {
@@ -3422,4 +3485,57 @@ p.chart-fig__title {
 }
 .brgy-sources {
   margin-top: var(--space-8);
+}
+
+/* ---------- Links ---------- */
+
+/* Text links in the page content: on hover and keyboard focus the underline
+   moves 2px further from the text. */
+main a {
+  text-underline-offset: 2px;
+  transition: text-underline-offset 0.15s ease;
+}
+main a:is(:hover, :focus-visible) {
+  text-underline-offset: 4px;
+}
+
+/* Links that open in a new tab (see ExternalLink.jsx) get a small "external"
+   icon. The text after the slash is what screen readers say for it; it is set
+   per language on <html> as --external-alt (see App.jsx). The icon is a mask,
+   so it takes the link's text color. */
+a[target="_blank"]::after {
+  content: "" / var(--external-alt, ", opens in a new tab");
+  display: inline-block;
+  width: 0.85em;
+  height: 0.85em;
+  margin-inline-start: 0.25em;
+  vertical-align: -0.1em;
+  background: currentColor;
+  -webkit-mask: var(--external-icon) center / contain no-repeat;
+  mask: var(--external-icon) center / contain no-repeat;
+}
+:root {
+  --external-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 3h6v6'/%3E%3Cpath d='M10 14 21 3'/%3E%3Cpath d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6'/%3E%3C/svg%3E");
+}
+
+/* Right-pointing arrows nudge to the right when their link is hovered or
+   focused. Not at all for people who ask for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .icon-arrow-right,
+  .icon-arrow-up-right {
+    transition: transform 0.2s ease;
+  }
+  :is(a, button):is(:hover, :focus-visible) .icon-arrow-right {
+    transform: translateX(4px);
+  }
+  :is(a, button):is(:hover, :focus-visible) .icon-arrow-up-right {
+    transform: translate(2px, -2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main a,
+  .site-footer a {
+    transition: none;
+  }
 }

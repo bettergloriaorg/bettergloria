@@ -14,6 +14,7 @@ import { useLive } from "../../lib/useLive.js";
 import { getHallStatus, getUpcomingClosures } from "../../lib/hallStatus.js";
 import gale from "../../data/gale-warning.json";
 import hall from "../../data/municipal-hall.json";
+import ExternalLink from "../ui/ExternalLink.jsx";
 import Icon from "../ui/Icon.jsx";
 
 // The "Office hours and contacts" link appears once that page exists.
@@ -299,9 +300,9 @@ function Sea({ state }) {
             }
           />{" "}
           {gstate !== "none" && (
-            <a href={gale.source}>
+            <ExternalLink href={gale.source}>
               <T id="home.today.sea.galeLink" />
-            </a>
+            </ExternalLink>
           )}
         </span>
       </p>
@@ -398,9 +399,9 @@ function Hall() {
           <br />
           {hall.address.line}
           <br />
-          <a href={hall.address.mapUrl}>
+          <ExternalLink href={hall.address.mapUrl}>
             <T id="home.today.hall.map" />
-          </a>
+          </ExternalLink>
         </span>
       </address>
       {OFFICES_PAGE_READY && (

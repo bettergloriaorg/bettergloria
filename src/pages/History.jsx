@@ -16,6 +16,7 @@ import NodeBand from "../components/home/NodeBand.jsx";
 import Hotlines from "../components/home/Hotlines.jsx";
 import UnofficialNote from "../components/home/UnofficialNote.jsx";
 import { LocalLink as Link } from "../components/ui/LocalLink.jsx";
+import ExternalLink from "../components/ui/ExternalLink.jsx";
 import Icon from "../components/ui/Icon.jsx";
 import { T, useT, useRich, useLang } from "../lib/I18n.jsx";
 import { formatCheckDate } from "../lib/hotlines.js";
@@ -287,9 +288,9 @@ export default function History() {
                 {history.sources.map((s) => (
                   <li key={s.id}>
                     {s.url ? (
-                      <a href={s.url}>
+                      <ExternalLink href={s.url}>
                         <T id={`history.sources.${s.id}.title`} />
-                      </a>
+                      </ExternalLink>
                     ) : (
                       <span className="history-sources__name">
                         <T id={`history.sources.${s.id}.title`} />

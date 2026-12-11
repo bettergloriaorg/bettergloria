@@ -16,6 +16,7 @@ import NodeBand from "../components/home/NodeBand.jsx";
 import Hotlines from "../components/home/Hotlines.jsx";
 import UnofficialNote from "../components/home/UnofficialNote.jsx";
 import { LocalLink as Link } from "../components/ui/LocalLink.jsx";
+import ExternalLink from "../components/ui/ExternalLink.jsx";
 import Icon from "../components/ui/Icon.jsx";
 import Timeline from "../components/about/Timeline.jsx";
 import PopulationChart from "../components/about/PopulationChart.jsx";
@@ -482,7 +483,7 @@ export default function About() {
           <ul className="source-list">
             {sourceList.map((s) => (
               <li key={s.title}>
-                {s.url ? <a href={s.url}>{s.title}</a> : <span className="source-list__name">{s.title}</span>}
+                {s.url ? <ExternalLink href={s.url}>{s.title}</ExternalLink> : <span className="source-list__name">{s.title}</span>}
                 <span className="source-list__detail">{s.label}</span>
               </li>
             ))}

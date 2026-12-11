@@ -158,5 +158,17 @@
   "nav.barangays": {
     "text": "Mga Barangay",
     "source": "e2af38cd"
+  },
+  "link.newTab": {
+    "text": ", magbubukas sa bagong tab",
+    "source": "82dff273"
+  },
+  "footer.cost.label": {
+    "text": "Gastos para sa mga taga-Gloria:",
+    "source": "1e2679e5"
+  },
+  "footer.cost.spoken": {
+    "text": "0 piso",
+    "source": "b424a959"
   }
 }

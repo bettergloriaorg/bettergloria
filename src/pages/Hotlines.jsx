@@ -4,6 +4,7 @@
 // marked verified, so an unconfirmed number can never appear here.
 
 import Seo from "../components/layout/Seo.jsx";
+import ExternalLink from "../components/ui/ExternalLink.jsx";
 import Icon from "../components/ui/Icon.jsx";
 import { T, useT, useLang } from "../lib/I18n.jsx";
 import { hotlines, oldestCheck, formatCheckDate } from "../lib/hotlines.js";
@@ -65,7 +66,7 @@ export default function HotlinesPage() {
 
         <p className="source-note">
           <T id="home.hotlines.source" />:{" "}
-          <a href={hotlines[0].source}>gloria.gov.ph</a>.{" "}
+          <ExternalLink href={hotlines[0].source}>gloria.gov.ph</ExternalLink>.{" "}
           <T id="home.hotlines.lastChecked" />:{" "}
           <time dateTime={oldestCheck}>{formatCheckDate(oldestCheck, lang)}</time>.
         </p>

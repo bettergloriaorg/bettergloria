@@ -38,5 +38,8 @@
   "language.switchTo": "Switch language to {language}",
   "breadcrumb.label": "Breadcrumb",
   "nav.hotlines": "Hotlines",
-  "nav.barangays": "Barangays"
+  "nav.barangays": "Barangays",
+  "link.newTab": ", opens in a new tab",
+  "footer.cost.label": "Cost to Glorianos:",
+  "footer.cost.spoken": "0 pesos"
 }

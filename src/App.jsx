@@ -12,12 +12,20 @@ import Barangays from "./pages/Barangays.jsx";
 import HotlinesPage from "./pages/Hotlines.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { I18nProvider } from "./lib/I18n.jsx";
+import { lookup } from "./lib/i18n.js";
 
 function Pages({ lang }) {
   // Keep <html lang> in step with the page so screen readers pick the right
   // voice and pronunciation.
   useEffect(() => {
     document.documentElement.lang = lang;
+  }, [lang]);
+
+  // The spoken text for the external-link icon lives in CSS (a pseudo-element
+  // cannot read the translation files), so hand it over as a custom property.
+  useEffect(() => {
+    const { text } = lookup(lang, "shared.link.newTab");
+    document.documentElement.style.setProperty("--external-alt", JSON.stringify(text));
   }, [lang]);
 
   return (

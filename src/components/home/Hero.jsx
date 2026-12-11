@@ -19,10 +19,13 @@ export default function Hero() {
   // does not change when the component re-renders (for example, when the
   // theme button is pressed).
   const [photo] = useState(pickHeroPhoto);
+  // If the photo fails to load, its alt text shows in its place. The scrim
+  // would dim that text to near invisibility, so it is dropped in that case.
+  const [photoFailed, setPhotoFailed] = useState(false);
 
   return (
     <section className="hero">
-      <div className="hero__scrim" aria-hidden="true" />
+      {!photoFailed && <div className="hero__scrim" aria-hidden="true" />}
 
       <div className="container hero__content">
         <h1>
@@ -65,7 +68,8 @@ export default function Hero() {
 
       {photo && (
         <img
-          className="hero__photo"
+          className={"hero__photo" + (photoFailed ? " hero__photo--failed" : "")}
+          onError={() => setPhotoFailed(true)}
           src={`/photos/hero/${photo.file}`}
           alt={photo.alt}
           width="1600"
