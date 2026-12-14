@@ -48,100 +48,100 @@
     "source": "1d1f8d9d"
   },
   "dash.note": {
-    "text": "A dash means there is nothing to show: the barangay has no such record, or our sources do not list one.",
-    "source": ""
+    "text": "Ang gatlang o dash ay nangangahulugang walang datos kaming maipakita: maaaring walang rekord sa barangay o kaya ay hindi nakalista sa aming pinagkunan ng impormasyon.",
+    "source": "e4f251cd"
   },
   "living.heading": {
-    "text": "Living in {name}",
-    "source": ""
+    "text": "Pamumuhay sa {name}",
+    "source": "f99e8234"
   },
   "living.location": {
-    "text": "{name} is about {km} km {direction} of the town center in Maligaya, measured in a straight line between the two barangay center points.",
-    "source": ""
+    "text": "Ang Barangay {name} ay nasa {km} km {direction} ng sentro ng bayan.",
+    "source": "5d243a93"
   },
   "living.locationCenter": {
-    "text": "{name} is the town center of Gloria, where the Municipal Hall is.",
-    "source": ""
+    "text": "Ang Barangay {name} ay ang sentro ng Gloria, kung saan nandon ang Munisipyo.",
+    "source": "78734b58"
   },
   "living.people": {
-    "text": "About {people} people live here. Its population {verb} {rate} a year since 2020, compared with {town} a year for Gloria as a whole.",
-    "source": ""
+    "text": "Nasa {people} katao ang naninirahan dito. Ang populasyon nito ay {verb} ng {rate} sa bawat taon simula noong 2020, kumpara sa {town} bawat taon para sa kabuuan ng Gloria.",
+    "source": "d4ed2b46"
   },
   "living.verb.grew": {
-    "text": "grew",
-    "source": ""
+    "text": "lumaki",
+    "source": "bc902964"
   },
   "living.verb.fell": {
-    "text": "fell",
-    "source": ""
+    "text": "bumaba",
+    "source": "ad46b26c"
   },
   "living.note": {
-    "text": "Written from census, location and hazard data.",
+    "text": "Sinulat mula sa datos ng senso at lugar.",
     "source": "b28d1fe7"
   },
   "direction.north": {
-    "text": "north",
-    "source": ""
+    "text": "hilaga",
+    "source": "daef9304"
   },
   "direction.northeast": {
-    "text": "northeast",
-    "source": ""
+    "text": "hilagang-silangan",
+    "source": "088c6e51"
   },
   "direction.east": {
-    "text": "east",
-    "source": ""
+    "text": "silangan",
+    "source": "0053723c"
   },
   "direction.southeast": {
-    "text": "southeast",
-    "source": ""
+    "text": "timog-silangan",
+    "source": "482bc3b3"
   },
   "direction.south": {
-    "text": "south",
-    "source": ""
+    "text": "timog",
+    "source": "0e272d7a"
   },
   "direction.southwest": {
-    "text": "southwest",
-    "source": ""
+    "text": "timog-kanluran",
+    "source": "576e1911"
   },
   "direction.west": {
-    "text": "west",
-    "source": ""
+    "text": "kanluran",
+    "source": "eae949ae"
   },
   "direction.northwest": {
-    "text": "northwest",
-    "source": ""
+    "text": "hilagang-kanluran",
+    "source": "f94a18f3"
   },
   "where.heading": {
-    "text": "Where it is",
-    "source": ""
+    "text": "Lokasyon",
+    "source": "3d7ce883"
   },
   "where.caption": {
-    "text": "{name}, highlighted, is one of Gloria’s 27 barangays. Boundaries are approximate and not for legal or survey use.",
+    "text": "Ang Barangay {name}, nakaguhit sa mapa, ay isa sa 27 na barangay ng Gloria. Ang mga hangganan ay tantiya lamang at hindi pwedeng gamitin para sa ligal o opisyal na pagsukat ng lupa.",
     "source": "f449dbd0"
   },
   "where.bordered": {
-    "text": "Bordered by {list}.",
-    "source": ""
+    "text": "Katabi ng {list}.",
+    "source": "1fdde571"
   },
   "where.otherTowns": {
-    "text": "Across the town line: {list}.",
-    "source": ""
+    "text": "Sa labas ng bayan: {list}.",
+    "source": "a638f297"
   },
   "where.map": {
-    "text": "Open in OpenStreetMap",
-    "source": ""
+    "text": "Tingnan sa OpenStreetMap",
+    "source": "4078533f"
   },
   "where.mapLabel": {
-    "text": "Map of Gloria with {name} highlighted",
-    "source": ""
+    "text": "Mapa ng Gloria na naka-guhit ang {name}",
+    "source": "bb79d346"
   },
   "nearby.heading": {
-    "text": "What is nearby",
-    "source": ""
+    "text": "Ano ang malapit sa barangay",
+    "source": "f6c92848"
   },
   "nearby.intro": {
-    "text": "Nearest public schools and health facility to the barangay’s center point.",
-    "source": ""
+    "text": "Pinakamalapit na pampublikong paaralan at pasilidad pangkalusugan sa sentro ng barangay",
+    "source": "8205ad91"
   },
   "nearby.elementarySchool": {
     "text": "Elementary school",
@@ -152,184 +152,180 @@
     "source": ""
   },
   "nearby.healthFacility": {
-    "text": "Health",
-    "source": ""
+    "text": "Pangkalusugan",
+    "source": "986145af"
   },
   "nearby.source": {
-    "text": "Source: HazardHunterPH, using DepEd and DOH records. Day care and evacuation centers are not listed yet.",
-    "source": ""
+    "text": "Pinagkunan: HazardHunterPH, gamit ang mga rekord galing sa DepEd at DOH. Hindi pa nakalista ang Day Care at evacuation center.",
+    "source": "4f8d5d6d"
   },
   "hazards.heading": {
-    "text": "Hazards",
-    "source": ""
+    "text": "Mga panganib",
+    "source": "dc1985da"
   },
   "hazards.intro": {
-    "text": "Hazard levels from HazardHunterPH at one point in the barangay, checked {date}. Check the source for your exact spot.",
-    "source": ""
+    "text": "Antas ng panganib galing sa HazardHunterPH sa isang lokasyon sa barangay, sinuri noong {date}. Tingnan ang pinagkukunan para sa iyong eksaktong lugar.",
+    "source": "14c7084c"
   },
   "hazards.map.title": {
-    "text": "Susceptibility map: {name} and its neighbors",
-    "source": ""
+    "text": "Mapa ng panganib: {name} at mga karatig-barangay",
+    "source": "56d7280d"
   },
   "hazards.map.switch": {
-    "text": "Map layer",
-    "source": ""
+    "text": "Layer ng mapa",
+    "source": "e82da66c"
   },
   "hazards.map.flood": {
-    "text": "Flood",
-    "source": ""
+    "text": "Baha",
+    "source": "68a4207b"
   },
   "hazards.map.landslide": {
-    "text": "Rain-induced landslide",
-    "source": ""
+    "text": "Pagguho ng lupa dahil sa ulan",
+    "source": "9a24d198"
   },
   "hazards.map.alt": {
-    "text": "{layer} susceptibility map of {name} and its neighbors. The table below gives the hazard levels in words.",
-    "source": ""
+    "text": "Mapa ng panganib sa {layer} sa {name} at mga karatig-barangay. Pinapakita sa talaan sa baba ang antas ng panganib.",
+    "source": "ed69089b"
   },
   "hazards.map.legend.flood": {
-    "text": "Flood susceptibility",
-    "source": ""
+    "text": "Panganib sa pagbaha",
+    "source": "556ad600"
   },
   "hazards.map.legend.landslide": {
-    "text": "Rain-induced landslide susceptibility",
-    "source": ""
+    "text": "Panganib sa pagguho ng lupa dahil sa ulan",
+    "source": "745dc3c5"
   },
   "hazards.map.low": {
-    "text": "Low",
-    "source": ""
+    "text": "Mababa",
+    "source": "b1dd9521"
   },
   "hazards.map.moderate": {
-    "text": "Moderate",
-    "source": ""
+    "text": "Bahagya",
+    "source": "0a93e020"
   },
   "hazards.map.high": {
-    "text": "High",
-    "source": ""
+    "text": "Mataas",
+    "source": "be0a061d"
   },
   "hazards.map.veryHigh": {
-    "text": "Very high",
-    "source": ""
+    "text": "Sobrang taas",
+    "source": "71e0a8bf"
   },
   "hazards.map.debris": {
     "text": "Debris flow zone",
     "source": ""
   },
   "hazards.map.note": {
-    "text": "Colors show where the Mines and Geosciences Bureau (MGB) mapped susceptibility. An area with no color has no mapped zone in this data set, which does not mean it is safe. The table below is for one point only, so it can differ from the map. Source: MGB 1:10,000 susceptibility maps, via GeoRiskPH, fetched {date}. Approximate; not for legal use.",
-    "source": ""
+    "text": "Pinapakita sa mga kulay kung saan nakita ng Mines and Geosciences Bureau (MGB) ang panganib. Ang isang lugar na walang kulay ay walang nai-mapang lugar sa data set na ito, at hindi ito nangangahulugang ligtas. Ang talaan sa ibaba ay para sa isang lugar lamang, kaya pwedeng mag-iba ito sa nakalagay sa mapa. Pinagkunan: MGB 1:10,000 susceptibility maps, sa GeoRiskPH, kinuha noong {date}. Tantiya lamang; hindi para sa ligal na gamit.",
+    "source": "45d73515"
   },
   "hazards.table.hazard": {
-    "text": "Hazard",
-    "source": ""
+    "text": "Panganib",
+    "source": "bdd9f28d"
   },
   "hazards.table.level": {
-    "text": "Level",
-    "source": ""
+    "text": "Antas",
+    "source": "4155597d"
   },
   "hazards.table.caption": {
-    "text": "Hazard levels for {name}",
-    "source": ""
+    "text": "Antas ng panganib sa {name}",
+    "source": "e3aa6d20"
   },
   "hazards.item.groundShaking": {
-    "text": "Ground shaking",
-    "source": ""
+    "text": "Pagyanig ng lupa",
+    "source": "5837cae7"
   },
   "hazards.item.liquefaction": {
     "text": "Liquefaction",
     "source": ""
   },
   "hazards.item.ashfall": {
-    "text": "Ashfall",
-    "source": ""
+    "text": "Pag-ulan ng abo mula sa bulkan",
+    "source": "40e7d3fe"
   },
   "hazards.item.rainInducedLandslide": {
-    "text": "Rain-induced landslide",
-    "source": ""
+    "text": "Pagguho ng lupa dahil sa ulan",
+    "source": "9a24d198"
   },
   "hazards.item.groundRupture": {
-    "text": "Ground rupture",
-    "source": ""
+    "text": "Pagbitak ng lupa sa lindol",
+    "source": "b7faf2cf"
   },
   "hazards.item.flood": {
-    "text": "Flood",
-    "source": ""
+    "text": "Baha",
+    "source": "68a4207b"
   },
   "hazards.item.stormSurge": {
-    "text": "Storm surge",
-    "source": ""
+    "text": "Daluyong",
+    "source": "9b425490"
   },
   "hazards.item.tsunami": {
     "text": "Tsunami",
     "source": ""
   },
-  "hazards.fault": {
-    "text": "Nearest active fault: {fault}.",
-    "source": ""
-  },
   "hazards.report": {
-    "text": "Full hazard report for this point (PDF)",
-    "source": ""
+    "text": "Buong report ng panganib sa lugar na ito (PDF)",
+    "source": "5f07c5f4"
   },
   "hazards.notReported": {
-    "text": "Not reported means HazardHunterPH showed no result for this hazard at the point. It does not mean the hazard is absent.",
-    "source": ""
+    "text": "Ang ibig sabihin ng hindi nai-report ay walang resulta ang HazardHunterPH para sa lugar na ito. Hindi ito nangangahulugan na walang panganib sa lugar.",
+    "source": "c7a98d4a"
   },
   "people.heading": {
-    "text": "Who lives here",
-    "source": ""
+    "text": "Mga nakatira dito",
+    "source": "2a79e7d2"
   },
   "people.chart.title": {
-    "text": "Population by census, {first} to {last}",
-    "source": ""
+    "text": "Populasyon ayon sa senso, {first} hanggang {last}",
+    "source": "5b6bec71"
   },
   "people.chart.summary": {
-    "text": "Line chart of {name}’s population: {first} people in {firstYear}, {last} in {lastYear}. The table view lists every census.",
-    "source": ""
+    "text": "Tsart ng populasyon ng {name}: {first} mga tao sa taong {firstYear}, {last} sa taong {lastYear}. Nakalista sa talaan ang lahat ng senso.",
+    "source": "153b9bce"
   },
   "people.table.year": {
-    "text": "Year",
-    "source": ""
+    "text": "Taon",
+    "source": "155ee43c"
   },
   "people.table.population": {
-    "text": "Population",
-    "source": ""
+    "text": "Populasyon",
+    "source": "e71ce5d2"
   },
   "people.text": {
-    "text": "{name} {verb} from {first} people in {firstYear} to {last} in {lastYear}. It {change} {amount} people since {sinceYear}, about {rate} a year, while Gloria’s population {townVerb} {town} a year.",
-    "source": ""
+    "text": "{verb} ang populasyong ng {name} mula {first} noong {firstYear} hanggang {last} noong {lastYear}. May {change} na {amount} katao simula {sinceYear}, nasa {rate} sa bawat taon, habang ang populasyong ng buong Gloria ay {townVerb} ng {town} bawat taon.",
+    "source": "2714831c"
   },
   "people.verb.grew": {
-    "text": "grew",
-    "source": ""
+    "text": "tumaas",
+    "source": "bc902964"
   },
   "people.verb.fell": {
-    "text": "fell",
-    "source": ""
+    "text": "bumaba",
+    "source": "ad46b26c"
   },
   "people.change.added": {
-    "text": "added",
-    "source": ""
+    "text": "nadagdag",
+    "source": "0b2656e5"
   },
   "people.change.lost": {
-    "text": "lost",
-    "source": ""
+    "text": "nawala",
+    "source": "e234733b"
   },
   "people.source": {
-    "text": "Source: PSA censuses; 1990 to 2020 via PhilAtlas, 2024 from the PSA 2024 census. The years between censuses are uneven, so points are spaced evenly.",
-    "source": ""
+    "text": "Pinagkunan: Mga senso ng PSA; 1990 hanggang 2020 via PhilAtlas, 2024 ay mula sa 2024 senso ng PSA. Hindi parehas ang mga taon sa pagitan ng bawat senso kaya inayos namin ang paglalatag ng mga puntos.",
+    "source": "406b8dd5"
   },
   "land.heading": {
-    "text": "Land and land values",
-    "source": ""
+    "text": "Mga lupa at halaga nito",
+    "source": "f8131e7c"
   },
   "land.intro": {
-    "text": "BIR zonal values are the government’s minimum value for taxing land sales, per square meter. They are not selling prices.",
-    "source": ""
+    "text": "Ang BIR zonal values ay ang pinakamababang halaga na presyo ng gobyerno para sa pagbubuwis ng bentahan ng lupa, sa bawat square meter. Hindi ito ang halaga ng bentahan.",
+    "source": "0ce59334"
   },
   "land.table.class": {
-    "text": "Land class",
-    "source": ""
+    "text": "Klase ng lupa",
+    "source": "0cf314fc"
   },
   "land.table.here": {
     "text": "{name} (median)",
@@ -340,48 +336,48 @@
     "source": ""
   },
   "land.table.caption": {
-    "text": "BIR zonal values per square meter, {name} compared with Gloria",
-    "source": ""
+    "text": "BIR zonal values sa bawat square meter, {name} kumpara sa kabuuan ng Gloria",
+    "source": "48a63791"
   },
   "land.residential": {
-    "text": "Residential",
-    "source": ""
+    "text": "Residensyal",
+    "source": "203dbb55"
   },
   "land.commercial": {
-    "text": "Commercial",
-    "source": ""
+    "text": "Komersyal",
+    "source": "a6b185c3"
   },
   "land.agricultural": {
-    "text": "Agricultural",
-    "source": ""
+    "text": "Agrikultural",
+    "source": "b6bc716e"
   },
   "land.range": {
-    "text": "{median} ({min} to {max})",
-    "source": ""
+    "text": "{median} ({min} hanggang {max})",
+    "source": "df7e43f3"
   },
   "land.empty": {
-    "text": "The BIR schedule has no zonal values listed under the name {name}. They may be listed under another spelling, or under a nearby barangay.",
-    "source": ""
+    "text": "Walang nakalagay na zonal values ang BIR schedule sa pangalang {name}. Maaaring nakalagay ito sa ibang pangalan, o nasa ilalim ng katabing barangay.",
+    "source": "e2fb9293"
   },
   "land.note": {
     "text": "Note: {note}.",
     "source": ""
   },
   "land.source": {
-    "text": "Source: BIR RDO 63 schedule via PlaceCheck. Values are tax values, not market prices.",
-    "source": ""
+    "text": "Pinagkunan: BIR RDO 63 schedule via PlaceCheck. Values are tax values, not market prices.",
+    "source": "036780ab"
   },
   "services.heading": {
-    "text": "Services at the barangay hall",
-    "source": ""
+    "text": "Mga serbisyo sa barangay",
+    "source": "bdcc3f05"
   },
   "services.intro": {
-    "text": "What you can get at the barangay hall, what to bring, and what it costs.",
-    "source": ""
+    "text": "Ano ang pwede mong kunin sa barangay, mga dapat dalhin, at magkano ang bayad",
+    "source": "f9333b29"
   },
   "services.pending": {
-    "text": "Requirements, fee and processing time not yet verified",
-    "source": ""
+    "text": "Hindi pa kumpirmado sa barangay ang mga kailangan, bayad at haba ng proseso",
+    "source": "303eb61b"
   },
   "services.clearance": {
     "text": "Barangay clearance",
@@ -396,8 +392,8 @@
     "source": ""
   },
   "services.cedula": {
-    "text": "Community tax certificate (cedula)",
-    "source": ""
+    "text": "Sedula",
+    "source": "c7ed2d2f"
   },
   "services.business": {
     "text": "Barangay business clearance",
@@ -408,80 +404,80 @@
     "source": ""
   },
   "hall.address": {
-    "text": "Address",
-    "source": ""
+    "text": "Adres",
+    "source": "700560f3"
   },
   "hall.addressValue": {
     "text": "Barangay {name}, Gloria, Oriental Mindoro",
     "source": ""
   },
   "hall.hours": {
-    "text": "Office hours",
-    "source": ""
+    "text": "Oras ng opisina",
+    "source": "de9e11ea"
   },
   "hall.phone": {
-    "text": "Phone",
-    "source": ""
+    "text": "Telepono",
+    "source": "4930944f"
   },
   "hall.missing": {
-    "text": "We don’t have a verified number for this barangay hall yet. If you know it, tell us.",
-    "source": ""
+    "text": "Wala pa kaming kumpirmadong numero ng telepono para sa barangay hall. Kung alam mo ito, pakisabi sa amin.",
+    "source": "9d435bed"
   },
   "immunization.heading": {
-    "text": "Immunization schedule",
-    "source": ""
+    "text": "Iskedyul ng bakuna",
+    "source": "b5265e8c"
   },
   "immunization.intro": {
-    "text": "When and where babies and children in {name} can get routine vaccines. We publish a schedule only after the Gloria Rural Health Unit or the barangay health workers confirm it.",
-    "source": ""
+    "text": "Kailan at saan pwedeng magpabakuna ng mga sanggol at bata sa {name}. Nilalagay lang namin ang iskedyul kung makumpirma ng Gloria Rural Health Unit o ng barangay health workers.",
+    "source": "112bb54c"
   },
   "immunization.where": {
-    "text": "Where",
-    "source": ""
+    "text": "Saan",
+    "source": "91dad0f8"
   },
   "immunization.day": {
-    "text": "Day and time",
-    "source": ""
+    "text": "Araw at oras",
+    "source": "b56b6a09"
   },
   "immunization.vaccines": {
-    "text": "Vaccines given",
-    "source": ""
+    "text": "Mga bakunang binibigay",
+    "source": "aa5a36d0"
   },
   "immunization.bring": {
-    "text": "What to bring",
-    "source": ""
+    "text": "Ano ang dapat dalhin",
+    "source": "b6f163a8"
   },
   "immunization.confirmedBy": {
-    "text": "Confirmed by",
-    "source": ""
+    "text": "Kinumpirma ni",
+    "source": "af374753"
   },
   "immunization.note": {
-    "text": "We’re confirming this schedule with the Rural Health Unit. Until then, ask your barangay health worker or the health center.",
-    "source": ""
+    "text": "Kinukumpirma pa namin ang iskedyul na ito sa RHU (Rural Health Unit). Sa ngayon, pakikumpirma sa inyong barangay health worker ang iskedyul.",
+    "source": "1cc6a594"
   },
   "immunization.checked": {
-    "text": "Last checked: not yet confirmed",
-    "source": ""
+    "text": "Huling nasuri: hindi pa kumpirmado",
+    "source": "ab2d9ed4"
   },
   "history.heading": {
-    "text": "History and places",
-    "source": ""
+    "text": "Kasaysayan at mga lugar",
+    "source": "795f9952"
   },
   "history.former": {
-    "text": "{name} was called {former} until it was renamed.",
-    "source": ""
+    "text": "Ang {name} ay tinawag sa dating pangalang {former} hanggang ito ay binago sa pagkatatag ng bayan ng Gloria.",
+    "source": "cd5f4639"
   },
   "history.noSitios": {
-    "text": "We don’t have a list of sitios and puroks for {name} yet. If you know them, tell us.",
-    "source": ""
+    "text": "Wala pa kaming listahan ng mga sitio at purok para sa {name}. Kung alam mo ito, pakisabi sa amin.",
+    "source": "a124e975"
   },
   "history.sitios": {
-    "text": "Sitios and puroks",
-    "source": ""
+    "text": "Mga sitio at purok",
+    "source": "efec7931"
   },
   "history.sitiosNote": {
-    "text": "This list is not yet confirmed with the barangay hall.",
-    "source": ""
+    "text": "Ang listahang ito ay hindi pa kumpirmado sa barangay hall.",
+    "source": "7c9ac420"
   },
   "history.type.sitio": {
     "text": "Sitio",
@@ -492,12 +488,12 @@
     "source": ""
   },
   "officials.heading": {
-    "text": "Officials",
-    "source": ""
+    "text": "Mga opisyal",
+    "source": "5f1d8f09"
   },
   "officials.intro": {
-    "text": "As listed by the DILG. Officials change after each barangay election.",
-    "source": ""
+    "text": "Batay sa listahan ng DILG. Nagbabago ang listahan pagkatapos ng halalang barangay.",
+    "source": "82b4a299"
   },
   "officials.punong": {
     "text": "Punong barangay",
@@ -512,415 +508,483 @@
     "source": ""
   },
   "officials.secretary": {
-    "text": "Barangay secretary",
-    "source": ""
+    "text": "Kalihim ng barangay",
+    "source": "bee04ae6"
   },
   "officials.treasurer": {
-    "text": "Barangay treasurer",
-    "source": ""
+    "text": "Ingat-yaman ng barangay",
+    "source": "cd3fc5dd"
   },
   "officials.missing": {
-    "text": "Not listed by the DILG",
-    "source": ""
+    "text": "Wala sa listahan ng DILG",
+    "source": "df66a877"
   },
   "projects.heading": {
-    "text": "Projects in this barangay",
-    "source": ""
+    "text": "Mga proyekto sa barangay",
+    "source": "86e89563"
   },
   "projects.soon": {
-    "text": "Coming soon: projects in this barangay, drawn from the Projects page.",
-    "source": ""
+    "text": "Hindi pa available ang listahan",
+    "source": "7ab110e3"
   },
   "glance.heading": {
-    "text": "At a glance",
-    "source": ""
+    "text": "Isang sulyap",
+    "source": "2b760ced"
   },
   "glance.population": {
-    "text": "Population, {year}",
-    "source": ""
+    "text": "Populasyon, {year}",
+    "source": "14302145"
   },
   "glance.share": {
-    "text": "Share of Gloria’s population",
-    "source": ""
+    "text": "Bahagi sa populasyon ng Gloria",
+    "source": "640e6576"
   },
   "glance.urbanRural": {
-    "text": "Urban or rural",
-    "source": ""
+    "text": "Urban o rural",
+    "source": "97160c8c"
   },
   "glance.urban": {
-    "text": "Urban (PSA classification)",
-    "source": ""
+    "text": "Urban (Klasipikasyon ng PSA)",
+    "source": "69a2c682"
   },
   "glance.rural": {
-    "text": "Rural (PSA classification)",
-    "source": ""
+    "text": "Rural (Klasipikasyon ng PSA)",
+    "source": "b12c9562"
   },
   "glance.former": {
-    "text": "Former name",
-    "source": ""
+    "text": "Dating pangalan",
+    "source": "0dbb880f"
   },
   "glance.psgc": {
     "text": "PSGC code",
     "source": ""
   },
   "glance.elevation": {
-    "text": "Elevation at the barangay center",
-    "source": ""
+    "text": "Taas sa lebel ng dagat sa sentro ng barangay",
+    "source": "ed0e142c"
   },
   "glance.elevationValue": {
-    "text": "About {m} meters",
-    "source": ""
+    "text": "Mga {m} metro",
+    "source": "fb4e707d"
   },
   "glance.sitios": {
-    "text": "Sitios and puroks",
-    "source": ""
+    "text": "Mga sitio at purok",
+    "source": "efec7931"
   },
   "glance.sitiosCount": {
-    "text": "{n} listed, not yet confirmed",
-    "source": ""
+    "text": "{n} ang nakalista, hindi pa kumpirmado",
+    "source": "496fb436"
   },
   "glance.sitiosMissing": {
-    "text": "Not listed yet",
-    "source": ""
+    "text": "Hindi pa nakalista",
+    "source": "1d3f4759"
   },
   "foot.prev": {
-    "text": "Previous barangay",
-    "source": ""
+    "text": "Huling barangay",
+    "source": "388c0aa5"
   },
   "foot.next": {
-    "text": "Next barangay",
-    "source": ""
+    "text": "Sunod na barangay",
+    "source": "a6a487e5"
   },
   "foot.label": {
-    "text": "Other barangays",
-    "source": ""
+    "text": "Ibang barangay",
+    "source": "6303b6a7"
   },
   "people.unit": {
-    "text": "People, in thousands",
-    "source": ""
+    "text": "Mga tao, sa libo-libong bilang",
+    "source": "a80d01fe"
   },
   "noah.failed": {
-    "text": "The interactive map could not be loaded, so a static picture is shown instead.",
-    "source": ""
+    "text": "Hindi nag-load ang interactive na mapa kaya pinalitan namin ng larawan.",
+    "source": "5f328054"
   },
   "noah.loading": {
-    "text": "Loading the hazard map…",
-    "source": ""
+    "text": "Niloload ang mapa ng panganib…",
+    "source": "6bdb5a2c"
   },
   "noah.kinds": {
-    "text": "Hazard",
-    "source": ""
+    "text": "Panganib",
+    "source": "bdd9f28d"
   },
   "noah.kind.flood": {
-    "text": "Flood",
-    "source": ""
+    "text": "Baha",
+    "source": "68a4207b"
   },
   "noah.kind.landslide": {
-    "text": "Landslide",
-    "source": ""
+    "text": "Pagguho ng lupa",
+    "source": "1a081951"
   },
   "noah.kind.debris": {
-    "text": "Debris flow",
-    "source": ""
+    "text": "Ragasa ng baha na may putik at bato",
+    "source": "a8c5619a"
   },
   "noah.kind.surge": {
-    "text": "Storm surge",
-    "source": ""
+    "text": "Daluyong",
+    "source": "9b425490"
   },
   "noah.flood.label": {
-    "text": "Rain scenario",
-    "source": ""
+    "text": "Mga pag-ulan",
+    "source": "021bea5b"
   },
   "noah.surge.label": {
-    "text": "Storm surge height",
-    "source": ""
+    "text": "Taas ng daluyong",
+    "source": "49ad7d4b"
   },
   "noah.scenario.5": {
-    "text": "5-year",
-    "source": ""
+    "text": "5-taon",
+    "source": "97d57422"
   },
   "noah.scenario.25": {
-    "text": "25-year",
-    "source": ""
+    "text": "25-taon",
+    "source": "73496252"
   },
   "noah.scenario.100": {
-    "text": "100-year",
-    "source": ""
+    "text": "100-taon",
+    "source": "687e1a86"
   },
   "noah.surge.ssa1": {
-    "text": "2 to 3 m",
-    "source": ""
+    "text": "2 hanggang 3 metro",
+    "source": "d6eea708"
   },
   "noah.surge.ssa2": {
-    "text": "3 to 4 m",
-    "source": ""
+    "text": "3 hanggang 4 na metro",
+    "source": "de5e9bf0"
   },
   "noah.surge.ssa3": {
-    "text": "4 to 5 m",
-    "source": ""
+    "text": "4 hanggang 5 na metro",
+    "source": "c911d248"
   },
   "noah.surge.ssa4": {
-    "text": "Over 5 m",
-    "source": ""
+    "text": "Lampas 5 metro",
+    "source": "2ba8ec7f"
   },
   "noah.level.low": {
-    "text": "Low",
-    "source": ""
+    "text": "Mababa",
+    "source": "b1dd9521"
   },
   "noah.level.medium": {
-    "text": "Medium",
-    "source": ""
+    "text": "Katamtaman",
+    "source": "09be5f96"
   },
   "noah.level.high": {
-    "text": "High",
-    "source": ""
+    "text": "Mataas",
+    "source": "be0a061d"
   },
   "noah.legend.flood": {
-    "text": "Flood level",
-    "source": ""
+    "text": "Taas ng baha",
+    "source": "e05bc429"
   },
   "noah.legend.landslide": {
-    "text": "Landslide susceptibility",
-    "source": ""
+    "text": "Panganib sa pagguho ng lupa",
+    "source": "03584d22"
   },
   "noah.legend.debris": {
-    "text": "Debris flow",
-    "source": ""
+    "text": "Ragasa ng baha na may putik at bato",
+    "source": "a8c5619a"
   },
   "noah.legend.surge": {
-    "text": "Storm surge flood level",
-    "source": ""
+    "text": "Taas ng baha galing sa daluyong",
+    "source": "120ee1ca"
   },
   "noah.explain.flood": {
-    "text": "Low: up to 0.5 m deep. Medium: 0.5 to 1.5 m. High: more than 1.5 m. A 5-, 25- or 100-year rain is one heavy enough to happen about once in that many years on average; it can happen in any year.",
+    "text": "Mababa: hanggang kalahating metrong lalim. Katamtaman: kalahati hanggang isa't-kalahating metro. Ang isang ulan sa 5-, 25-, o 100-taon ay isang malakas na ulan na maaaring mangyari sa loob ng ganitong saklaw ng taon. Maaaring mangyari ito sa anumang taon.",
     "source": "994cbc8e"
   },
   "noah.explain.surge": {
-    "text": "Low: 0.2 to 0.5 m deep. Medium: 0.5 to 1.5 m. High: more than 1.5 m. The height is the storm surge a typhoon could push in, in meters.",
+    "text": "Mababa: 0.2 hanggang kalahating metrong lalim. Katamtaman: kalahati hanggang isa't-kalahating metro. Mataas: lampas ng isa't-kalahating metro. Sinusukat sa metro ang daluyong na pwedeng itulak ng bagyo.",
     "source": "0f2a66b2"
   },
   "noah.explain.debris": {
-    "text": "The area a debris flow (a fast mix of mud, rocks and water) or an alluvial fan could reach.",
-    "source": ""
+    "text": "Lugar na pwedeng maabot ng ragasa ng bahang may putik at bato o ng hugis tatsulok na deposito ng banlik.",
+    "source": "da957c67"
   },
   "noah.map.label": {
-    "text": "Interactive hazard map of {name}. Move it with the arrow keys and zoom with plus and minus.",
-    "source": ""
+    "text": "Interactive na mapa ng panganib sa {name}. Igalaw ito gamit ang arrow keys at i-zoom gamit ang plus at minus na key.",
+    "source": "d59ce79c"
   },
   "noah.zoomIn": {
-    "text": "Zoom in",
-    "source": ""
+    "text": "Palakihin ang tanaw",
+    "source": "a3583899"
   },
   "noah.zoomOut": {
-    "text": "Zoom out",
-    "source": ""
+    "text": "Paliitin ang tanaw",
+    "source": "8570fe3a"
   },
   "noah.reset": {
-    "text": "Show all of {name}",
-    "source": ""
+    "text": "Ipakita lahat ng {name}",
+    "source": "74759815"
   },
   "noah.gesture.windows": {
-    "text": "Use Ctrl + scroll to zoom the map",
-    "source": ""
+    "text": "Gamitin ang Ctrl + scroll para mag-zoom sa mapa",
+    "source": "b2f55b58"
   },
   "noah.gesture.mac": {
-    "text": "Use ⌘ + scroll to zoom the map",
-    "source": ""
+    "text": "Gamitin ang ⌘ + scroll para mag-zoom sa mapa",
+    "source": "85ee6f17"
   },
   "noah.gesture.mobile": {
-    "text": "Use two fingers to move the map",
-    "source": ""
+    "text": "Gamitin ang dalawang daliri para igalaw ang mapa",
+    "source": "dcc3e44f"
   },
   "noah.pick.hint": {
-    "text": "Select a spot on the map to see its level in words.",
-    "source": ""
+    "text": "Mag-click ng isang lugar sa mapa upang makita ang lebel ng panganib dito",
+    "source": "c62485b8"
   },
   "noah.pick.level": {
-    "text": "At the spot you selected, the {hazard} map shows a level of: {level}.",
+    "text": "{level} ang lebel ng panganib sa {hazard} sa lugar na pinili mo.",
     "source": "34c79a91"
   },
   "noah.pick.none": {
-    "text": "At the spot you selected, the {hazard} map shows no mapped area. An area with no color is not the same as safe.",
-    "source": ""
+    "text": "Walang naitala ang mapa ng {hazard} sa lugar na napili mo. Hindi nangangahulugang ligtas ang lugar na walang kulay.",
+    "source": "141af45a"
   },
   "noah.note": {
-    "text": "Colors show where Project NOAH’s computer models place each hazard; they are not an inspection of the ground. Check with the town MDRRMO and the Mines and Geosciences Bureau before building or buying land. This map and the table below come from different sources and can disagree. Barangay outlines come from a government boundary file and are approximate, especially in the uplands. Hazard data fetched {date}.",
-    "source": ""
+    "text": "Pinapakita ng mga kulay kung saan nilalagay ng mga kompyuter ng Project NOAH ang mga panganib; hindi ito inspeksyon sa lupa. Makipag-ugnayan sa MDRRMO at sa Mines and Geosciences Bureau bago magtayo o bumili ng lupa. Ang mapa at ang talahanayan sa ibaba ay nagmula sa iba't ibang pinagkunan at maaaring magkaiba. Ang mga hangganan ng barangay ay nagmula sa isang government boundary file at mga tantya lamang, lalo na sa mga kabundukan. Ang datos ng panganib ay kinuha noong {date}.",
+    "source": "a842557e"
   },
   "noah.credits": {
-    "text": "Hazard layers: {noah} (DOST), with PAGASA and UP NIGS, through {dataset} open data, under the {odbl}. Terrain: {terrain}. Boundaries: NAMRIA and PSA, published by OCHA Philippines on {hdx} ({ccby}). Map software: {maplibre}.",
+    "text": "Mga panganib: {noah} (DOST), kasama ang PAGASA at UP NIGS, sa pamamagitan ng {dataset} open data, sa ilalim ng {odbl}. Kalupaan: {terrain}. Mga hangganan: NAMRIA at PSA, nilathala ng OCHA Philippines sa {hdx} ({ccby}). Software ng mapa: {maplibre}.",
     "source": "aec68680"
   },
   "noah.slice": {
-    "text": "The slice of NOAH data used for this map is shared under the ODbL: {file}.",
+    "text": "Ang parte ng datos ng NOAH na ginamit sa mapang ito ay ibinahagi sa ilalim ng ODbL: {file}.",
     "source": "7a38732e"
   },
   "noah.sliceLink": {
-    "text": "download the hazard data for this map ({size} MiB)",
+    "text": "i-download ang datos ng panganib para sa mapang ito ({size} MiB)",
     "source": "4487007b"
   },
   "sources.heading": {
-    "text": "Sources",
-    "source": ""
+    "text": "Mga pinagkunan ng impormasyon",
+    "source": "a2c773d1"
   },
   "sources.intro": {
-    "text": "Where the facts and maps on this page come from.",
-    "source": ""
+    "text": "Kung saan nanggaling ang mga datos at mapa sa pahinang ito",
+    "source": "412a7128"
   },
   "sources.population": {
-    "text": "Population: Philippine Statistics Authority censuses (1990 to 2020 as reported by PhilAtlas, 2024 from the PSA 2024 census).",
-    "source": ""
+    "text": "Populasyon: Philippine Statistics Authority censuses (1990 hanggang 2020 batay sa report ng PhilAtlas, ang 2024 ay mula sa PSA 2024 census).",
+    "source": "08af8b48"
   },
   "sources.hazards": {
-    "text": "Hazard levels and the nearest school and health facility: {hazardhunter} (DOST-PHIVOLCS GeoRiskPH).",
-    "source": ""
+    "text": "Antas ng panganib at ang pinakamalapit na mga pasilidad: {hazardhunter} (DOST-PHIVOLCS GeoRiskPH).",
+    "source": "8ea7b668"
   },
   "sources.noah": {
-    "text": "Interactive hazard map: {noah} (DOST), with PAGASA and UP NIGS, through BetterGov open data (dataset 22), licensed {odbl}.",
-    "source": ""
+    "text": "Interactive na mapa ng panganib: {noah} (DOST), kasama ang PAGASA at UP NIGS, sa pamamagitan ng BetterGov open data (dataset 22), gamit ang lisensyang {odbl}.",
+    "source": "75e4530e"
   },
   "sources.mgb": {
-    "text": "Hazard map: Mines and Geosciences Bureau 1:10,000 susceptibility maps, through {georisk}.",
-    "source": ""
+    "text": "Mapa ng panganib: Mines and Geosciences Bureau 1:10,000 susceptibility maps, through {georisk}.",
+    "source": "4fdda0a9"
   },
   "sources.terrain": {
-    "text": "Terrain: {terrain}.",
-    "source": ""
+    "text": "Kalupaan: {terrain}.",
+    "source": "817cf0ad"
   },
   "sources.boundaries": {
-    "text": "Boundaries: NAMRIA and PSA, published by OCHA Philippines on {hdx} ({ccby}). Approximate, not for legal or survey use; the outlines of upland barangays are rough.",
-    "source": ""
+    "text": "Mga hangganan: NAMRIA at PSA, inilathala ng OCHA Philippines sa {hdx} ({ccby}). Tantiya lamang, hindi maaaring gamitin sa sukat ng lupain; ang guhit ng mga matataas na barangay ay hindi detalyado.",
+    "source": "e330a29a"
   },
   "sources.land": {
-    "text": "Land values: Bureau of Internal Revenue RDO 63 schedule, through {placecheck}.",
-    "source": ""
+    "text": "Halaga ng lupa: Bureau of Internal Revenue RDO 63 schedule, sa pamamagitan ng {placecheck}.",
+    "source": "17cf480b"
   },
   "sources.officials": {
-    "text": "Officials: Department of the Interior and Local Government (DILG) listing.",
-    "source": ""
+    "text": "Mga opisyal: Listahan ng Department of the Interior and Local Government (DILG)",
+    "source": "679bb53d"
   },
   "notes.source": {
-    "text": "Source: {source}",
-    "source": ""
+    "text": "Pinagkunan: {source}",
+    "source": "1dd2c049"
   },
   "hall.links": {
-    "text": "Official website and social media",
-    "source": ""
+    "text": "Opisyal na website at social media",
+    "source": "2a6e346f"
   },
   "hall.hoursTypical": {
-    "text": "Typically 8:00 AM to 5:00 PM, Monday to Friday. Closed on the same national holidays as the Municipal Hall. Hours during the barangay fiesta are not yet confirmed.",
-    "source": ""
+    "text": "Karaniwan ay 8:00 AM hanggang 5:00 PM, Lunes hanggang Biyernes. Sarado sa mga pambansang holidays kagaya sa Munisipyo. Hindi pa kumpirmado ang oras sa piyesta ng barangay.",
+    "source": "e5c2f83e"
   },
   "hall.reported": {
-    "text": "The office hours and the patient transport van were reported to us as the same for every barangay. They are not yet confirmed with each barangay hall.",
-    "source": ""
+    "text": "Ang mga oras ng opisina at ang ambulansya ay nai-report sa amin pare-pareho sa bawat barangay. Hindi pa ito kumpirmado sa barangay.",
+    "source": "5b522052"
   },
   "services.van": {
-    "text": "Patient transport van",
-    "source": ""
+    "text": "Ambulansya",
+    "source": "2424d69a"
   },
   "services.van.note": {
-    "text": "Each barangay has a van for taking patients to a health facility. It is an ordinary van, not a fully equipped ambulance: it has no special medical equipment and no medical personnel. How to request it, and any fee, are not yet verified.",
+    "text": "Ang bawat barangay ay may sasakyan na pwedeng gamitin as pagdadala ng pasyente sa pagamutan. Ito ay ordinaryong sasakyan lamang at walang mga kasamang equipment o medical personnel. Kinukumpirma pa kung paano makagamit nito, at kung may bayad.",
     "source": "0c376646"
   },
   "services.van.emergency": {
-    "text": "In a medical emergency, call the {hotlines} instead.",
-    "source": ""
+    "text": "Sa panahon ng medical emergency, tumawag sa {hotlines}.",
+    "source": "211e37ee"
   },
   "services.van.hotlines": {
     "text": "emergency hotlines",
     "source": ""
   },
   "sources.hall": {
-    "text": "Barangay hall office hours and the patient transport van: reported to us as the same for every barangay; not yet confirmed with each hall.",
-    "source": ""
+    "text": "Ang oras ng barangay at ang ambulansya: ibinahagi lamang sa amin ang impormasyon na parehas ito sa lahat ng barangay; hindi pa kumpirmado.",
+    "source": "dea1655a"
   },
   "sources.notes": {
-    "text": "Written notes under Living in and History and places: credited under each note.",
-    "source": ""
+    "text": "Mga talâ sa Paninirahan at Kasaysayan at lugar: naka-credit sa bawat talâ.",
+    "source": "bac04eb4"
   },
   "noah.level.zone": {
-    "text": "Area a debris flow could reach",
-    "source": ""
+    "text": "Lugar na pwedeng maabot ng pagbahang may putik at bato",
+    "source": "56539e20"
   },
   "noah.streetsLink": {
-    "text": "street map data ({size} MiB)",
-    "source": ""
+    "text": "datos ng mapa ({size} MiB)",
+    "source": "72774d2a"
   },
   "noah.area.summary": {
-    "text": "Share of {name} at each level, as numbers",
-    "source": ""
+    "text": "Parte ng {name} sa bawat antas",
+    "source": "95d99120"
   },
   "noah.area.caption": {
-    "text": "Approximate share of {name} at each hazard level",
-    "source": ""
+    "text": "Tantiyadong parte ng {name} sa bawat antas ng panganib",
+    "source": "73e5a520"
   },
   "noah.area.hazard": {
-    "text": "Hazard",
-    "source": ""
+    "text": "Panganib",
+    "source": "bdd9f28d"
   },
   "noah.area.low": {
-    "text": "Low",
-    "source": ""
+    "text": "Mababa",
+    "source": "b1dd9521"
   },
   "noah.area.medium": {
-    "text": "Medium",
-    "source": ""
+    "text": "Katamtaman",
+    "source": "09be5f96"
   },
   "noah.area.high": {
-    "text": "High",
-    "source": ""
+    "text": "Mataas",
+    "source": "be0a061d"
   },
   "noah.area.zone": {
-    "text": "Debris flow area",
-    "source": ""
+    "text": "Naaabot ng ragasa ng baha na may putik at bato",
+    "source": "502e472b"
   },
   "noah.area.none": {
-    "text": "Not mapped",
-    "source": ""
+    "text": "Hindi naka-mapa",
+    "source": "617a9599"
   },
   "noah.area.na": {
-    "text": "not applicable",
-    "source": ""
+    "text": "hindi naaangkop",
+    "source": "17a3c77b"
   },
   "noah.area.note": {
     "text": "Percent of the barangay’s land, counted from points {spacing} meters apart, so the numbers are approximate. “Not mapped” means the data shows no hazard there, which is not the same as safe.",
     "source": ""
   },
   "noah.explain.patterns": {
-    "text": "Each level also has a pattern: dots for low, diagonal lines for medium, crosshatch for high, vertical lines for a debris flow area.",
+    "text": "Ang bawat antas ay may guhit: tuldok para sa mababa, patagilid na linya para sa katamtaman, at ekis para sa mataas, patayong guhit para sa lugar na abot ng baha.",
     "source": "343bb0cd"
   },
   "noah.patterns": {
-    "text": "Add patterns to the colors",
-    "source": ""
+    "text": "Lagyan ng guhit ang mga kulay",
+    "source": "efa96ac9"
   },
   "where.view": {
-    "text": "View",
-    "source": ""
+    "text": "Tanaw",
+    "source": "5e4baa18"
   },
   "where.view.streets": {
-    "text": "Streets",
-    "source": ""
+    "text": "Mga kalsada",
+    "source": "e12909d7"
   },
   "where.view.terrain": {
-    "text": "Terrain",
-    "source": ""
+    "text": "Kalupaan",
+    "source": "a7ff0cae"
   },
   "where.map.label": {
-    "text": "Interactive street map of Gloria with {name} outlined. Use the arrow keys to move and plus and minus to zoom. The same information is in the text below.",
-    "source": ""
+    "text": "Interactive na mapa ng Gloria na may linya ang {name}. Gamitin ang arrow keys para igalaw, at plus at minus para i-zoom. Makikita ding nakasulat sa baba ang kaparehong impormasyon.",
+    "source": "258bd5c8"
   },
   "where.credits": {
-    "text": "Streets and buildings: © OpenStreetMap contributors, packaged by Protomaps (ODbL). Terrain: Mapzen / AWS Open Data. Boundaries: NAMRIA and PSA, via OCHA (CC BY-IGO). Street names appear when you zoom in.",
-    "source": ""
+    "text": "Kalsada at gusali: © OpenStreetMap contributors, na-package ng Protomaps (ODbL). Kalupaan: Mapzen / AWS Open Data. Mga hangganan: NAMRIA at PSA, sa OCHA (CC BY-IGO). Nakikita ang pangalan ng mga kalsada kapag nag-zoom in sa mapa.",
+    "source": "54f108b6"
   },
   "noah.explain.landslide": {
-    "text": "Project NOAH’s guidance for each level. Low: build only with continuous monitoring. Medium: build only with slope protection and intervention, and continuous monitoring. High: no-dwelling zone.",
+    "text": "Gabay ng Project NOAH sa bawat antas. Mababa: magtayo lamang nang may tuloy-tuloy na monitoring. Katamtaman: magtayo na may proteksyon at sagot sa dalisdis, kasama ang tuloy-tuloy na monitoring. Mataas: huwag magtayo.",
+    "source": "5e490ee2"
+  },
+  "hazards.level.prone": {
+    "text": "Mataas ang panganib",
+    "source": "3fd41cc5"
+  },
+  "hazards.level.safe": {
+    "text": "Ligtas",
+    "source": "2d543a78"
+  },
+  "hazards.level.updating": {
+    "text": "Ina-update pa ang datos",
+    "source": "e5010519"
+  },
+  "hazards.level.notReported": {
+    "text": "Hindi nai-report",
+    "source": "8e02055d"
+  },
+  "hazards.level.low": {
+    "text": "Mababa ang panganib",
+    "source": "612b69f2"
+  },
+  "hazards.level.moderate": {
+    "text": "Katamtaman ang panganib",
+    "source": "51194e8d"
+  },
+  "hazards.level.high": {
+    "text": "Mataas ang panganib",
+    "source": "c5c0b86e"
+  },
+  "hazards.level.least": {
+    "text": "Pinakamababang panganib",
+    "source": "a305335f"
+  },
+  "hazards.detail.intensityVIII": {
+    "text": "Intensity 8",
+    "source": "6428b6f5"
+  },
+  "hazards.upTo": {
+    "text": "aabot sa",
+    "source": "07753989"
+  },
+  "hazards.fault.sentence": {
+    "text": "mga {km} km {direction} ng Central Mindoro Fault.",
+    "source": "8c422600"
+  },
+  "hazards.direction.east": {
+    "text": "silangan",
+    "source": "0053723c"
+  },
+  "hazards.direction.northeast": {
+    "text": "hilagang-silangan",
+    "source": "088c6e51"
+  },
+  "hazards.fault": {
+    "text": "Pinakamalapit na aktibong fault: {fault}",
+    "source": "d96d2e6f"
+  },
+  "hazards.detail.noLandslides": {
+    "text": "Walang naitalang pagguho ng lupa",
+    "source": ""
+  },
+  "hazards.detail.oldLandslides": {
+    "text": "Maraming luma o hindi aktibong pagguho ng lupa",
+    "source": ""
+  },
+  "hazards.detail.floodHeight": {
+    "text": "Kalahati hanggang isang metrong taas ng pagbaha at/o 1 hanggang 3 araw ng pagbaha",
     "source": ""
   },
   "noah.level.debris": {
-    "text": "Area a debris flow could reach",
+    "text": "Lugar na maaaring maabot ng pagragasa ng baha",
     "source": ""
   },
   "living.hazards": {
@@ -928,19 +992,19 @@
     "source": ""
   },
   "living.hazards.liquefaction": {
-    "text": "the ground is highly susceptible to liquefaction in a strong earthquake",
+    "text": "mataas ang panganib na lumambot ang lupa sa panahon ng malakas na lindol",
     "source": ""
   },
   "living.hazards.flood": {
-    "text": "flood susceptibility is {level}",
+    "text": "ang panganib sa pagbaha ay {level}",
     "source": ""
   },
   "living.hazards.landslide": {
-    "text": "rain-induced landslide susceptibility is {level}",
+    "text": "ang pagguho ng lupa dahil sa ulan ay {level}",
     "source": ""
   },
   "hall.facebook": {
-    "text": "Official Facebook page",
+    "text": "Opisyal Facebook page",
     "source": ""
   }
 }

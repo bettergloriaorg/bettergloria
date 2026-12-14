@@ -3651,17 +3651,22 @@ a[target="_blank"]::after {
 
 .bp-article {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-12);
   min-width: 0;
 }
 .bp-article > section {
   display: grid;
+  min-width: 0;
   gap: var(--space-4);
   align-content: start;
   scroll-margin-top: var(--space-6);
 }
 .bp-article p {
   margin: 0;
+}
+.bp-article p::first-letter {
+  text-transform:capitalize;
 }
 .bp-h2 {
   margin: 0;

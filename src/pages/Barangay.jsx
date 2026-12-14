@@ -31,7 +31,7 @@ import { useT, useRich, useLang, useMark } from "../lib/I18n.jsx";
 import { fill } from "../lib/i18n.js";
 import { useCurrentSection } from "../lib/useCurrentSection.js";
 import { formatCheckDate } from "../lib/hotlines.js";
-import { directionOf, distanceKm, hazardTone, neighbors, peso, schoolName, sentenceCase } from "../lib/barangay.js";
+import { directionOf, distanceKm, hazardTone, neighbors, peso, schoolName } from "../lib/barangay.js";
 import gloria from "../data/gloria.json";
 import index from "../data/barangays/index.json";
 import noahMaps from "../data/noah-maps.json";
@@ -62,7 +62,9 @@ const SECTIONS = [
   "glance",
   "sources",
 ];
-const HAZARD_ORDER = ["groundShaking", "liquefaction", "ashfall", "rainInducedLandslide", "groundRupture", "flood", "stormSurge", "tsunami"];
+// Flood and storm surge are not in this table: they come from Project NOAH in
+// the Hazards map above, and HazardHunterPH has no data for them.
+const HAZARD_ORDER = ["groundShaking", "liquefaction", "ashfall", "rainInducedLandslide", "groundRupture", "tsunami"];
 const SERVICES = ["clearance", "indigency", "residency", "cedula", "business"];
 
 export default function Barangay() {
@@ -102,6 +104,21 @@ function Data({ children }) {
   const lang = useLang();
   return lang === "tl" ? <span lang="en">{children}</span> : children;
 }
+
+const HAZARD_LEVEL_KEYS = {
+  "Prone": "prone",
+  "Safe": "safe",
+  "Data being updated": "updating",
+  "Not reported": "notReported",
+  "Low Susceptibility": "low",
+  "Moderately Susceptible": "moderate",
+  "Moderate Susceptibility": "moderate",
+  "Highly Susceptible": "high",
+  "High Susceptibility": "high",
+  "Least Susceptible": "least",
+};
+const HAZARD_DETAIL_KEYS = { "Intensity VIII": "intensityVIII" };
+const HAZARD_DIRECTION_KEYS = { east: "east", northeast: "northeast" };
 
 function BarangayPage({ b }) {
   const t = useT();
@@ -203,6 +220,15 @@ function BarangayPage({ b }) {
   // ---- Hazards ----
   const hazardRows = HAZARD_ORDER.map((key) => b.hazards.items.find((h) => h.key === key)).filter(Boolean);
   const anyNotReported = hazardRows.some((h) => h.level === "Not reported");
+  // The data sheet gives these values in English. Each known value has a
+  // translation key; an unknown value is shown as it was written.
+  const levelText = (level) => (HAZARD_LEVEL_KEYS[level] ? t(`barangay.hazards.level.${HAZARD_LEVEL_KEYS[level]}`) : level);
+  const detailText = (detail) => (HAZARD_DETAIL_KEYS[detail] ? t(`barangay.hazards.detail.${HAZARD_DETAIL_KEYS[detail]}`) : detail);
+  const faultText = (text) => {
+    const m = /^About ([\d.]+) km (\S+) of the Central Mindoro Fault$/.exec(text ?? "");
+    if (!m || !HAZARD_DIRECTION_KEYS[m[2]]) return text;
+    return fill(t("barangay.hazards.fault.sentence"), { km: m[1], direction: t(`barangay.hazards.direction.${HAZARD_DIRECTION_KEYS[m[2]]}`) });
+  };
 
   const sitios = b.sitiosPuroks ?? [];
   // Official website and social media pages. The data sheet may carry a list
@@ -555,8 +581,8 @@ function BarangayPage({ b }) {
                           <td className={`bp-level bp-level--${tone}`}>
                             <span className="bp-dot" aria-hidden="true" />
                             <Data>
-                              {sentenceCase(h.level)}
-                              {h.key === "groundShaking" && h.detail ? `, up to ${h.detail}` : ""}
+                              {levelText(h.level)}
+                              {h.key === "groundShaking" && h.detail ? `, ${t("barangay.hazards.upTo")} ${detailText(h.detail)}` : ""}
                             </Data>
                           </td>
                         </tr>
@@ -567,7 +593,7 @@ function BarangayPage({ b }) {
               </div>
               {anyNotReported && <p className="bp-source">{t("barangay.hazards.notReported")}</p>}
               <p>
-                <Data>{fill(t("barangay.hazards.fault"), { fault: b.hazards.nearestActiveFault.replace(/^About/, "about") })}</Data>
+                {fill(t("barangay.hazards.fault"), { fault: faultText(b.hazards.nearestActiveFault) })}
               </p>
               <p>
                 <ExternalLink href={b.hazards.fullReport.url}>{t("barangay.hazards.report")}</ExternalLink>

@@ -168,7 +168,7 @@
     "source": "03d632c7"
   },
   "sources": {
-    "text": "Mga pinagmulan: 2024 Census of Population ng PSA; mga hangganan mula sa philippines-json-maps (PSGC).",
+    "text": "Mga pinagmulan: 2024 Census of Population ng PSA; mga hangganan mula sa NAMRIA at PSA, sa OCHA (CC BY-IGO).",
     "source": "ba850c65"
   },
   "sources.checked": {
@@ -176,11 +176,11 @@
     "source": "ba0d30a6"
   },
   "map.forest": {
-    "text": "Forest land (not part of a barangay)",
-    "source": ""
+    "text": "Lupang kagubatan (hindi sakop ng barangay)",
+    "source": "04ea5f63"
   },
   "map.forestNote": {
-    "text": "The shaded area is forest land, which the government administers separately from the barangays.",
-    "source": ""
+    "text": "Ang parteng may kulay ay lupang kagubatan, na kinokontrol ng pamahalaan hiwalay sa barangay.",
+    "source": "615b00a7"
   }
 }

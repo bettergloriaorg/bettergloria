@@ -65,7 +65,6 @@
   "hazards.item.flood": "Flood",
   "hazards.item.stormSurge": "Storm surge",
   "hazards.item.tsunami": "Tsunami",
-  "hazards.fault": "Nearest active fault: {fault}.",
   "hazards.report": "Full hazard report for this point (PDF)",
   "hazards.notReported": "Not reported means HazardHunterPH showed no result for this hazard at the point. It does not mean the hazard is absent.",
   "people.heading": "Who lives here",
@@ -228,5 +227,19 @@
   "where.view.terrain": "Terrain",
   "where.map.label": "Interactive street map of Gloria with {name} outlined. Use the arrow keys to move and plus and minus to zoom. The same information is in the text below.",
   "where.credits": "Streets and buildings: © OpenStreetMap contributors, packaged by Protomaps (ODbL). Terrain: Mapzen / AWS Open Data. Boundaries: NAMRIA and PSA, via OCHA (CC BY-IGO). Street names appear when you zoom in.",
-  "noah.explain.landslide": "Project NOAH’s guidance for each level. Low: build only with continuous monitoring. Medium: build only with slope protection and intervention, and continuous monitoring. High: no-dwelling zone."
+  "noah.explain.landslide": "Project NOAH’s guidance for each level. Low: build only with continuous monitoring. Medium: build only with slope protection and intervention, and continuous monitoring. High: no-dwelling zone.",
+  "hazards.level.prone": "Prone",
+  "hazards.level.safe": "Safe",
+  "hazards.level.updating": "Data being updated",
+  "hazards.level.notReported": "Not reported",
+  "hazards.level.low": "Low susceptibility",
+  "hazards.level.moderate": "Moderate susceptibility",
+  "hazards.level.high": "High susceptibility",
+  "hazards.level.least": "Least susceptible",
+  "hazards.detail.intensityVIII": "Intensity VIII",
+  "hazards.upTo": "up to",
+  "hazards.fault.sentence": "about {km} km {direction} of the Central Mindoro Fault",
+  "hazards.direction.east": "east",
+  "hazards.direction.northeast": "northeast",
+  "hazards.fault": "Nearest active fault: {fault}."
 }

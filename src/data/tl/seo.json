@@ -116,15 +116,15 @@
     "source": ""
   },
   "barangay.description": {
-    "text": "Barangay {name} in Gloria, Oriental Mindoro: population, officials, nearby schools and health center, hazard levels and maps, and land values, each with its source.",
-    "source": ""
+    "text": "Barangay {name} sa Gloria, Oriental Mindoro: populasyon, mga opisyal, malapit na paaralan at health center, mapa at antas ng panganib, at halaga ng lupa.",
+    "source": "55985fb6"
   },
   "barangay.ogTitle": {
     "text": "Barangay {name}, Gloria, Oriental Mindoro",
     "source": ""
   },
   "barangay.ogDescription": {
-    "text": "Population, officials, nearby facilities and hazards for Barangay {name}, with sources.",
-    "source": ""
+    "text": "Populasyon, mga opisyal, malapit na pasilidad, at panganib para sa Barangay {name}.",
+    "source": "841c7e2b"
   }
 }
