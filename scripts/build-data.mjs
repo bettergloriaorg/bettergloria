@@ -303,6 +303,30 @@ if (!fs.existsSync(XLSX_PATH)) {
 }
 const wb = new ExcelJS.Workbook();
 await wb.xlsx.readFile(XLSX_PATH);
+// Some spreadsheet programs keep only the part of a link before "#" when they
+// save, which would send everyone to the Wayback map's start page. The page
+// wanted is the one centered on the barangay point, so restore that part.
+function withMapCenter(link, lat, lng) {
+  if (!link || !/^https:\/\/livingatlas\.arcgis\.com\/wayback\/?$/.test(link.url)) return link;
+  return { ...link, url: `${link.url.replace(/\/?$/, "/")}#mapCenter=${lng}%2C${lat}%2C16` };
+}
+
+// A formula cell with no saved result means the file was last saved by a tool
+// that does not calculate (some scripts and converters do this). Every number
+// that comes from a formula would read as empty, and the errors that follow
+// are confusing, so say it plainly first.
+{
+  let uncalculated = 0;
+  wb.eachSheet((ws) => ws.eachRow((row) => row.eachCell((cell) => {
+    const v = cell.value;
+    if (v && typeof v === "object" && (v.formula !== undefined || v.sharedFormula !== undefined) && v.result === undefined) uncalculated++;
+  })));
+  if (uncalculated) {
+    console.error(`\nThe workbook has ${uncalculated} formula cells with no saved value (it was last saved by a tool that does not calculate).`);
+    console.error("Open data/source/bettergloria-data.xlsx in Excel or Google Sheets, let it calculate, save it again, and run npm run data:build.\n");
+    process.exit(1);
+  }
+}
 const sheet = (name) => {
   const ws = wb.getWorksheet(name);
   if (!ws) throw new Error(`The workbook has no tab named "${name}".`);
@@ -533,30 +557,166 @@ const offSource = noteBelow(wsOff, offRows.endRow, /^Sources?:\s*/);
 const offNote = noteBelow(wsOff, offRows.endRow, /^Notes?:\s*/);
 const officialsChecked = dateFromNote(offSource, "Officials");
 
-// --- Sitios and puroks ---
-const wsSit = sheet("Sitios and puroks");
+// --- Sitios ---
+// The site uses "sitio" only. (The tab used to be called "Sitios and puroks".)
+const TODAY = new Date().toISOString().slice(0, 10);
+const wsSit = wb.getWorksheet("Sitios") ?? sheet("Sitios and puroks");
 const sitRows = readTable(wsSit, ["Barangay", "PSGC code", "Type", "Name", "Other spellings", "Source", "Added", "Status"]);
 const sitiosByPsgc = new Map();
 let sitiosAdded = null;
+const futureSitioDates = new Set();
 for (const row of sitRows) {
-  const where = `Sitios and puroks, row ${row.rowNumber} (${row.get("Name")})`;
+  const where = `Sitios, row ${row.rowNumber} (${row.get("Name")})`;
   const psgc = asPsgc(row.get("PSGC code"), where);
   if (!psgc) continue;
-  const type = row.get("Type");
-  if (!["Sitio", "Purok"].includes(type)) fail(`${where}: Type must be Sitio or Purok, got ${JSON.stringify(type)}.`);
+  if (row.get("Type") !== "Sitio") fail(`${where}: Type must be Sitio, got ${JSON.stringify(row.get("Type"))}. The site does not use "purok".`);
   if (!row.get("Name")) fail(`${where}: Name is empty.`);
   const added = row.get("Added");
-  if (added && (!sitiosAdded || added > sitiosAdded)) sitiosAdded = added;
+  // A date in the future cannot be a date someone added a row, so it is not
+  // trusted as the "last checked" date (and the build says so).
+  if (added && added > TODAY) futureSitioDates.add(added);
+  else if (added && (!sitiosAdded || added > sitiosAdded)) sitiosAdded = added;
   const status = row.get("Status");
   if (!sitiosByPsgc.has(psgc)) sitiosByPsgc.set(psgc, []);
   sitiosByPsgc.get(psgc).push({
-    type: type?.toLowerCase() ?? null,
     name: row.get("Name"),
     otherSpellings: splitList(row.get("Other spellings")),
     status,
     confirmed: status === "Confirmed",
     source: typeof row.get("Source") === "object" ? row.get("Source") : { text: row.get("Source"), url: null },
     added,
+  });
+}
+
+// --- Barangay-run data: census, health team and schedule, services, contacts ---
+// All four tabs are keyed by PSGC code. "Collected" is a full date (2026-12-12)
+// or, when only the month is known, a month and year ("December 2026"). We keep
+// exactly what was given: a day is never invented.
+const MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+function monthOf(value, where) {
+  const text = String(value ?? "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(text) && !Number.isNaN(Date.parse(text))) {
+    if (text > TODAY) warn(`${where}: "Collected" (${text}) is after today.`);
+    return text;
+  }
+  const m = /^([A-Za-z]+)\s+(\d{4})$/.exec(text);
+  const month = m ? MONTH_NAMES.indexOf(m[1].toLowerCase()) + 1 : 0;
+  if (!month) {
+    fail(`${where}: "Collected" must be a date like 2026-12-12 or a month and year like "December 2026", got ${JSON.stringify(value)}.`);
+    return null;
+  }
+  return `${m[2]}-${String(month).padStart(2, "0")}`;
+}
+// What every barangay-reported row carries: who said it and when.
+const reported = (row, where) => ({
+  source: row.get("Source"),
+  collected: monthOf(row.get("Collected"), where),
+  status: row.get("Status"),
+});
+const byPsgc = (map, psgc, value) => {
+  if (!map.has(psgc)) map.set(psgc, []);
+  map.get(psgc).push(value);
+};
+
+const wsCen = sheet("Barangay census");
+const cenRows = readTable(wsCen, ["Barangay", "PSGC code", "Year counted", "Total", "Female", "Male", "Source", "Collected", "Status"]);
+const countsByPsgc = new Map();
+for (const row of cenRows) {
+  const where = `Barangay census, row ${row.rowNumber} (${row.get("Barangay")})`;
+  const psgc = asPsgc(row.get("PSGC code"), where);
+  if (!psgc) continue;
+  const [year, total, female, male] = ["Year counted", "Total", "Female", "Male"].map((h) => asNumber(row.get(h), `${where}, ${h}`));
+  if (total !== null && female !== null && male !== null && female + male !== total) {
+    fail(`${where}: female (${female}) plus male (${male}) is not the total (${total}).`);
+  }
+  byPsgc(countsByPsgc, psgc, { year, total, female, male, ...reported(row, where) });
+}
+// (The tab's "PSA 2024" and "Difference" columns are formulas; they are not read.
+// The page never shows a difference: these counts follow different rules.)
+
+const wsHealth = sheet("Barangay health");
+const HEALTH_ROLES = {
+  "Nurse (DOH)": "nurse",
+  "Midwife (RHU)": "midwife",
+  "Barangay health worker (president)": "bhwPresident",
+  "Barangay health worker": "bhw",
+  "Barangay nutrition scholar": "nutritionScholar",
+};
+const teamRows = readTable(wsHealth, ["Barangay", "PSGC code", "Role", "Name", "Employed by", "Note", "Source", "Collected", "Status"]);
+const teamByPsgc = new Map();
+for (const row of teamRows) {
+  const where = `Barangay health (team), row ${row.rowNumber} (${row.get("Name")})`;
+  const psgc = asPsgc(row.get("PSGC code"), where);
+  if (!psgc) continue;
+  const role = HEALTH_ROLES[row.get("Role")];
+  if (!role) fail(`${where}: unknown role ${JSON.stringify(row.get("Role"))}. Known roles: ${Object.keys(HEALTH_ROLES).join("; ")}.`);
+  if (!row.get("Name")) fail(`${where}: Name is empty.`);
+  byPsgc(teamByPsgc, psgc, {
+    role,
+    name: row.get("Name"),
+    employedBy: row.get("Employed by") ?? null,
+    note: row.get("Note") ?? null,
+    ...reported(row, where),
+  });
+}
+const clinicRows = readTable(wsHealth, ["Barangay", "PSGC code", "When", "Vaccines", "Other services", "Where", "Source", "Collected", "Status"]);
+const clinicByPsgc = new Map();
+for (const row of clinicRows) {
+  const where = `Barangay health (schedule), row ${row.rowNumber} (${row.get("Barangay")})`;
+  const psgc = asPsgc(row.get("PSGC code"), where);
+  if (!psgc) continue;
+  if (clinicByPsgc.has(psgc)) fail(`${where}: more than one schedule for this barangay.`);
+  clinicByPsgc.set(psgc, {
+    when: row.get("When"),
+    vaccines: splitList(row.get("Vaccines")),
+    vaccinesText: row.get("Vaccines"),
+    otherServices: row.get("Other services") ?? null,
+    where: row.get("Where") ?? null,
+    ...reported(row, where),
+  });
+}
+
+const wsServ = sheet("Barangay services");
+const servRows = readTable(wsServ, ["Barangay", "PSGC code", "Service", "Fee (₱)", "Fee notes", "Requirements", "Processing time", "Source", "Collected", "Status"]);
+const servicesByPsgc = new Map();
+for (const row of servRows) {
+  const where = `Barangay services, row ${row.rowNumber} (${row.get("Service")})`;
+  const psgc = asPsgc(row.get("PSGC code"), where);
+  if (!psgc) continue;
+  const fee = asNumber(row.get("Fee (₱)"), `${where}, fee`);
+  if (fee !== null && fee < 0) fail(`${where}: the fee cannot be negative.`);
+  let feeNote = row.get("Fee notes") ?? null;
+  // "Free" beside a fee of 0 only repeats what the page already says.
+  if (fee === 0 && typeof feeNote === "string" && /^free\.?$/i.test(feeNote)) feeNote = null;
+  byPsgc(servicesByPsgc, psgc, {
+    service: row.get("Service"),
+    feePhp: fee,
+    feeNote,
+    requirements: row.get("Requirements") ?? null,
+    processingTime: row.get("Processing time") ?? null,
+    ...reported(row, where),
+  });
+}
+const contactRows = readTable(wsServ, ["Barangay", "PSGC code", "Type", "Value", "Note", "Source", "Collected", "Status"]);
+const contactsByPsgc = new Map();
+const skippedContacts = [];
+for (const row of contactRows) {
+  const where = `Barangay services (contacts), row ${row.rowNumber} (${row.get("Type")})`;
+  const psgc = asPsgc(row.get("PSGC code"), where);
+  if (!psgc) continue;
+  const raw = row.get("Value");
+  const value = typeof raw === "string" ? raw.trim() : (raw && typeof raw === "object" ? raw.url ?? raw.text : null);
+  // Only web addresses are published. A phone number or email could be
+  // personal, so those are left out until someone decides to publish them.
+  if (typeof value !== "string" || !/^https:\/\/[^\s]+$/.test(value)) {
+    skippedContacts.push(`${row.get("Barangay")}: ${row.get("Type")}`);
+    continue;
+  }
+  byPsgc(contactsByPsgc, psgc, {
+    type: row.get("Type"),
+    url: value,
+    note: row.get("Note") ?? null,
+    ...reported(row, where),
   });
 }
 
@@ -758,8 +918,11 @@ checkSameBarangays("Geography", geoByPsgc);
 checkSameBarangays("Hazards", hazByPsgc);
 checkSameBarangays("Reference links", refByPsgc);
 checkSameBarangays("Zonal values", new Map([...zonByPsgc].map(([k, v]) => [k, v])));
+for (const [tab, map] of [["Barangay census", countsByPsgc], ["Barangay health (team)", teamByPsgc], ["Barangay health (schedule)", clinicByPsgc], ["Barangay services", servicesByPsgc], ["Barangay services (contacts)", contactsByPsgc]]) {
+  for (const psgc of map.keys()) if (!master.has(psgc)) fail(`${tab}: PSGC ${psgc} is not in "Population 2024".`);
+}
 for (const [psgc, entries] of sitiosByPsgc) {
-  if (!master.has(psgc)) fail(`Sitios and puroks: PSGC ${psgc} is not in "Population 2024" (${entries[0].name}).`);
+  if (!master.has(psgc)) fail(`Sitios: PSGC ${psgc} is not in "Population 2024" (${entries[0].name}).`);
 }
 for (const psgc of master.keys()) {
   if (!officialsByPsgc.has(psgc)) fail(`Officials: no officials listed for ${master.get(psgc).name}.`);
@@ -859,6 +1022,12 @@ for (const [psgc, b] of master) {
   }
 
   const sitios = sitiosByPsgc.get(psgc) ?? null; // null = nothing recorded yet, NOT "has none"
+  // Barangay-run data: null or an empty list means nothing reported yet.
+  const ownCounts = (countsByPsgc.get(psgc) ?? []).sort((x, y) => y.year - x.year);
+  const team = teamByPsgc.get(psgc) ?? [];
+  const clinic = clinicByPsgc.get(psgc) ?? null;
+  const reportedServices = servicesByPsgc.get(psgc) ?? [];
+  const reportedContacts = contactsByPsgc.get(psgc) ?? [];
   const z = zon.values;
 
   barangays.push({
@@ -881,11 +1050,12 @@ for (const [psgc, b] of master) {
       coordinates: { lat, lng },
       elevationM: asNumber(g("Elevation (m, est.)"), `${geo.where}, elevation`),
       areaKm2: asNumber(g("Area (km², boundary file)"), `${geo.where}, area`),
-      // Two neighbor lists that disagree for most barangays. Both are kept
-      // until someone decides which the pages should use.
+      // The pages list the neighbors from the boundary file (inGloria). The
+      // PhilAtlas list is kept for comparison; its neighbors in other towns are
+      // still the only source for those.
       borderedBy: {
+        inGloria: fromBoundary,
         philatlas: { inGloria: inGlr, otherTowns },
-        boundaryFile: fromBoundary,
         listsAgree,
       },
       note: geoNote?.text ?? null,
@@ -908,7 +1078,10 @@ for (const [psgc, b] of master) {
       source: SOURCE_NOTE.hazards,
     },
     officials,
-    sitiosPuroks: sitios,
+    sitios,
+    // Counts the barangay made itself. Shown beside the PSA census, never in it.
+    barangayCounts: ownCounts,
+    health: { team, schedule: clinic },
     zonalValues: {
       matched: Boolean(z.residential || z.commercial || z.agricultural),
       residential: z.residential,
@@ -920,12 +1093,13 @@ for (const [psgc, b] of master) {
     referenceLinks: {
       philatlas,
       hazardReport,
-      historicalImagery: imagery && typeof imagery === "object" ? asUrl(imagery, `${geo.where}, historical imagery`) : null,
+      historicalImagery: imagery && typeof imagery === "object" ? withMapCenter(asUrl(imagery, `${geo.where}, historical imagery`), lat, lng) : null,
     },
     // Not in the workbook yet. These stay null until someone verifies them locally.
     hall: { directions: null, hours: null, contacts: null, facebookUrl: null },
-    services: null,
-    immunization: null,
+    // Services and fees the barangay reported, and its official pages.
+    services: reportedServices,
+    contacts: reportedContacts,
     lastChecked: {
       profile: null, // PSGC code, urban/rural, 2024 count: the workbook gives no check date
       population: populationChecked,
@@ -933,7 +1107,7 @@ for (const [psgc, b] of master) {
       hazards: hazardsChecked,
       nearby: hazardsChecked,
       officials: officialsChecked,
-      sitiosPuroks: sitios ? sitiosAdded : null,
+      sitios: sitios ? sitiosAdded : null,
       zonalValues: zonalChecked,
     },
   });
@@ -958,8 +1132,8 @@ const indexFile = {
       urbanRural: b.urbanRural,
       // The center point, for distances (a barangay page's "km from the town center").
       coordinates: b.location.coordinates,
-      // Names only, so the index page's search can match sitios and puroks too.
-      sitiosPuroks: b.sitiosPuroks?.map(({ type, name, otherSpellings }) => ({ type, name, otherSpellings })) ?? null,
+      // Names only, so the index page's search can match sitios too.
+      sitios: b.sitios?.map(({ name, otherSpellings }) => ({ name, otherSpellings })) ?? null,
     }))
     .sort((a, b) => a.name.localeCompare(b.name)),
 };
@@ -1133,14 +1307,33 @@ if (fs.existsSync(GEO_PATH)) {
 // Things that are fine to ship but that a person should know about.
 const missingZonal = barangays.filter((b) => !b.zonalValues.matched).map((b) => b.name);
 if (missingZonal.length) warn(`${missingZonal.length} barangays have no zonal values: ${missingZonal.join(", ")}.`);
-const unconfirmedSitios = barangays.filter((b) => b.sitiosPuroks?.some((s) => !s.confirmed)).map((b) => b.name);
-if (unconfirmedSitios.length) warn(`Sitios and puroks are recorded for ${unconfirmedSitios.length} of ${barangays.length} barangays (${unconfirmedSitios.join(", ")}), all still unconfirmed.`);
+const unconfirmedSitios = barangays.filter((b) => b.sitios?.some((s) => !s.confirmed)).map((b) => b.name);
+if (unconfirmedSitios.length) warn(`Sitios are recorded for ${unconfirmedSitios.length} of ${barangays.length} barangays (${unconfirmedSitios.join(", ")}), still unconfirmed.`);
+if (futureSitioDates.size) warn(`Sitios: "Added" has dates after today (${[...futureSitioDates].sort().join(", ")}); they were ignored for the last-checked date. Check the Sitios tab for a fill-down mistake.`);
+if (skippedContacts.length) warn(`Barangay services (contacts): only web addresses are published, so these were left out: ${skippedContacts.join("; ")}.`);
+{
+  // The Officials tab may carry a second block of officials the barangays
+  // reported (with Source, Collected and Status). It is not merged yet.
+  const hasReportedBlock = (() => {
+    for (let r = offRows.endRow + 1; r <= wsOff.rowCount; r++) {
+      const names = [];
+      wsOff.getRow(r).eachCell((cell) => names.push(textOf(cellValue(cell))));
+      if (names.includes("Position") && names.includes("Source")) return true;
+    }
+    return false;
+  })();
+  warn(hasReportedBlock
+    ? "Officials: a block of barangay-reported officials was found, but the build does not merge it yet."
+    : "Officials: no block of barangay-reported officials found below the DILG list, so officials are DILG only.");
+}
+const withOwnCount = barangays.filter((b) => b.barangayCounts.length).map((b) => b.name);
+if (withOwnCount.length) warn(`Barangay-run counts exist for ${withOwnCount.join(", ")} only; every other barangay shows PSA figures alone.`);
 const noDate = Object.entries(gloria.lastChecked).filter(([, d]) => d === null).map(([k]) => k);
 if (noDate.length) warn(`No check date in the workbook for these town sections: ${noDate.join(", ")}. Their lastChecked is null.`);
 warn(`Barangay "profile" (PSGC code, urban or rural, 2024 count) has no check date in the workbook, so lastChecked.profile is null.`);
 const disagree = barangays.filter((b) => !b.location.borderedBy.listsAgree).length;
-if (disagree) warn(`"Bordered by": the PhilAtlas and boundary-file lists disagree for ${disagree} of ${barangays.length} barangays; both are kept.`);
-warn(`Hall, hours, contacts, Facebook page, services, immunization and setting are not in the workbook, so they are null for all ${barangays.length} barangays.`);
+if (disagree) warn(`"Bordered by": the pages use the boundary-file list; the PhilAtlas list differs for ${disagree} of ${barangays.length} barangays and is kept only for comparison.`);
+warn(`Hall address, hours, phone and setting are not in the workbook, so they are null for all ${barangays.length} barangays.`);
 
 if (errors.length) {
   console.error(`\nDATA BUILD FAILED: ${errors.length} problem${errors.length === 1 ? "" : "s"} found. Nothing was written.\n`);

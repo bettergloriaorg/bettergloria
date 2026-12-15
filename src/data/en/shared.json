@@ -41,5 +41,7 @@
   "nav.barangays": "Barangays",
   "link.newTab": ", opens in a new tab",
   "footer.cost.label": "Cost to Glorianos:",
-  "footer.cost.spoken": "0 pesos"
+  "footer.cost.spoken": "0 pesos",
+  "money.peso": "peso",
+  "money.pesos": "pesos"
 }

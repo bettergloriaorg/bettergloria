@@ -22,16 +22,20 @@ import Hotlines from "../components/home/Hotlines.jsx";
 import UnofficialNote from "../components/home/UnofficialNote.jsx";
 import WhereIt from "../components/barangay/WhereIt.jsx";
 import HazardMaps from "../components/barangay/HazardMaps.jsx";
+import ServiceAccordion from "../components/barangay/ServiceAccordion.jsx";
 import PopulationLine from "../components/barangay/PopulationLine.jsx";
 import NotFound from "./NotFound.jsx";
 import { LocalLink as Link } from "../components/ui/LocalLink.jsx";
 import ExternalLink from "../components/ui/ExternalLink.jsx";
 import Icon from "../components/ui/Icon.jsx";
+import Money, { PesoText } from "../components/ui/Money.jsx";
+import { withDots } from "../components/ui/Dot.jsx";
+import Dot from "../components/ui/Dot.jsx";
 import { useT, useRich, useLang, useMark } from "../lib/I18n.jsx";
 import { fill } from "../lib/i18n.js";
 import { useCurrentSection } from "../lib/useCurrentSection.js";
 import { formatCheckDate } from "../lib/hotlines.js";
-import { directionOf, distanceKm, hazardTone, neighbors, peso, schoolName } from "../lib/barangay.js";
+import { directionOf, distanceKm, hazardTone, neighbors, schoolName } from "../lib/barangay.js";
 import gloria from "../data/gloria.json";
 import index from "../data/barangays/index.json";
 import noahMaps from "../data/noah-maps.json";
@@ -102,8 +106,21 @@ function Dash({ label }) {
 // marked as such, so a screen reader pronounces it correctly.
 function Data({ children }) {
   const lang = useLang();
-  return lang === "tl" ? <span lang="en">{children}</span> : children;
+  // Pieces joined by " · " in the data get the accessible dot.
+  const body = typeof children === "string" ? withDots(children) : children;
+  return lang === "tl" ? <span lang="en">{body}</span> : body;
 }
+
+// Roles in the health team, in the order they are shown. The barangay health
+// worker president is listed with the other workers, marked in words.
+const HEALTH_ROLES = [["nurse", "nurse"], ["midwife", "midwife"], ["bhw", "bhw"], ["nutritionScholar", "nutritionScholar"]];
+
+// Wording that repeats across barangays in the data files. Each is translated
+// once, in src/data/<lang>/phrases.json; any other wording shows as written.
+// The key here is the exact English text in the data.
+const PHRASE_KEYS = {
+  "Within the day": "withinTheDay",
+};
 
 const HAZARD_LEVEL_KEYS = {
   "Prone": "prone",
@@ -174,9 +191,9 @@ function BarangayPage({ b }) {
   };
 
   // ---- Where it is ----
-  const borders = b.location.borderedBy.philatlas;
+  const borders = b.location.borderedBy;
   const borderLinks = borders.inGloria.map((s) => <Link key={s} to={`/government/barangays/${s}`}>{brgy(s).name}</Link>);
-  const otherTowns = borders.otherTowns.map((o) => `${o.barangay} (${o.town})`);
+  const otherTowns = borders.philatlas.otherTowns.map((o) => `${o.barangay} (${o.town})`);
   const osm = `https://www.openstreetmap.org/?mlat=${here.lat}&mlon=${here.lng}#map=14/${here.lat}/${here.lng}`;
 
   // ---- Land values ----
@@ -186,9 +203,9 @@ function BarangayPage({ b }) {
   const landCell = (z) =>
     z && z.median != null ? (
       z.min === z.max ? (
-        peso(z.median)
+        <Money amount={z.median} />
       ) : (
-        fill(t("barangay.land.range"), { median: peso(z.median), min: peso(z.min), max: peso(z.max) })
+        rich("barangay.land.range", { median: <Money amount={z.median} />, min: <Money amount={z.min} />, max: <Money amount={z.max} /> })
       )
     ) : (
       <Dash label={t("barangay.notListed")} />
@@ -219,6 +236,9 @@ function BarangayPage({ b }) {
 
   // ---- Hazards ----
   const hazardRows = HAZARD_ORDER.map((key) => b.hazards.items.find((h) => h.key === key)).filter(Boolean);
+  // A reported clinic schedule shows only once it is no longer "To confirm...".
+  const schedule = b.health.schedule;
+  const showSchedule = Boolean(schedule) && !/^to confirm/i.test(schedule.status);
   const anyNotReported = hazardRows.some((h) => h.level === "Not reported");
   // The data sheet gives these values in English. Each known value has a
   // translation key; an unknown value is shown as it was written.
@@ -230,10 +250,77 @@ function BarangayPage({ b }) {
     return fill(t("barangay.hazards.fault.sentence"), { km: m[1], direction: t(`barangay.hazards.direction.${HAZARD_DIRECTION_KEYS[m[2]]}`) });
   };
 
-  const sitios = b.sitiosPuroks ?? [];
+  const sitios = b.sitios ?? [];
   // Official website and social media pages. The data sheet may carry a list
   // (hall.links, each { label, url }) or the older single Facebook address.
-  const hallLinks = b.hall.links ?? (b.hall.facebookUrl ? [{ label: "Facebook", url: b.hall.facebookUrl }] : []);
+  // Barangay-reported rows carry a source and a date ("2026-12-12") or, when
+  // only the month is known, a month ("2026-12"). Show exactly that.
+  const monthText = (ym) => {
+    if (ym.length === 10) return formatCheckDate(ym, lang);
+    const [y, m] = ym.split("-").map(Number);
+    return new Intl.DateTimeFormat(lang === "tl" ? "fil-PH" : "en-PH", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(Date.UTC(y, m - 1, 1)));
+  };
+  const reportedLine = (rows) => {
+    const seen = [...new Set(rows.map((r) => `${r.source}|${r.collected}`))];
+    return seen.map((k) => {
+      const [source, collected] = k.split("|");
+      return fill(t("barangay.reported.source"), { source, month: monthText(collected) });
+    }).join(" ");
+  };
+  // The barangay's own count, shown beside the PSA census and never added to it.
+  const ownCount = b.barangayCounts?.[0] ?? null;
+  // Official pages, only once the barangay has confirmed them. The label says
+  // what the page is (for example "Agsalin Fish Sanctuary on Facebook").
+  const contactLabel = (c) => {
+    const named = /^Official page:\s*(.+)$/.exec(c.type);
+    const onFacebook = /^https:\/\/(www\.)?facebook\.com\//.test(c.url);
+    if (named) return onFacebook ? fill(t("barangay.contact.onFacebook"), { name: named[1] }) : named[1];
+    return onFacebook ? fill(t("barangay.contact.onFacebook"), { name: fill(t("barangay.contact.barangayName"), { name }) }) : c.type;
+  };
+  const reportedLinks = (b.contacts ?? [])
+    .filter((c) => c.status === "Confirmed")
+    .map((c) => ({ label: contactLabel(c), url: c.url, note: c.note, source: c.source, collected: c.collected }));
+  const hallLinks = [
+    ...(b.hall.links ?? (b.hall.facebookUrl ? [{ label: "Facebook", url: b.hall.facebookUrl }] : [])),
+    ...reportedLinks,
+  ];
+  // Each service as an accordion row. A service the barangay reported shows its
+  // fee and time under its name; one it has not reported says so. Requirements
+  // are left out of the rows until there is data.
+  const notYet = t("barangay.notYetVerified");
+  const phrase = (text) => (PHRASE_KEYS[text] ? t(`phrases.${PHRASE_KEYS[text]}`) : <Data>{text}</Data>);
+  const serviceItems =
+    b.services.length > 0
+      ? b.services.map((v) => ({
+          id: v.service,
+          name: <Data>{v.service}</Data>,
+          summary: (
+            <>
+              {v.feePhp === 0 ? t("barangay.services.free") : <Money amount={v.feePhp} />}
+              {v.processingTime && (
+                <>
+                  {" "}
+                  <Dot /> {phrase(v.processingTime)}
+                </>
+              )}
+            </>
+          ),
+          details: [
+            { label: t("barangay.services.table.fee"), value: v.feePhp === 0 ? t("barangay.services.free") : <Money amount={v.feePhp} /> },
+            ...(v.feeNote ? [{ label: t("barangay.services.table.notes"), value: <Data><PesoText text={v.feeNote} /></Data> }] : []),
+            { label: t("barangay.services.table.time"), value: v.processingTime ? phrase(v.processingTime) : notYet },
+          ],
+        }))
+      : SERVICES.map((sv) => ({
+          id: sv,
+          name: t(`barangay.services.${sv}`),
+          summary: t("barangay.services.pending"),
+          details: [
+            { label: t("barangay.services.table.fee"), value: notYet },
+            { label: t("barangay.services.table.time"), value: notYet },
+            { label: t("barangay.services.requirements"), value: notYet },
+          ],
+        }));
   const hallValue = (v) => (typeof v === "string" && v ? v : t("barangay.notYetVerified"));
 
   const heading = (id, text) => (
@@ -376,15 +463,13 @@ function BarangayPage({ b }) {
                   <h3 className="bp-h3">{mark(t("barangay.history.sitios"))}</h3>
                   <ul className="bp-plain">
                     {sitios.map((s) => (
-                      <li key={s.name}>
-                        {mark(t(`barangay.history.type.${s.type}`))} {s.name}
-                      </li>
+                      <li key={s.name}>{s.name}</li>
                     ))}
                   </ul>
                   {sitios.some((s) => !s.confirmed) && <p className="bp-source">{mark(t("barangay.history.sitiosNote"))}</p>}
                 </>
               )}
-              {checked(b.lastChecked.sitiosPuroks)}
+              {checked(b.lastChecked.sitios)}
             </section>
 
             {/* ---------------- Who lives here ---------------- */}
@@ -408,6 +493,19 @@ function BarangayPage({ b }) {
                 })}
               </p>
               {checked(b.lastChecked.population)}
+              {ownCount && (
+                <p className="bp-source">
+                  <Data>
+                    {fill(t("barangay.people.own"), {
+                      year: ownCount.year,
+                      total: full.format(ownCount.total),
+                      female: full.format(ownCount.female),
+                      male: full.format(ownCount.male),
+                    })}{" "}
+                    {reportedLine([ownCount])}
+                  </Data>
+                </p>
+              )}
             </section>
 
             {/* ---------------- Barangay hall ---------------- */}
@@ -434,6 +532,12 @@ function BarangayPage({ b }) {
                         {hallLinks.map((l) => (
                           <li key={l.url}>
                             <ExternalLink href={l.url}>{l.label}</ExternalLink>
+                            {l.note && (
+                              <p className="bp-source">
+                                <Data>{l.note}</Data>
+                              </p>
+                            )}
+                            {l.source && <p className="bp-source"><Data>{reportedLine([l])}</Data></p>}
                           </li>
                         ))}
                       </ul>
@@ -469,17 +573,22 @@ function BarangayPage({ b }) {
               {checked(b.lastChecked.officials)}
             </section>
 
-            {/* ---------------- Services ---------------- */}
+            {/* ---------------- Services and fees ---------------- */}
             <section id="services" aria-labelledby="services-title">
               {heading("services", t("barangay.services.heading"))}
               <p>{t("barangay.services.intro")}</p>
+              <ServiceAccordion items={serviceItems} />
+              {b.services.length > 0 && (
+                <p className="bp-source">
+                  <Data>
+                    {b.services.map((v) => `${v.source}|${v.collected}`).filter((k, i, all) => all.indexOf(k) === i).map((k) => {
+                      const [source, collected] = k.split("|");
+                      return fill(t("barangay.services.reported"), { month: monthText(collected), source });
+                    }).join(" ")}
+                  </Data>
+                </p>
+              )}
               <ul className="bp-services">
-                {SERVICES.map((s) => (
-                  <li key={s}>
-                    <strong>{t(`barangay.services.${s}`)}</strong>
-                    <span>{t("barangay.services.pending")}</span>
-                  </li>
-                ))}
                 <li>
                   <strong>{t("barangay.services.van")}</strong>
                   <span>{t("barangay.services.van.note")}</span>
@@ -492,24 +601,90 @@ function BarangayPage({ b }) {
               </ul>
             </section>
 
-            {/* ---------------- Immunization ---------------- */}
+            {/* ---------------- Health team and immunization ---------------- */}
             <section id="immunization" aria-labelledby="immunization-title">
               {heading("immunization", t("barangay.immunization.heading"))}
               <p>{T("barangay.immunization.intro", { name })}</p>
               <dl className="bp-rows bp-rows--stacked">
-                <div>
-                  <dt>{t("barangay.immunization.where")}</dt>
-                  <dd>{schoolName(b.nearby.healthFacility.name)}</dd>
-                </div>
-                {["day", "vaccines", "bring", "confirmedBy"].map((k) => (
-                  <div key={k}>
-                    <dt>{t(`barangay.immunization.${k}`)}</dt>
-                    <dd>{t("barangay.notYetConfirmed")}</dd>
-                  </div>
-                ))}
+                {HEALTH_ROLES.map(([role, key]) => {
+                  const people = b.health.team.filter((m) => m.role === role || (key === "bhw" && m.role === "bhwPresident"));
+                  return (
+                    <div key={key}>
+                      <dt>{t(`barangay.health.role.${key}`)}</dt>
+                      <dd>
+                        {people.length === 0 ? (
+                          <span className="bp-muted">{t("barangay.health.notListed")}</span>
+                        ) : (
+                          <ul className="bp-plain">
+                            {people.map((m) => (
+                              <li key={m.name}>
+                                {m.name}
+                                {m.role === "bhwPresident" && ` ${t("barangay.health.president")}`}
+                                {m.note && (
+                                  <>
+                                    {" "}
+                                    <Data>({m.note})</Data>
+                                  </>
+                                )}
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </dd>
+                    </div>
+                  );
+                })}
               </dl>
-              <p className="bp-callout">{t("barangay.immunization.note")}</p>
-              <p className="bp-checked">{t("barangay.immunization.checked")}</p>
+              {b.health.team.length > 0 && (
+                <p className="bp-source">
+                  <Data>{reportedLine(b.health.team)}</Data>
+                </p>
+              )}
+              <h3 className="bp-h3">{t("barangay.immunization.clinic")}</h3>
+              {showSchedule ? (
+                <>
+                  <dl className="bp-rows bp-rows--stacked">
+                    <div>
+                      <dt>{t("barangay.immunization.where")}</dt>
+                      <dd><Data>{schedule.where ?? schoolName(b.nearby.healthFacility.name)}</Data></dd>
+                    </div>
+                    <div>
+                      <dt>{t("barangay.immunization.day")}</dt>
+                      <dd><Data>{schedule.when}</Data></dd>
+                    </div>
+                    <div>
+                      <dt>{t("barangay.immunization.vaccines")}</dt>
+                      <dd><Data>{schedule.vaccinesText}</Data></dd>
+                    </div>
+                    {schedule.otherServices && (
+                      <div>
+                        <dt>{t("barangay.immunization.other")}</dt>
+                        <dd><Data>{schedule.otherServices}</Data></dd>
+                      </div>
+                    )}
+                  </dl>
+                  <p className="bp-source">
+                    <Data>{reportedLine([schedule])}</Data>
+                  </p>
+                </>
+              ) : (
+                <>
+                  <dl className="bp-rows bp-rows--stacked">
+                    <div>
+                      <dt>{t("barangay.immunization.where")}</dt>
+                      <dd>{schoolName(b.nearby.healthFacility.name)}</dd>
+                    </div>
+                    {["day", "vaccines", "bring", "confirmedBy"].map((k) => (
+                      <div key={k}>
+                        <dt>{t(`barangay.immunization.${k}`)}</dt>
+                        <dd>{t("barangay.notYetConfirmed")}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <p className="bp-callout">{t("barangay.immunization.note")}</p>
+                  <p className="bp-checked">{t("barangay.immunization.checked")}</p>
+                </>
+              )}
             </section>
 
             {/* ---------------- Land and land values ---------------- */}
@@ -536,7 +711,7 @@ function BarangayPage({ b }) {
                         <tr key={c}>
                           <th scope="row">{t(`barangay.land.${c}`)}</th>
                           <td className="num">{landCell(zonal[c])}</td>
-                          <td className="num">{peso(townZonal[c].median)}</td>
+                          <td className="num"><Money amount={townZonal[c].median} /></td>
                         </tr>
                       ))}
                     </tbody>

@@ -10,7 +10,7 @@
     "year": 2024,
     "count": 3282,
     "shareOfTown": 0.0627581459385039,
-    "yearlyGrowth2020to2024": 0.001247052407453042,
+    "yearlyGrowth2020to2024": 0.00124705240745304,
     "history": [
       {
         "year": 1990,
@@ -55,6 +55,12 @@
     "elevationM": 13.8,
     "areaKm2": 2.84,
     "borderedBy": {
+      "inGloria": [
+        "andres-bonifacio",
+        "bulaklakan",
+        "kawit",
+        "tambong"
+      ],
       "philatlas": {
         "inGloria": [
           "alma-villa",
@@ -65,16 +71,10 @@
         ],
         "otherTowns": []
       },
-      "boundaryFile": [
-        "andres-bonifacio",
-        "bulaklakan",
-        "kawit",
-        "tambong"
-      ],
       "listsAgree": false
     },
-    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026.",
-    "source": "PhilAtlas · philippines-json-maps · Esri World Imagery Wayback"
+    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026. Decision (Dec 14, 2026): the site's \"Bordered by\" uses the boundary file (column I), which is more accurate; PhilAtlas's list (column G) is kept for reference only.",
+    "source": "philippines-json-maps (boundaries and Bordered by) · PhilAtlas (coordinates, elevation, reference neighbor list) · Esri World Imagery Wayback"
   },
   "hazards": {
     "assessedPoint": {
@@ -213,7 +213,12 @@
       "notes": null
     }
   ],
-  "sitiosPuroks": null,
+  "sitios": null,
+  "barangayCounts": [],
+  "health": {
+    "team": [],
+    "schedule": null
+  },
   "zonalValues": {
     "matched": true,
     "residential": {
@@ -254,8 +259,8 @@
     "contacts": null,
     "facebookUrl": null
   },
-  "services": null,
-  "immunization": null,
+  "services": [],
+  "contacts": [],
   "lastChecked": {
     "profile": null,
     "population": "2026-12-07",
@@ -263,7 +268,7 @@
     "hazards": "2026-12-08",
     "nearby": "2026-12-08",
     "officials": "2026-12-08",
-    "sitiosPuroks": null,
+    "sitios": null,
     "zonalValues": "2026-12-09"
   }
 }

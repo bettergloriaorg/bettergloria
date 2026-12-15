@@ -39,12 +39,11 @@ const normalize = (s) =>
   s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().trim();
 
 // What each barangay can be found by: its name, former name, and any sitios
-// and puroks (with their other spellings).
+// (with their other spellings).
 const searchable = barangays.map((b) => ({
   slug: b.slug,
   names: [b.name, b.formerName].filter(Boolean).map(normalize),
-  places: (b.sitiosPuroks ?? []).map((p) => ({
-    type: p.type,
+  places: (b.sitios ?? []).map((p) => ({
     name: p.name,
     keys: [p.name, ...(p.otherSpellings ?? [])].map(normalize),
   })),
@@ -52,7 +51,7 @@ const searchable = barangays.map((b) => ({
 
 function findMatches(query) {
   const q = normalize(query);
-  const out = new Map(); // slug -> the sitio or purok that matched, if any
+  const out = new Map(); // slug -> the sitio that matched, if any
   for (const s of searchable) {
     if (!q || s.names.some((n) => n.includes(q))) out.set(s.slug, null);
     else {
@@ -308,8 +307,7 @@ export default function Barangays() {
                         {place && (
                           <span className="brgy-list__meta brgy-list__match">
                             {rich("barangays.search.sitio", {
-                              type: tx(`barangays.type.${place.type}`),
-                              name: place.name,
+                                                            name: place.name,
                             })}
                           </span>
                         )}

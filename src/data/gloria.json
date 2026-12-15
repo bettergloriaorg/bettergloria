@@ -33,7 +33,7 @@
         "householdPopulation": null,
         "households": null,
         "averageHouseholdSize": null,
-        "yearlyGrowthSincePrevious": 0.020104994045846647
+        "yearlyGrowthSincePrevious": 0.0201049940458466
       },
       {
         "date": "1980-05-01",
@@ -42,7 +42,7 @@
         "householdPopulation": null,
         "households": null,
         "averageHouseholdSize": null,
-        "yearlyGrowthSincePrevious": 0.025950793467413913
+        "yearlyGrowthSincePrevious": 0.0259507934674139
       },
       {
         "date": "1990-05-01",
@@ -50,8 +50,8 @@
         "population": 30102,
         "householdPopulation": 30102,
         "households": 5687,
-        "averageHouseholdSize": 5.293124670300686,
-        "yearlyGrowthSincePrevious": 0.017569240412955267
+        "averageHouseholdSize": 5.29312467030069,
+        "yearlyGrowthSincePrevious": 0.0175692404129553
       },
       {
         "date": "1995-09-01",
@@ -59,8 +59,8 @@
         "population": 35771,
         "householdPopulation": 35756,
         "households": 6822,
-        "averageHouseholdSize": 5.241278217531516,
-        "yearlyGrowthSincePrevious": 0.03286423721218368
+        "averageHouseholdSize": 5.24127821753152,
+        "yearlyGrowthSincePrevious": 0.0328642372121837
       },
       {
         "date": "2000-05-01",
@@ -68,8 +68,8 @@
         "population": 38667,
         "householdPopulation": 38659,
         "households": 7640,
-        "averageHouseholdSize": 5.060078534031414,
-        "yearlyGrowthSincePrevious": 0.01682682920484213
+        "averageHouseholdSize": 5.06007853403141,
+        "yearlyGrowthSincePrevious": 0.0168268292048421
       },
       {
         "date": "2007-08-01",
@@ -78,7 +78,7 @@
         "householdPopulation": 40527,
         "households": 8810,
         "averageHouseholdSize": 4.60011350737798,
-        "yearlyGrowthSincePrevious": 0.006617887517753829
+        "yearlyGrowthSincePrevious": 0.00661788751775383
       },
       {
         "date": "2010-05-01",
@@ -86,8 +86,8 @@
         "population": 42012,
         "householdPopulation": 42010,
         "households": 9400,
-        "averageHouseholdSize": 4.469148936170213,
-        "yearlyGrowthSincePrevious": 0.012868861668217768
+        "averageHouseholdSize": 4.46914893617021,
+        "yearlyGrowthSincePrevious": 0.0128688616682178
       },
       {
         "date": "2015-08-01",
@@ -95,8 +95,8 @@
         "population": 45073,
         "householdPopulation": 45011,
         "households": 10366,
-        "averageHouseholdSize": 4.342176345745707,
-        "yearlyGrowthSincePrevious": 0.013482858979452894
+        "averageHouseholdSize": 4.34217634574571,
+        "yearlyGrowthSincePrevious": 0.0134828589794529
       },
       {
         "date": "2020-05-01",
@@ -104,8 +104,8 @@
         "population": 50496,
         "householdPopulation": 50418,
         "households": 12050,
-        "averageHouseholdSize": 4.184066390041494,
-        "yearlyGrowthSincePrevious": 0.02420549614936518
+        "averageHouseholdSize": 4.18406639004149,
+        "yearlyGrowthSincePrevious": 0.0242054961493652
       },
       {
         "date": "2024-07-01",
@@ -113,8 +113,8 @@
         "population": 52296,
         "householdPopulation": 52286,
         "households": 13492,
-        "averageHouseholdSize": 3.8753335309813224,
-        "yearlyGrowthSincePrevious": 0.008440917607771548
+        "averageHouseholdSize": 3.87533353098132,
+        "yearlyGrowthSincePrevious": 0.00844091760777155
       }
     ],
     "censusDatesNote": "1990 May 1, 1995 Sep 1, 2000 May 1, 2007 Aug 1, 2010 May 1, 2015 Aug 1, 2020 May 1, 2024 Jul 1. Yearly growth uses the 4.17 years between the 2020 and 2024 censuses.",
@@ -135,7 +135,7 @@
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 66203052.39,
         "changeFromPreviousYear": null,
-        "shareFromIraNta": 0.9416707500546713
+        "shareFromIraNta": 0.941670750054671
       },
       {
         "year": 2010,
@@ -146,7 +146,7 @@
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 70977668.82,
         "changeFromPreviousYear": 0.072120789867405,
-        "shareFromIraNta": 0.9315249021163894
+        "shareFromIraNta": 0.931524902116389
       },
       {
         "year": 2011,
@@ -157,7 +157,7 @@
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 77266868.04,
         "changeFromPreviousYear": 0.088608140060918,
-        "shareFromIraNta": 0.9257622939106255
+        "shareFromIraNta": 0.925762293910626
       },
       {
         "year": 2012,
@@ -167,8 +167,8 @@
         "iraNta": 69406498,
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 75216700.45,
-        "changeFromPreviousYear": -0.026533592495798564,
-        "shareFromIraNta": 0.9227538244134716
+        "changeFromPreviousYear": -0.0265335924957986,
+        "shareFromIraNta": 0.922753824413472
       },
       {
         "year": 2013,
@@ -178,8 +178,8 @@
         "iraNta": 77587773,
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 83507162.94,
-        "changeFromPreviousYear": 0.11022103389806426,
-        "shareFromIraNta": 0.9291151832777137
+        "changeFromPreviousYear": 0.110221033898064,
+        "shareFromIraNta": 0.929115183277714
       },
       {
         "year": 2014,
@@ -189,8 +189,8 @@
         "iraNta": 87876325,
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 94597477.26,
-        "changeFromPreviousYear": 0.13280674291340033,
-        "shareFromIraNta": 0.9289499841361837
+        "changeFromPreviousYear": 0.1328067429134,
+        "shareFromIraNta": 0.928949984136184
       },
       {
         "year": 2015,
@@ -200,8 +200,8 @@
         "iraNta": 100278376,
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 107255588.76,
-        "changeFromPreviousYear": 0.13381024385258544,
-        "shareFromIraNta": 0.9349477930179234
+        "changeFromPreviousYear": 0.133810243852585,
+        "shareFromIraNta": 0.934947793017923
       },
       {
         "year": 2016,
@@ -211,8 +211,8 @@
         "iraNta": 110493409,
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 119295677.05,
-        "changeFromPreviousYear": 0.11225604585455629,
-        "shareFromIraNta": 0.9262146938793874
+        "changeFromPreviousYear": 0.112256045854556,
+        "shareFromIraNta": 0.926214693879387
       },
       {
         "year": 2017,
@@ -222,8 +222,8 @@
         "iraNta": 124657816.66,
         "otherNationalTaxShares": 424400,
         "annualRegularIncome": 136664825.91,
-        "changeFromPreviousYear": 0.14559747083475738,
-        "shareFromIraNta": 0.9121426514097551
+        "changeFromPreviousYear": 0.145597470834757,
+        "shareFromIraNta": 0.912142651409755
       },
       {
         "year": 2018,
@@ -233,8 +233,8 @@
         "iraNta": 133781499,
         "otherNationalTaxShares": 407782.54,
         "annualRegularIncome": 147887660.15,
-        "changeFromPreviousYear": 0.08211940537933837,
-        "shareFromIraNta": 0.9046156985938356
+        "changeFromPreviousYear": 0.0821194053793384,
+        "shareFromIraNta": 0.904615698593836
       },
       {
         "year": 2019,
@@ -244,8 +244,8 @@
         "iraNta": 147051814,
         "otherNationalTaxShares": 68980.87,
         "annualRegularIncome": 166267200.72,
-        "changeFromPreviousYear": 0.12428042036338893,
-        "shareFromIraNta": 0.8844306836418121
+        "changeFromPreviousYear": 0.124280420363389,
+        "shareFromIraNta": 0.884430683641812
       },
       {
         "year": 2020,
@@ -255,8 +255,8 @@
         "iraNta": 165411962.04,
         "otherNationalTaxShares": 0,
         "annualRegularIncome": 185708201.45,
-        "changeFromPreviousYear": 0.11692625271739154,
-        "shareFromIraNta": 0.8907089764936174
+        "changeFromPreviousYear": 0.116926252717392,
+        "shareFromIraNta": 0.890708976493617
       },
       {
         "year": 2021,
@@ -266,8 +266,8 @@
         "iraNta": 177283176.96,
         "otherNationalTaxShares": 101400,
         "annualRegularIncome": 201560921.63,
-        "changeFromPreviousYear": 0.08536359760216716,
-        "shareFromIraNta": 0.8795513313113045
+        "changeFromPreviousYear": 0.0853635976021672,
+        "shareFromIraNta": 0.879551331311305
       },
       {
         "year": 2022,
@@ -277,8 +277,8 @@
         "iraNta": 249508653.96,
         "otherNationalTaxShares": 152040,
         "annualRegularIncome": 273038796.56,
-        "changeFromPreviousYear": 0.3546216913078519,
-        "shareFromIraNta": 0.9138212484948847
+        "changeFromPreviousYear": 0.354621691307852,
+        "shareFromIraNta": 0.913821248494885
       },
       {
         "year": 2023,
@@ -288,8 +288,8 @@
         "iraNta": 213320309.04,
         "otherNationalTaxShares": 55140,
         "annualRegularIncome": 237452563.89,
-        "changeFromPreviousYear": -0.13033397860798135,
-        "shareFromIraNta": 0.8983702072756761
+        "changeFromPreviousYear": -0.130333978607981,
+        "shareFromIraNta": 0.898370207275676
       },
       {
         "year": 2024,
@@ -299,8 +299,8 @@
         "iraNta": 226663878,
         "otherNationalTaxShares": 182745.76,
         "annualRegularIncome": 251940816.32,
-        "changeFromPreviousYear": 0.06101535478349973,
-        "shareFromIraNta": 0.8996711263811468
+        "changeFromPreviousYear": 0.0610153547834997,
+        "shareFromIraNta": 0.899671126381147
       },
       {
         "year": 2025,
@@ -310,8 +310,8 @@
         "iraNta": 269042271,
         "otherNationalTaxShares": 200189.8,
         "annualRegularIncome": 296278585.03,
-        "changeFromPreviousYear": 0.17598485770437788,
-        "shareFromIraNta": 0.9080719451011212
+        "changeFromPreviousYear": 0.175984857704378,
+        "shareFromIraNta": 0.908071945101121
       }
     ],
     "note": "Annual regular income = locally sourced revenue + interest income + IRA (NTA from 2022) + other shares from national tax collections; each row adds up. BLGF's 2009, 2010, 2012 and 2013 totals differ slightly from PhilAtlas's older figures, so BLGF is used for every year. The 2022 jump and 2023 dip follow the national tax allotment, not local collections. 2025 is preliminary. Censuses before 1970 have no counts for Gloria; the 2020 households (12,050) are from PSA's 2020 CPH special releases. Wikipedia lists 12,050 as a 2024 figure, which looks wrong.",
@@ -354,7 +354,7 @@
     "treeCover2000Ha": 20930,
     "treeCover2010Ha": 21736,
     "treeCoverLostHa2001to2025": 2515,
-    "shareOf2000TreeCoverLost": 0.12016244624940277,
+    "shareOf2000TreeCoverLost": 0.120162446249403,
     "treeCoverLossByYear": [
       {
         "year": 2001,
@@ -614,7 +614,7 @@
     ],
     "note": "Names are as DILG lists them, put into normal capitalization with middle names as initials. Contact numbers and emails were left out. DILG lists no barangay treasurers. The two ex officio Sangguniang Bayan seats go to the Liga ng mga Barangay president and the SK Federation president.",
     "source": "DILG municipal officials export · DILG barangay officials · Gloria official website. Last checked Dec 8, 2026.",
-    "sourceUrl": "https://elopd.dilg.gov.ph/elopds/default/export-officials?psgc=17&type="
+    "sourceUrl": null
   },
   "summary": {
     "barangaysBelow40m": 24,

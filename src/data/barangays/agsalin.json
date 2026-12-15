@@ -9,7 +9,7 @@
   "population": {
     "year": 2024,
     "count": 764,
-    "shareOfTown": 0.014609147927183723,
+    "shareOfTown": 0.0146091479271837,
     "yearlyGrowth2020to2024": -0.00496152418884277,
     "history": [
       {
@@ -55,6 +55,11 @@
     "elevationM": 10.7,
     "areaKm2": 2.54,
     "borderedBy": {
+      "inGloria": [
+        "banus",
+        "maragooc",
+        "santa-maria"
+      ],
       "philatlas": {
         "inGloria": [
           "banus",
@@ -72,15 +77,10 @@
           }
         ]
       },
-      "boundaryFile": [
-        "banus",
-        "maragooc",
-        "santa-maria"
-      ],
       "listsAgree": true
     },
-    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026.",
-    "source": "PhilAtlas · philippines-json-maps · Esri World Imagery Wayback"
+    "note": "Coordinates and elevation are PhilAtlas's single point per barangay (elevation estimated at that point). Areas and the boundary-file neighbor lists come from faeldon/philippines-json-maps (PSGC 3Q 2026, MIT license); its barangays add up to about 166 km² against the town's official 245.52 km², so treat those shapes as approximate. Fetched Dec 7, 2026. Decision (Dec 14, 2026): the site's \"Bordered by\" uses the boundary file (column I), which is more accurate; PhilAtlas's list (column G) is kept for reference only.",
+    "source": "philippines-json-maps (boundaries and Bordered by) · PhilAtlas (coordinates, elevation, reference neighbor list) · Esri World Imagery Wayback"
   },
   "hazards": {
     "assessedPoint": {
@@ -204,6 +204,16 @@
       "notes": null
     },
     {
+      "position": "Barangay kagawad",
+      "name": "Ligaya R. Mantaring",
+      "notes": null
+    },
+    {
+      "position": "Barangay kagawad",
+      "name": "Elemonte M. Mutya",
+      "notes": null
+    },
+    {
       "position": "SK chairperson",
       "name": "John Cris R. Fajilagot",
       "notes": null
@@ -212,9 +222,211 @@
       "position": "Barangay secretary",
       "name": "Rosalie B. Mingo",
       "notes": null
+    },
+    {
+      "position": "Barangay treasurer",
+      "name": "Abigail F. Macatol",
+      "notes": "Reported by Norlyn V. Buri, BNS, Dec 12, 2026"
     }
   ],
-  "sitiosPuroks": null,
+  "sitios": [
+    {
+      "name": "Sampaguita",
+      "otherSpellings": [],
+      "status": "To confirm with barangay hall",
+      "confirmed": false,
+      "source": {
+        "text": "BNS Norlyn V. Buri",
+        "url": null
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Ilang-ilang",
+      "otherSpellings": [],
+      "status": "To confirm with barangay hall",
+      "confirmed": false,
+      "source": {
+        "text": "BNS Norlyn V. Buri",
+        "url": null
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Azucena",
+      "otherSpellings": [],
+      "status": "To confirm with barangay hall",
+      "confirmed": false,
+      "source": {
+        "text": "BNS Norlyn V. Buri",
+        "url": null
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Dalia",
+      "otherSpellings": [],
+      "status": "To confirm with barangay hall",
+      "confirmed": false,
+      "source": {
+        "text": "BNS Norlyn V. Buri",
+        "url": null
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Kamia",
+      "otherSpellings": [],
+      "status": "To confirm with barangay hall",
+      "confirmed": false,
+      "source": {
+        "text": "BNS Norlyn V. Buri",
+        "url": null
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Everlasting",
+      "otherSpellings": [],
+      "status": "To confirm with barangay hall",
+      "confirmed": false,
+      "source": {
+        "text": "BNS Norlyn V. Buri",
+        "url": null
+      },
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Gumamela",
+      "otherSpellings": [],
+      "status": "To confirm with barangay hall",
+      "confirmed": false,
+      "source": {
+        "text": "BNS Norlyn V. Buri",
+        "url": null
+      },
+      "added": "2026-12-12"
+    }
+  ],
+  "barangayCounts": [
+    {
+      "year": 2026,
+      "total": 983,
+      "female": 508,
+      "male": 475,
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Reported by barangay; likely house-to-house (not confirmed)"
+    }
+  ],
+  "health": {
+    "team": [
+      {
+        "role": "bhwPresident",
+        "name": "Salvacion R. Lacatan",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "bhw",
+        "name": "Sheryl M. Real",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "bhw",
+        "name": "Norilyn M. Gamo",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "bhw",
+        "name": "Corazon F. Rondon",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "bhw",
+        "name": "Myrna C. Peñaranda",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "bhw",
+        "name": "Rosalia M. Alata",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "bhw",
+        "name": "Annaglen R. Brillante",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "nutritionScholar",
+        "name": "Norlyn V. Buri",
+        "employedBy": "Barangay",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "midwife",
+        "name": "Alona Flores",
+        "employedBy": "Rural Health Unit",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      },
+      {
+        "role": "nurse",
+        "name": "Celestial Castillo Dipasupil, RN",
+        "employedBy": "Department of Health",
+        "note": null,
+        "source": "Norlyn V. Buri, BNS (in person)",
+        "collected": "2026-12-12",
+        "status": "Reported by barangay"
+      }
+    ],
+    "schedule": {
+      "when": "Third Tuesday of every month",
+      "vaccines": [
+        "BCG",
+        "oral polio vaccine (OPV)",
+        "measles; flu vaccine for adults"
+      ],
+      "vaccinesText": "BCG, oral polio vaccine (OPV), measles; flu vaccine for adults",
+      "otherServices": "Maintenance medicines, vitamins, deworming, family planning (pills, injectables, condoms)",
+      "where": "Agsalin Barangay Health Center",
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Reported by barangay health team"
+    }
+  },
   "zonalValues": {
     "matched": true,
     "residential": {
@@ -251,8 +463,68 @@
     "contacts": null,
     "facebookUrl": null
   },
-  "services": null,
-  "immunization": null,
+  "services": [
+    {
+      "service": "Barangay clearance",
+      "feePhp": 50,
+      "feeNote": null,
+      "requirements": null,
+      "processingTime": "Within the day",
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Reported by barangay"
+    },
+    {
+      "service": "Community tax certificate (cedula)",
+      "feePhp": 50,
+      "feeNote": "₱50 is the minimum regular fee; the actual amount is computed per person from declared income. ₱5 for students; 20% discount for senior citizens",
+      "requirements": null,
+      "processingTime": "Within the day",
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Reported by barangay"
+    },
+    {
+      "service": "Certificate of indigency",
+      "feePhp": 0,
+      "feeNote": null,
+      "requirements": null,
+      "processingTime": "Within the day",
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Reported by barangay"
+    },
+    {
+      "service": "Certificate of residency",
+      "feePhp": 50,
+      "feeNote": null,
+      "requirements": null,
+      "processingTime": "Within the day",
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Reported by barangay"
+    },
+    {
+      "service": "Barangay business clearance",
+      "feePhp": 100,
+      "feeNote": "Called \"business permit\" locally",
+      "requirements": null,
+      "processingTime": "Within the day",
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Reported by barangay"
+    }
+  ],
+  "contacts": [
+    {
+      "type": "Official page: Agsalin Fish Sanctuary",
+      "url": "https://www.facebook.com/agsalinfishsanctuary",
+      "note": "Official page of the fish sanctuary.",
+      "source": "Norlyn V. Buri, BNS (in person)",
+      "collected": "2026-12-12",
+      "status": "Confirmed"
+    }
+  ],
   "lastChecked": {
     "profile": null,
     "population": "2026-12-07",
@@ -260,7 +532,7 @@
     "hazards": "2026-12-08",
     "nearby": "2026-12-08",
     "officials": "2026-12-08",
-    "sitiosPuroks": null,
+    "sitios": "2026-12-12",
     "zonalValues": "2026-12-09"
   }
 }

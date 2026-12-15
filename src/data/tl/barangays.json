@@ -21,7 +21,7 @@
   },
   "search.hint": {
     "text": "I-type ang pangalan ng barangay, sitio o purok.",
-    "source": "4b16df7f"
+    "source": "975de082"
   },
   "search.placeholder": {
     "text": "hal. Maligaya",
@@ -33,15 +33,7 @@
   },
   "search.sitio": {
     "text": "Nasa barangay na ito ang {type} {name}.",
-    "source": "31394a8e"
-  },
-  "type.sitio": {
-    "text": "Sitio",
-    "source": ""
-  },
-  "type.purok": {
-    "text": "Purok",
-    "source": ""
+    "source": "fdf05ea8"
   },
   "directory.heading": {
     "text": "Lahat ng barangay",
@@ -93,7 +85,7 @@
   },
   "map.caption": {
     "text": "Ituro ang pangalan o hugis para makita ito sa mapa. Mga hangganan mula sa PSGC ng PSA, pinasimple. Tinatayang guhit lamang, hindi para sa legal o pang-survey na gamit.",
-    "source": "4594ae2e"
+    "source": "f114ce9d"
   },
   "table.caption": {
     "text": "Mga barangay ng Gloria, kasama ang populasyon mula sa senso noong {year}.",
@@ -169,7 +161,7 @@
   },
   "sources": {
     "text": "Mga pinagmulan: 2024 Census of Population ng PSA; mga hangganan mula sa NAMRIA at PSA, sa OCHA (CC BY-IGO).",
-    "source": "ba850c65"
+    "source": "e35b2175"
   },
   "sources.checked": {
     "text": "Huling sinuri noong {date}.",
@@ -182,5 +174,13 @@
   "map.forestNote": {
     "text": "Ang parteng may kulay ay lupang kagubatan, na kinokontrol ng pamahalaan hiwalay sa barangay.",
     "source": "615b00a7"
+  },
+  "type.sitio": {
+    "text": "Sitio",
+    "source": ""
+  },
+  "type.purok": {
+    "text": "Purok",
+    "source": ""
   }
 }

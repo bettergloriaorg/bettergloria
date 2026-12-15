@@ -4119,3 +4119,60 @@ a[target="_blank"]::after {
 .wmap {
   min-width: 0;
 }
+
+/* A value that is not there yet: muted, still at least 4.5:1 against the page. */
+.bp-muted {
+  color: var(--text-muted);
+}
+
+/* Services accordion: one row per service, a real button in each heading. */
+.bp-acc {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--border);
+}
+.bp-acc__item {
+  border-block-end: 1px solid var(--border);
+}
+.bp-acc__heading {
+  margin: 0;
+  font-size: inherit;
+}
+.bp-acc__button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: 100%;
+  min-height: 3rem;
+  padding: var(--space-3) 0;
+  font: inherit;
+  color: var(--text-strong);
+  text-align: start;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+.bp-acc__text {
+  display: grid;
+  gap: var(--space-1);
+}
+.bp-acc__name {
+  font-weight: 600;
+}
+.bp-acc__summary {
+  font-size: var(--text-body-s);
+  font-weight: 400;
+  color: var(--text-muted);
+}
+.bp-acc__button .icon {
+  flex: none;
+}
+.bp-acc__button[aria-expanded="true"] .icon {
+  transform: rotate(180deg);
+}
+.bp-acc__panel {
+  padding-block: var(--space-2) var(--space-4);
+}

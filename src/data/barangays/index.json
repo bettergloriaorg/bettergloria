@@ -16,7 +16,7 @@
         "lat": 12.9757,
         "lng": 121.4456
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Agsalin",
@@ -29,7 +29,36 @@
         "lat": 12.8832,
         "lng": 121.4717
       },
-      "sitiosPuroks": null
+      "sitios": [
+        {
+          "name": "Sampaguita",
+          "otherSpellings": []
+        },
+        {
+          "name": "Ilang-ilang",
+          "otherSpellings": []
+        },
+        {
+          "name": "Azucena",
+          "otherSpellings": []
+        },
+        {
+          "name": "Dalia",
+          "otherSpellings": []
+        },
+        {
+          "name": "Kamia",
+          "otherSpellings": []
+        },
+        {
+          "name": "Everlasting",
+          "otherSpellings": []
+        },
+        {
+          "name": "Gumamela",
+          "otherSpellings": []
+        }
+      ]
     },
     {
       "name": "Alma Villa",
@@ -42,7 +71,7 @@
         "lat": 12.9616,
         "lng": 121.4384
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Andres Bonifacio",
@@ -55,7 +84,7 @@
         "lat": 12.9649,
         "lng": 121.4552
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Balete",
@@ -68,7 +97,7 @@
         "lat": 12.9361,
         "lng": 121.4717
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Banus",
@@ -81,7 +110,7 @@
         "lat": 12.8863,
         "lng": 121.4491
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Banutan",
@@ -94,7 +123,7 @@
         "lat": 12.9167,
         "lng": 121.4395
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Bulaklakan",
@@ -107,7 +136,7 @@
         "lat": 12.9808,
         "lng": 121.4782
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Buong Lupa",
@@ -120,7 +149,7 @@
         "lat": 12.9467,
         "lng": 121.3416
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Gaudencio Antonino",
@@ -133,7 +162,7 @@
         "lat": 12.9103,
         "lng": 121.4622
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Guimbonan",
@@ -146,7 +175,7 @@
         "lat": 12.9076,
         "lng": 121.4756
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Kawit",
@@ -159,7 +188,7 @@
         "lat": 12.9599,
         "lng": 121.4775
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Lucio Laurel",
@@ -172,39 +201,32 @@
         "lat": 12.9229,
         "lng": 121.4673
       },
-      "sitiosPuroks": [
+      "sitios": [
         {
-          "type": "purok",
           "name": "Palayan",
           "otherSpellings": []
         },
         {
-          "type": "purok",
           "name": "Bayanihan",
           "otherSpellings": []
         },
         {
-          "type": "purok",
           "name": "Pulong Sagingan",
           "otherSpellings": []
         },
         {
-          "type": "purok",
           "name": "Kambal na Bukal",
           "otherSpellings": []
         },
         {
-          "type": "purok",
           "name": "Pagkakaisa",
           "otherSpellings": []
         },
         {
-          "type": "purok",
           "name": "Riverside",
           "otherSpellings": []
         },
         {
-          "type": "purok",
           "name": "Lupang Pangarap",
           "otherSpellings": []
         }
@@ -221,7 +243,7 @@
         "lat": 12.943,
         "lng": 121.4259
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Malamig",
@@ -234,7 +256,7 @@
         "lat": 12.9575,
         "lng": 121.4196
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Malayong",
@@ -247,7 +269,7 @@
         "lat": 12.9278,
         "lng": 121.4342
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Maligaya",
@@ -260,7 +282,7 @@
         "lat": 12.9723,
         "lng": 121.4779
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Malubay",
@@ -273,7 +295,7 @@
         "lat": 12.9396,
         "lng": 121.4062
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Manguyang",
@@ -286,7 +308,7 @@
         "lat": 12.9071,
         "lng": 121.4278
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Maragooc",
@@ -299,7 +321,7 @@
         "lat": 12.8958,
         "lng": 121.4714
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Mirayan",
@@ -312,7 +334,7 @@
         "lat": 12.939,
         "lng": 121.3827
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Narra",
@@ -325,7 +347,7 @@
         "lat": 12.9533,
         "lng": 121.4773
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Papandungin",
@@ -338,7 +360,7 @@
         "lat": 12.939,
         "lng": 121.4463
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "San Antonio",
@@ -351,7 +373,7 @@
         "lat": 12.9483,
         "lng": 121.4884
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Santa Maria",
@@ -364,7 +386,7 @@
         "lat": 12.8993,
         "lng": 121.4577
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Santa Theresa",
@@ -377,7 +399,7 @@
         "lat": 12.9152,
         "lng": 121.4815
       },
-      "sitiosPuroks": null
+      "sitios": null
     },
     {
       "name": "Tambong",
@@ -390,7 +412,7 @@
         "lat": 12.9715,
         "lng": 121.4866
       },
-      "sitiosPuroks": null
+      "sitios": null
     }
   ]
 }

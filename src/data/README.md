@@ -66,20 +66,58 @@ hosted build needs nothing but the repo.
 | File | What it is |
 |---|---|
 | `gloria.json` | Town facts (coordinates, elevation, land area), census and household table 1970 to 2024, BLGF annual regular income 2009 to 2025, poverty 2018, 2021 and 2023 with confidence ranges, environment (tree cover loss by year, carbon, night sky), town-level BIR zonal values, municipal officials, a `summary` of counts worked out from the 27 barangay files (barangays under 40 m, hazard counts and names), source links and last-checked dates. |
-| `barangays/<slug>.json` | One file per barangay (27), for example `lucio-laurel.json`. Name, slug, short name ("commonly called"), former name, urban or rural, population 1990 to 2024, coordinates, elevation, "bordered by", hazards (each level in words), nearest school and health facility with distances, officials, sitios and puroks, zonal values, reference links and a `lastChecked` date per section. |
-| `barangays/index.json` | The list for the barangays index page: name, slug, 2024 population, former name, urban or rural, PSGC code, plus the sitio and purok names so the "Find my barangay" search can match them. |
+| `barangays/<slug>.json` | One file per barangay (27), for example `lucio-laurel.json`. Name, slug, short name ("commonly called"), former name, urban or rural, population 1990 to 2024, coordinates, elevation, "bordered by", hazards (each level in words), nearest school and health facility with distances, officials, sitios, zonal values, reference links, the barangay's own data (see "Barangay-reported data" below) and a `lastChecked` date per section. |
+| `barangays/index.json` | The list for the barangays index page: name, slug, 2024 population, former name, urban or rural, PSGC code, plus the sitio names so the "Find my barangay" search can match them. |
 | `geo/gloria-barangays.json` | One SVG path per barangay in a 480 by 300 viewBox, keyed by PSGC code. Also stores the projection numbers, the license and the source. |
 
 Conventions: PSGC codes are strings. They are identifiers, not quantities, and
 other regions' codes start with a zero that a number would drop. Slugs are lowercase with hyphens.
 "Santa", never "Sta."; Maligaya has no "(Poblacion)". An empty optional value is
-`null`, never `""`. `null` for a list such as `sitiosPuroks` means "nothing
+`null`, never `""`. `null` for a list such as `sitios` means "nothing
 recorded yet", not "has none".
 
-Fields the workbook does not have yet (`hall`, `services`, `immunization`,
-`setting`) exist in every barangay file as `null`, so the page template can show
-its empty state. When they are collected they get a place in the workbook and the
-script.
+Fields the workbook does not have yet (`hall`, `setting`) exist in every
+barangay file as `null`, so the page template can show its empty state. When
+they are collected they get a place in the workbook and the script.
+
+### "Bordered by"
+
+`location.borderedBy.inGloria` is the list the pages use. It comes from the
+boundary file (Geography tab, "Bordered by, in Gloria (boundary file)"). The
+PhilAtlas list is kept under `borderedBy.philatlas` for comparison only; its
+`otherTowns` is still the only source for neighbors in other towns.
+
+### Sitios
+
+The site says "sitio" only; "purok" is not used. The workbook tab is "Sitios"
+(the build also accepts the old name "Sitios and puroks"). Every row's Type
+must be "Sitio". An "Added" date in the future is ignored for the last-checked
+date, and the build warns about it.
+
+### Barangay-reported data
+
+Counts, health team, clinic schedule, services, fees and official pages that a
+barangay gave us itself. Every row carries its `source`, a `collected` month
+(a full date such as `"2026-12-12"`, or `"2026-12"` when only the month is known; never a made-up day) and a `status`. PSA is
+still the only source for the town total, growth rates and comparisons between
+barangays.
+
+| Field in `barangays/<slug>.json` | From workbook tab | Notes |
+|---|---|---|
+| `barangayCounts` | Barangay census | `year`, `total`, `female`, `male` (female plus male must equal the total). Shown as a plain note under the PSA chart, never on the chart, never added to a total, never called growth. The tab's PSA 2024 and Difference columns are formulas and are not read. |
+| `health.team` | Barangay health, first table | `role` is one of `nurse`, `midwife`, `bhwPresident`, `bhw`, `nutritionScholar`. Names appear in their public role only. No personal phone numbers. |
+| `health.schedule` | Barangay health, second table | `when`, `vaccines`, `vaccinesText`, `otherServices`, `where`. The page shows it only when the status does not start with "To confirm". |
+| `services` | Barangay services, first table | `feePhp` of 0 means free (shown as "Free"). A "Free" fee note beside a fee of 0 is dropped as a duplicate. Requirements are kept in the data but not shown until there is data. |
+| `contacts` | Barangay services, second table | Only `https://` web addresses are published; anything else (a phone number, an email) is skipped with a warning. The page shows a page only once its status is "Confirmed". |
+
+A barangay with nothing reported has an empty list (or `null` for the schedule).
+
+### Workbook saved without calculated values
+
+If the workbook was last saved by a script or converter that does not
+calculate, every formula cell has no stored value and `npm run data:build`
+stops with a message saying so. Open the file in Excel or Google Sheets, save
+it again, and rerun.
 
 ## How to refresh
 

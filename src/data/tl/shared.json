@@ -170,5 +170,13 @@
   "footer.cost.spoken": {
     "text": "0 piso",
     "source": "b424a959"
+  },
+  "money.peso": {
+    "text": "piso",
+    "source": "d2f2a788"
+  },
+  "money.pesos": {
+    "text": "piso",
+    "source": "0efe7021"
   }
 }

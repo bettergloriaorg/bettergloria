@@ -424,11 +424,11 @@
     "source": "9d435bed"
   },
   "immunization.heading": {
-    "text": "Iskedyul ng bakuna",
+    "text": "Mga manggagawang pangkalusugan at bakuna",
     "source": "b5265e8c"
   },
   "immunization.intro": {
-    "text": "Kailan at saan pwedeng magpabakuna ng mga sanggol at bata sa {name}. Nilalagay lang namin ang iskedyul kung makumpirma ng Gloria Rural Health Unit o ng barangay health workers.",
+    "text": "Sinu-sino ang nangangalaga ng kalusugan sa {name}, at kailan at saan pwedeng magpabakuna ng mga sanggol at bata. Nilalagay lang namin ang iskedyul kung makumpirma ng barangay o ng Gloria Rural Health Unit.",
     "source": "112bb54c"
   },
   "immunization.where": {
@@ -468,24 +468,16 @@
     "source": "cd5f4639"
   },
   "history.noSitios": {
-    "text": "Wala pa kaming listahan ng mga sitio at purok para sa {name}. Kung alam mo ito, pakisabi sa amin.",
+    "text": "Wala pa kaming listahan ng mga sitio para sa {name}. Kung alam mo ito, pakisabi sa amin.",
     "source": "a124e975"
   },
   "history.sitios": {
-    "text": "Mga sitio at purok",
+    "text": "Mga sitio",
     "source": "efec7931"
   },
   "history.sitiosNote": {
     "text": "Ang listahang ito ay hindi pa kumpirmado sa barangay hall.",
     "source": "7c9ac420"
-  },
-  "history.type.sitio": {
-    "text": "Sitio",
-    "source": ""
-  },
-  "history.type.purok": {
-    "text": "Purok",
-    "source": ""
   },
   "officials.heading": {
     "text": "Mga opisyal",
@@ -568,7 +560,7 @@
     "source": "fb4e707d"
   },
   "glance.sitios": {
-    "text": "Mga sitio at purok",
+    "text": "Mga sitio",
     "source": "efec7931"
   },
   "glance.sitiosCount": {
@@ -916,7 +908,7 @@
     "source": "5e490ee2"
   },
   "hazards.level.prone": {
-    "text": "Mataas ang panganib",
+    "text": "Posible",
     "source": "3fd41cc5"
   },
   "hazards.level.safe": {
@@ -971,6 +963,94 @@
     "text": "Pinakamalapit na aktibong fault: {fault}",
     "source": "d96d2e6f"
   },
+  "immunization.clinic": {
+    "text": "Araw ng bakuna at checkup",
+    "source": "30111b0c"
+  },
+  "immunization.other": {
+    "text": "Iba pang mga serbisyo",
+    "source": "74b41573"
+  },
+  "health.role.nurse": {
+    "text": "Nars ng DOH",
+    "source": "80a186d9"
+  },
+  "health.role.midwife": {
+    "text": "Midwife ng RHU",
+    "source": "8ab5eee1"
+  },
+  "health.role.bhw": {
+    "text": "(BHW) Barangay health workers",
+    "source": "ee9ec731"
+  },
+  "health.role.nutritionScholar": {
+    "text": "(BNS) Barangay nutrition scholar",
+    "source": "a56198fa"
+  },
+  "health.president": {
+    "text": "(pangulo)",
+    "source": "37150a38"
+  },
+  "health.notListed": {
+    "text": "Hindi pa nakalista",
+    "source": "8adde5ad"
+  },
+  "reported.source": {
+    "text": "Pinagkunan: {source}, {month}.",
+    "source": "6a22785f"
+  },
+  "people.own": {
+    "text": "Bilang ng barangay, {year}: {total} ({female} na babae, {male} na lalaki). Sariling bilang ng barangay, hindi ng senso ng PSA.",
+    "source": "3048b351"
+  },
+  "services.table.fee": {
+    "text": "Babayaran",
+    "source": "228d43a3"
+  },
+  "services.table.notes": {
+    "text": "Mga talâ",
+    "source": "0ff01b6a"
+  },
+  "services.table.time": {
+    "text": "Tagal ng proseso",
+    "source": "6a7b6e73"
+  },
+  "services.free": {
+    "text": "Libre",
+    "source": "1c5c36fb"
+  },
+  "services.reported": {
+    "text": "Mga babayarang iniulat ng barangay, {month}.",
+    "source": "6e618f1c"
+  },
+  "contact.onFacebook": {
+    "text": "{name} sa Facebook",
+    "source": "5f7b699b"
+  },
+  "contact.barangayName": {
+    "text": "Barangay {name}",
+    "source": ""
+  },
+  "services.requirements": {
+    "text": "Mga kinakailangan",
+    "source": "4e26fc61"
+  },
+  "services.table.caption": {
+    "text": "Mga serbisyo at babayaran sa Barangay {name}",
+    "source": ""
+  },
+  "services.table.service": {
+    "text": "Serbisyo",
+    "source": ""
+  },
+  "history.type.sitio": {
+    "text": "Sitio",
+    "source": ""
+  },
+  "history.type.purok": {
+    "text": "Purok",
+    "source": ""
+  },
   "hazards.detail.noLandslides": {
     "text": "Walang naitalang pagguho ng lupa",
     "source": ""
@@ -992,7 +1072,7 @@
     "source": ""
   },
   "living.hazards.liquefaction": {
-    "text": "mataas ang panganib na lumambot ang lupa sa panahon ng malakas na lindol",
+    "text": "mataas ang posibilidad na lumambot ang lupa sa panahon ng malakas na lindol",
     "source": ""
   },
   "living.hazards.flood": {
